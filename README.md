@@ -134,6 +134,11 @@ a report does not make its inputs independently obtainable.
 Archived release, concept DOI (always resolves to the latest version):
 [10.5281/zenodo.24834307](https://doi.org/10.5281/zenodo.24834307)
 
+This version, `v0.3.1`, is archived as
+[10.5281/zenodo.25251036](https://doi.org/10.5281/zenodo.25251036). The archive is the broader
+object: it also carries the Cloud packaging directory and the deposit tooling, which this
+repository does not distribute.
+
 ## Licence and third-party material
 
 Original code is BSD-3-Clause; see `LICENSE`. The GenBank records under
