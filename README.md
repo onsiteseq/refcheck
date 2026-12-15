@@ -86,6 +86,35 @@ are outside the proved comparison core.
 | `manuscript/` | manuscript sources, figures and the number-consistency check |
 | `docs/` | input contract and field notes |
 
+## How this compares with existing tools
+
+Reference-aware validation is established practice, and the tools that do it
+remain the right choice for the problems they cover. The difference is which
+question can be asked, and of which files. `experiments/tool_comparison/` runs
+RefCheck, `bcftools norm --check-ref`, Mutalyzer and VariantValidator on the
+same portable fixtures and records the answers.
+
+Enumerating **all 306 adjacent codon pairs** of the *Alternaria* fixture gene —
+an exhaustive census, no case selection — a one-residue numbering offset goes
+unflagged by a reference-base check in **83 cases (27.1 %)**, confirmed by a
+strict rerun returning exit code 0; in 71 of those the residue itself differs,
+so a residue-level comparison still sees it. The cause is structural rather
+than a defect: a codon is three bases and a substitution names one. Two
+independent *cox1* genes give 31.6 % and 29.4 %, so this follows from codon
+composition rather than from this fixture.
+
+A discriminating test shows Mutalyzer counting the coding coordinate of the
+partial CDS `KJ654046.1` from the first base of the record, not applying its
+`codon_start=2`; the same offset the checker found in itself therefore also
+appears in an independent implementation. No tool here is shown returning a
+wrong answer to the question put to it, and no superiority is claimed:
+sensitivity, specificity and clinical performance were not measured.
+
+```bash
+python3 -I experiments/tool_comparison/run.py --out out/tool-comparison \
+  --bcftools "$(command -v bcftools)"      # add --online to requery the services
+```
+
 ## Reproducing the reported numbers
 
 `manuscript/check_numbers.py` re-derives the numbers quoted in the manuscript

@@ -9,7 +9,7 @@ authors:
     affiliation: "Pirogov Russian National Research Medical University, Moscow, Russia"
 repository-code: "https://github.com/onsiteseq/refcheck"
 license: BSD-3-Clause
-version: 0.3.0
+version: 0.3.1
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24834307

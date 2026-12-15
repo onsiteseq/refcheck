@@ -1,0 +1,4 @@
+##fileformat=VCFv4.2
+##contig=<ID=CP022030.1_window_1345474_1346556,length=1083>
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO
+CP022030.1_window_1345474_1346556	15	single	T	A	.	.	.

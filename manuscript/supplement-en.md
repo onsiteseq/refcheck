@@ -134,3 +134,45 @@ These records are listed for completeness and traceability. They are **not** evi
 Two complete image verification suites passed with networking disabled on an internal build virtual machine: 25 wrapper scenarios followed by nine pairs of repeated mode and control runs, whose stable artefacts matched byte for byte. End-to-end runs of the packaged image on an internal container platform subsequently reproduced the supported marker result (9 successful checks) and all three expected demonstration outcomes; two earlier runs were interrupted by a worker being recreated, which is recorded rather than omitted. The archived record `cloud/card_docs/cloud-acceptance.json` identifies the image digest, run identifiers and artefact hashes, and `cloud/RELEASE_PLAN.md` describes the build and registration sequence. The deployed image's resource profile was raised to 2 vCPU, 4 GB RAM and 10 GB disk through the registry interface because the initial 1 vCPU label was not accepted by the host; the image digest and bundle hash were verified unchanged. That is an infrastructure decision, not a measurement of required resources for user data.
 
 Local acceptance of the manuscript materials is reproducible by contrast: `lake build`, the axiom audit, the Python test suite, both examples and `manuscript/check_numbers.py` all run from the extracted archive.
+
+## S7. Comparison with existing tools (class A)
+
+Protocol: `experiments/tool_comparison/PROTOCOL.md`, written after exploratory runs against the three tools and before the census was computed. The census is deterministic and exhaustive over a fixed sequence, so there is no cohort selection and no stopping rule: every adjacent codon pair of the fixture gene is included and every per-position verdict is recorded. Runner: `experiments/tool_comparison/run.py`; recorded outputs, input hashes and verbatim service replies: `results/tool_comparison/`.
+
+Versions: RefCheck 0.3.1; `bcftools` 1.17 with htslib 1.17; Mutalyzer 3.2.0.dev0 reporting API 2.2; the LOVD syntax checker 1.1.2 reached through the VariantValidator REST interface. Service replies describe each service's supported scope at the time of the query and are reproduced rather than paraphrased.
+
+### Blind-spot census
+
+Inputs are the portable *Alternaria* fixture: a 1083 bp window of CP022030.1 with a four-exon minus-strand CDS annotation (phases 0/2/2/0), giving a 921 bp spliced CDS and a 307-residue protein. For every adjacent codon pair the assertion implied by a one-residue numbering offset is encoded as a single VCF record at the genomic coordinate of the later codon, with the plus-strand REF base implied by the catalogue's codon.
+
+: Table 5. Visibility of a one-residue numbering offset in the 306 adjacent codon pairs of the *Alternaria* fixture gene.
+
+| Outcome for the shifted assertion | Pairs | Share |
+|---|---:|---:|
+| `bcftools norm --check-ref` reports `REF_MISMATCH` | 223 | 72.9 % |
+| `bcftools norm --check-ref` does not flag it | 83 | 27.1 % |
+| — of those, the residue differs (visible to a residue comparison) | 71 | 23.2 % |
+| Residue unchanged: invisible to both a base and a residue comparison | 13 | 4.2 % |
+
+A strict rerun of the first unflagged record in genomic order, on that record alone, returns exit code 0 and reports no mismatch. The proportion follows from codon composition—a codon is three bases and a substitution names one—so it is reported per gene and not pooled: the two *cox1* records give 49/155 (31.6 %) and 64/218 (29.4 %) adjacent pairs sharing their first base. Three genes are not a sample of genes and no population proportion is claimed.
+
+### Reading-frame origin of a partial CDS
+
+KJ654046.1 is annotated `<1..>660` with `/codon_start=2`, so its declared translation begins with Asn at record bases 2–4 rather than Lys at bases 1–3. Two mutually exclusive descriptions differing only in the base asserted at `c.4` discriminate the origin: `c.4T>A` is the base found there if the coding frame starts at record base 1, `c.4C>A` if it starts at base 2.
+
+: Table 6. Discriminating test of the coordinate origin Mutalyzer uses for a partial CDS annotated `codon_start=2`.
+
+| Description | Implied origin | Reply |
+|---|---|---|
+| `KJ654046.1:c.4T>A` | record base 1 | accepted, normalised to `KJ654046.1(cox1):c.4T>A` |
+| `KJ654046.1:c.4C>A` | record base 2 (`codon_start=2`) | `ESEQUENCEMISMATCH`: "`C` was not found in the reference sequence; `T` was found instead." |
+
+Exactly one is accepted, which identifies the origin as the first base of the record: `codon_start=2` is not applied. The protein consequence returned for the accepted description, `p.(Ser2_Ser220delinsThr)`, correspondingly disagrees with the record's own annotated translation (`AIL86827.1`, beginning `NHKDIGT…`), whose second residue is His. For both records the service reports `IWHOLETRANSCRIPTEXON`—"No exon features found … The entire transcript was assumed as one exon"—and returns `p.?` when asked for a protein consequence at `c.1`, declining to predict rather than predicting wrongly. For QB299683.1, annotated `codon_start=1`, no discrepancy arises. This is an interoperability observation about the partial-CDS interface, corroborating Section 2.4 from an independent implementation; it is not a defect claim, and the conservative `p.?` response is the same kind of answer as our `INCOMPLETE`.
+
+### Declared scope of the hosted validators
+
+VariantValidator returned `flag: warning` for both accessions, with the verbatim statement: "Currently, variant descriptions using QB299683.1 are not yet supported. This does not necessarily mean the description is not valid according to the HGVS nomenclature. Supported reference sequence IDs are from NCBI Refseq, Ensembl, and LRG." The operative difference for the consumer-reference question is that an assembly window with a `miniprot` annotation, a filtered GFF or a locally assembled genome has no accession to submit.
+
+### What was not measured
+
+Nothing here measures sensitivity, specificity, predictive value or clinical performance, and no tool is shown returning an incorrect answer to the question it was asked. The comparison establishes which questions each tool can be asked on the consumer's own files, not which tool is better.

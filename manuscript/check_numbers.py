@@ -37,6 +37,10 @@ def main():
     ea = load("results/bact_amr_claims/summary.json")
     pv = load("results/panel_vs_db/summary.json")
     tm = load("results/timing.json")
+    # Сравнение с существующими инструментами (S7): числа берём из записанного прогона.
+    tc = load("results/tool_comparison/evidence.json")
+    tcc = tc["census"]
+    tcx = tc["cross_gene_census"]
     # Четвёртый случай: свидетельство повторённых downstream-шлюзов и переносимый пример.
     caps150 = load("docs/field-notes/caps-150-evidence.json")
     gates = [p["rerun_report"] for p in caps150["packs"].values()]
@@ -77,6 +81,15 @@ def main():
         ("ложная мучнистая роса: записей в общей панели", gate_records.pop() if len(gate_records) == 1 else -1),
         ("ложная мучнистая роса: белковых проверок", gate_residues.pop() if len(gate_residues) == 1 else -1),
         ("ложная мучнистая роса: исключено частичных CDS", partial_excluded.pop() if len(partial_excluded) == 1 else -1),
+        ("сравнение: соседних пар кодонов", tcc["pairs"]),
+        ("сравнение: помечено bcftools", tcc["bcftools_flagged"]),
+        ("сравнение: не помечено bcftools", tcc["bcftools_unflagged"]),
+        ("сравнение: невидимо базе, видно остатку", tcc["invisible_to_base_check_but_visible_to_residue_check"]),
+        ("сравнение: остаток не изменился", tcc["residue_identical"]),
+        ("сравнение: QB299683.1 общая первая база", tcx["QB299683.1"]["first_base_identical"]),
+        ("сравнение: QB299683.1 пар", tcx["QB299683.1"]["pairs"]),
+        ("сравнение: KJ654046.1 общая первая база", tcx["KJ654046.1"]["first_base_identical"]),
+        ("сравнение: KJ654046.1 пар", tcx["KJ654046.1"]["pairs"]),
     ] + [(f"время: {r['set']}", r["seconds"]) for r in tm["runs"] if r["seconds"] >= 0.3]
     if any(n == -1 for _, n in facts):
         print("РАСХОЖДЕНИЕ: пакеты CAPS-150 дали разные числа — в статье они описаны как одна панель")
@@ -86,6 +99,13 @@ def main():
         if control["exit_code"] != 1 or control["verdict"] != "MISMATCH" or "genome_base" not in control["mismatch_kinds"]:
             print("РАСХОЖДЕНИЕ: отрицательный контроль", pack, control)
             sys.exit(1)
+    strict = tcc["strict_confirmation"]
+    if strict is None or strict["exit_code"] != 0 or "mismatch" in strict["stderr"].lower():
+        print("РАСХОЖДЕНИЕ: строгий прогон bcftools не подтверждает молчаливый проход", strict)
+        sys.exit(1)
+    if strict["record"]["residue_identical"]:
+        print("РАСХОЖДЕНИЕ: подтверждающая запись не меняет остаток — пример не тот, что описан")
+        sys.exit(1)
     if ea["skipped"]:
         print("РАСХОЖДЕНИЕ: движок А — непроверенных строк", ea["skipped"], "а в статье заявлено, что их нет")
         sys.exit(1)
@@ -127,6 +147,36 @@ def main():
     diagnostic = load("examples/partial_cds/recorded/evidence.json")["cases"]["partial_protein_diagnostic"]
     if diagnostic["mismatch_cause"] != ["ref_residue", "Asn1", "Lys1"]:
         bad.append(f"partial_cds: причина расхождения {diagnostic['mismatch_cause']}, в статье заявлено Asn1/Lys1")
+    # Присутствие числа в тексте не ловит подмену в одной из версий: вторая версия
+    # сохраняет верное значение, и число по-прежнему "встречается". Для разделов
+    # сравнения сверяем сами версии между собой.
+    def section_numbers(path, start, stop):
+        text = (ROOT / path).read_text()
+        body = text.split(start, 1)
+        if len(body) != 2:
+            return None
+        body = body[1].split(stop, 1)[0]
+        body = re.sub(r"(?<=\d)[\s  ](?=\d)", "", body)
+        # Одиночные цифры в прозе («на один остаток», «базы 1») не несут результата
+        # и расходятся между языками законно: сверяем счётные величины и доли.
+        return sorted(re.findall(r"\d+[.,]\d+|\d{2,}", body))
+
+    comparisons = [
+        ("раздел 7", ("manuscript/article-en.md", "## 7.", "\n## 8."),
+                     ("manuscript/article-ru.md", "## 7.", "\n## 8.")),
+        ("дополнение S7", ("manuscript/supplement-en.md", "## S7.", "\n## S8."),
+                          ("manuscript/supplement-ru.md", "## S7.", "\n## S8.")),
+    ]
+    for what, (en_path, en_a, en_b), (ru_path, ru_a, ru_b) in comparisons:
+        en = section_numbers(en_path, en_a, en_b)
+        ru = section_numbers(ru_path, ru_a, ru_b)
+        if en is None or ru is None:
+            bad.append(f"{what}: раздел не найден в одной из версий")
+        elif [v.replace(",", ".") for v in en] != [v.replace(",", ".") for v in ru]:
+            only_en = sorted(set(v.replace(',', '.') for v in en) - set(v.replace(',', '.') for v in ru))
+            only_ru = sorted(set(v.replace(',', '.') for v in ru) - set(v.replace(',', '.') for v in en))
+            bad.append(f"{what}: версии расходятся числами; только в EN {only_en}, только в RU {only_ru}")
+
     for article, supplement in ARTICLES:
         art = f"{article} + {supplement}"
         paths = [ROOT / article, ROOT / supplement]
