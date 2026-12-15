@@ -1,0 +1,22 @@
+name = "refcheck"
+version = "0.3.1"
+defaultTargets = ["RefCheck", "refcheck", "refcheck_claims", "refcheck_smoke", "refcheck_alleles"]
+
+[[lean_lib]]
+name = "RefCheck"
+
+[[lean_exe]]
+name = "refcheck"
+root = "Main"
+
+[[lean_exe]]
+name = "refcheck_smoke"
+root = "CapsuleSmoke"
+
+[[lean_exe]]
+name = "refcheck_claims"
+root = "ClaimsMain"
+
+[[lean_exe]]
+name = "refcheck_alleles"
+root = "AllelesMain"

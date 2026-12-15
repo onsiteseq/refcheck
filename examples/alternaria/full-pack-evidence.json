@@ -1,0 +1,180 @@
+{
+  "checker_binary_sha256": "5e33fac22c566497b7c4c224d4e2193ee4befeeeec2005f45b5c2249e67b058c",
+  "checker_sources_sha256": {
+    "Main.lean": "775a7ab0979b11ea5895dbe10cee477c557809362935f2cf7c03b83320001dd2",
+    "RefCheck/Allele.lean": "d6fe55814d39f8738fd14c8a1c787e6cad0cacca434b06fab662acfabd42365c",
+    "RefCheck/Check.lean": "802c54008c10b71367bf6a1ff0021488d0879c540c967fa116aafd1f5ab3a1b2",
+    "RefCheck/Code.lean": "0e881795e6c036fdaef9a078fa1a7f204c4cf3dd82d659ef988ab762bfca741a",
+    "RefCheck/Locus.lean": "64343e64a9079026b8a2b6744d1731d07b56ec85c61f6a5758943224d8008425",
+    "RefCheck/Nuc.lean": "d65c92b7b0686f330f69846df10b8fe382477e4677d7ae6f25ac1e1216f83360",
+    "RefCheck/Parse.lean": "86c88f0d657016c3023f5774b2495f5841e37f99e33e74c614985394f50038ee",
+    "RefCheck/Protein.lean": "713e4ea158a82656c7337287274490fba962f6d09d216a535c38cb97b3ade303",
+    "RefCheck/Report.lean": "087af4d404e1c83b2bc859021ff8f825d100cb16be186f07ced28dd77634e027",
+    "RefCheck/Run.lean": "1f27c93bb4bd5965bb1b17b16272db617c78b05e1759e1f5289a5fcd6368af95",
+    "RefCheck/Tests.lean": "d16d2d4a12f9da5dc98e44a009d49810a71072d58ca10f71dd208f13dab4ead0"
+  },
+  "command": [
+    "refcheck",
+    "markers",
+    "--fasta",
+    "PACK/references/refcheck.fasta",
+    "--gff",
+    "PACK/refcheck.gff",
+    "--markers",
+    "PACK/markers.tsv",
+    "--table",
+    "1",
+    "--locus-table",
+    "cytb=4",
+    "--out",
+    "OUT"
+  ],
+  "exit_code": 0,
+  "input_sha256": {
+    "markers.tsv": "45ce94ac756b5c70e5078568b722ffe71ddc5bc9e748be7f7c6d127d5e28a5e6",
+    "refcheck.gff": "ee9e8d3cb038fab35a119dc3817f5bc080977e940424fabbce84c7f5a1a1d4d0",
+    "references/refcheck.fasta": "72096c79ddadf55025cdfb62b683136bea5bc356aaad551a8350daa11ef23f1f"
+  },
+  "observation": "Independent re-execution of the same checker on a pack developed in a parallel session. Not an independent biological validation or a prospective benchmark.",
+  "pack_version": "0.1.0",
+  "report": {
+    "counts": [
+      {
+        "kind": "cds_integrity",
+        "n": 4,
+        "status": "ok"
+      },
+      {
+        "kind": "gff_phase",
+        "n": 4,
+        "status": "ok"
+      },
+      {
+        "kind": "marker_alt_aa",
+        "n": 7,
+        "status": "ok"
+      },
+      {
+        "kind": "marker_name_alt",
+        "n": 7,
+        "status": "ok"
+      },
+      {
+        "kind": "marker_name_ref",
+        "n": 7,
+        "status": "ok"
+      },
+      {
+        "kind": "marker_number",
+        "n": 7,
+        "status": "ok"
+      },
+      {
+        "kind": "marker_position",
+        "n": 7,
+        "status": "ok"
+      },
+      {
+        "kind": "marker_ref_aa",
+        "n": 7,
+        "status": "ok"
+      },
+      {
+        "kind": "marker_ref_codon",
+        "n": 7,
+        "status": "ok"
+      }
+    ],
+    "inputs": {
+      "fasta": "PACK/references/refcheck.fasta",
+      "gff": "PACK/refcheck.gff",
+      "markers": "PACK/markers.tsv"
+    },
+    "lean": "4.36.0",
+    "mismatches": [],
+    "mode": "markers",
+    "n_markers": 7,
+    "n_mismatch": 0,
+    "n_not_found": 0,
+    "n_ok": 57,
+    "tool": "refcheck",
+    "trusted_base": "Доказано: всё в RefCheck.{Nuc,Code,Locus,Check}. Не доказано (доверенная база): разбор форматов RefCheck.Parse (HGVS, GenBank, GFF3, FASTA, VCF, TSV; покрыт тестами), ядро и компилятор Lean, распаковка gzip внешней утилитой.",
+    "verdict": "PASS",
+    "verified_properties": [
+      {
+        "meaning": "быстрый обход экзонов = позиции спецификации (обе цепи, любое число экзонов)",
+        "theorem": "RefCheck.Locus.toGenomic_eq"
+      },
+      {
+        "meaning": "ген на минус-цепи = обратный комплемент склеенных экзонов",
+        "theorem": "RefCheck.Locus.seq_minus"
+      },
+      {
+        "meaning": "остаток по трём основаниям = k-й остаток трансляции всей CDS",
+        "theorem": "RefCheck.Locus.residueAt_eq"
+      },
+      {
+        "meaning": "c.n (n>0) = n-е основание кодирующей последовательности",
+        "theorem": "RefCheck.Locus.baseAtC_pos"
+      },
+      {
+        "meaning": "c.-1 примыкает к c.1 с 5'-стороны на обеих цепях",
+        "theorem": "RefCheck.Locus.cMinusOne_adjacent"
+      },
+      {
+        "meaning": "кольцевая хромосома: c.-n гена в позиции 1 = L-n+1",
+        "theorem": "RefCheck.Locus.cToGenomic_wrap"
+      },
+      {
+        "meaning": "обратное отображение позиция→индекс проверено прямым",
+        "theorem": "RefCheck.Locus.ofGenomicFast_sound"
+      },
+      {
+        "meaning": "проверка эталонного остатка ⇔ спецификация",
+        "theorem": "RefCheck.checkRefResidue_iff"
+      },
+      {
+        "meaning": "проверка эталонных оснований ⇔ спецификация",
+        "theorem": "RefCheck.checkRefBases_iff"
+      },
+      {
+        "meaning": "проверка записи VCF для p. ⇔ спецификация",
+        "theorem": "RefCheck.checkVcfProtein_iff"
+      },
+      {
+        "meaning": "проверка записи VCF для c./n. ⇔ спецификация",
+        "theorem": "RefCheck.checkVcfBase_iff"
+      },
+      {
+        "meaning": "проверка оснований по координате генома ⇔ спецификация",
+        "theorem": "RefCheck.checkGenomeBases_iff"
+      },
+      {
+        "meaning": "правка вне кодона не меняет его остаток",
+        "theorem": "RefCheck.residueAt_applyEdit_outside"
+      },
+      {
+        "meaning": "ожидаемая фаза GFF выравнивает экзон по кодонам",
+        "theorem": "RefCheck.expectedPhases_spec"
+      },
+      {
+        "meaning": "таблица 4 отличается от 1 ровно кодоном TGA (Trp вместо стопа)",
+        "theorem": "RefCheck.table4_vs_table1"
+      },
+      {
+        "meaning": "вырожденность таблицы 1 совпадает с учебной",
+        "theorem": "RefCheck.table1_degeneracy"
+      },
+      {
+        "meaning": "стопы таблицы 1 — ровно TAA, TAG, TGA",
+        "theorem": "RefCheck.table1_stops"
+      }
+    ],
+    "version": "0.1.0"
+  },
+  "schema": "refcheck-alternaria-full-pack-evidence/1",
+  "scope": "Four supplied CDS models and seven single-base marker representations, 57 individual checks; not a phenotype or a read-calling benchmark.",
+  "source_commit": "aa03c9a5e234b59a2424a56a34b4d7ee08fd76ed",
+  "source_manifest_sha256": "b6ab89cd21c0d89b448272dc86a8420aafeddcbcfa5b87fa26fd52e5c0fd7872",
+  "source_repository": "https://gitverse.ru/onsiteseq/onsiteseq_agro"
+}

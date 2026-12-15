@@ -1,0 +1,63 @@
+LOCUS       KJ654046                 660 bp    DNA     linear   PLN 12-MAR-2019
+DEFINITION  Peronospora destructor isolate P0015 voucher GLM68988 cytochrome c
+            oxidase subunit I (cox1) gene, partial cds; mitochondrial.
+ACCESSION   KJ654046
+VERSION     KJ654046.1
+KEYWORDS    .
+SOURCE      mitochondrion Peronospora destructor
+  ORGANISM  Peronospora destructor
+            Eukaryota; Sar; Stramenopiles; Oomycota; Peronosporomycetes;
+            Peronosporales; Peronosporaceae; Peronospora.
+REFERENCE   1  (bases 1 to 660)
+  AUTHORS   Choi,Y.J., Beakes,G., Glockling,S., Kruse,J., Nam,B., Nigrelli,L.,
+            Ploch,S., Shin,H.D., Shivas,R.G., Telle,S., Voglmayr,H. and
+            Thines,M.
+  TITLE     Towards a universal barcode of oomycetes - a comparison of the cox1
+            and cox2 loci
+  JOURNAL   Mol Ecol Resour (2015) In press
+   PUBMED   25728598
+  REMARK    Publication Status: Available-Online prior to print
+REFERENCE   2  (bases 1 to 660)
+  AUTHORS   Choi,Y.-J., Beakes,G., Glockling,S., Nam,B., Nigrelli,L., Ploch,S.,
+            Shin,H.-D., Shivas,R.G., Telle,S., Voglmayr,H. and Thines,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (03-APR-2014) Biodiversity and Climate Research Centre
+            (BiK-F), Senckenberganlage 25, Frankfurt Main 60325, Germany
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..660
+                     /organism="Peronospora destructor"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="P0015"
+                     /host="Allium cepa"
+                     /specimen_voucher="GLM68988"
+                     /db_xref="taxon:86335"
+     gene            <1..>660
+                     /gene="cox1"
+     CDS             <1..>660
+                     /gene="cox1"
+                     /codon_start=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="AIL86827.1"
+                     /translation="NHKDIGTLYLIFSAFAGIIGTTLSMLIRIELSQPGNQIFMGNHQ
+                     LYNVVVTAHAFIMVFFLVMPALIGGFGNWFVPLMIGAPDMAFPRMNNISFWLLPPALL
+                     LLVSSAIVESGAGTGWTVYPPLSSVQAHSGPSVDLAIFSLHLTGISSLLGAINFISTI
+                     YNMRAPGLSFHRLPLFVWSILITAFLLLLTLPVLAGAITMLLTDRNLNTSFYDPSGGG
+                     DP"
+ORIGIN      
+        1 aaatcataaa gatattggga ctttatattt aatttttagt gcttttgctg gtattattgg
+       61 tacaacactt tcgatgttaa ttagaattga attatcacaa ccgggtaatc aaatttttat
+      121 gggaaatcat caattatata atgttgtggt tacagctcat gcttttatta tggttttttt
+      181 tttagttatg ccagctttaa ttggtggttt tggtaactgg tttgttcctt taatgattgg
+      241 agcccccgat atggcttttc cacgtatgaa taatataagt ttttggttat taccgccagc
+      301 tttattatta ttagtttcat cagctattgt tgaatcaggt gccggtacag ggtggacagt
+      361 ttatccacct ttatcgagtg tacaagcaca ttcaggacct tcagtcgatt tagctatttt
+      421 tagtttacat ttaacaggta tttcttcatt attgggtgca attaatttta tttcaactat
+      481 ttataatatg agagctcccg gtttaagctt tcatagattg cctttatttg tttggtctat
+      541 attaattacc gcttttcttt tattattaac tttacctgta ttagctggtg caattacaat
+      601 gttattaact gatagaaatt taaatacgtc gttttatgat ccttcaggag gcggtgatcc
+//
+

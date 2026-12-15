@@ -1,0 +1,11 @@
+Partial CDS: what this checker can and cannot assert
+
+QB299683.1 (codon_start=1): base and first annotated residue agree -> PASS, 2 checks.
+KJ654046.1 (codon_start=2), base only: PASS, 1 check.
+KJ654046.1 (codon_start=2), residue from the annotated translation: MISMATCH,
+  expected Asn1, observed Lys1 - the offset is not applied by this path.
+QB299683.1 with the expected base changed G->A: MISMATCH, exit 1.
+
+The third case is a limitation of this checking path, not an error in the NCBI record.
+No phenotype, species identity or annotation correctness is established here.
+See evidence.json and reports/*/findings.tsv for exact scope and hashes.

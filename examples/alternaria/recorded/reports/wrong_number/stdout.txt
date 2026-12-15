@@ -1,0 +1,10 @@
+markers: MISMATCH, ok 8, mismatch 1, not_found 0
+  cds_integrity	ok	1
+  gff_phase	ok	1
+  marker_alt_aa	ok	1
+  marker_name_alt	ok	1
+  marker_name_ref	ok	1
+  marker_number	mismatch	1
+  marker_position	ok	1
+  marker_ref_aa	ok	1
+  marker_ref_codon	ok	1

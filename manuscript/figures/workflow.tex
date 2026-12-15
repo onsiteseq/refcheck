@@ -1,0 +1,47 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{DejaVu Sans}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\ifdefined\RussianDiagram
+  \def\Inputs{Каталог + точный референс + аннотация\\Версии, координаты, цепь, генетический код}
+  \def\Prepare{Явные утверждения и выбор режима\\Адаптер; необязательная помощь skill RefCheck}
+  \def\Core{Исполняемый RefCheck (Lean)\\Доказаны выбранные функции сравнения, не вся программа}
+  \def\Evidence{Отчёт + команды + хеши\\ok \;/\; mismatch \;/\; not\_found \;/\; unsupported}
+  \def\Policy{Отдельное строгое правило для проверенного охвата\\Непустой набор; нет расхождений, пропусков и unsupported}
+  \def\Proceed{Условие выполнено\\Можно перейти к следующему этапу}
+  \def\Review{Условие не выполнено\\Остановка или разбор куратором}
+  \def\Boundary{Результат: согласованность переданных утверждений.\\Не фенотип; не гарантия полноты исходного каталога.}
+\else
+  \def\Inputs{Catalogue + exact reference + annotation\\Versions, coordinates, strand, genetic code}
+  \def\Prepare{Explicit assertions and mode selection\\Adapter; optional assistance from the RefCheck skill}
+  \def\Core{Executable RefCheck (Lean)\\Selected comparison functions proved, not the whole program}
+  \def\Evidence{Report + commands + hashes\\ok \;/\; mismatch \;/\; not\_found \;/\; unsupported}
+  \def\Policy{Separate strict policy for the checked scope\\Nonempty; no mismatch, missing or unsupported checks}
+  \def\Proceed{Condition satisfied\\May proceed to the next stage}
+  \def\Review{Condition not satisfied\\Stop or curator review}
+  \def\Boundary{Result: consistency of the supplied assertions.\\Not phenotype or completeness of the original catalogue.}
+\fi
+\begin{document}
+\begin{tikzpicture}[
+  box/.style={draw=black,line width=0.6pt,rounded corners=2pt,align=center,
+    text width=12.2cm,minimum height=1.05cm,inner sep=6pt,font=\fontsize{10}{13}\selectfont},
+  endpoint/.style={box,text width=5.65cm,minimum height=1.05cm},
+  arrow/.style={-{Stealth[length=2.1mm]},line width=0.7pt,draw=black}
+]
+\node[box] (inputs) at (0,0) {\Inputs};
+\node[box,dashed] (prepare) at (0,-1.6) {\Prepare};
+\node[box,line width=1pt] (core) at (0,-3.2) {\Core};
+\node[box] (evidence) at (0,-4.8) {\Evidence};
+\node[box] (policy) at (0,-6.4) {\Policy};
+\node[endpoint] (proceed) at (-3.4,-8.15) {\Proceed};
+\node[endpoint] (review) at (3.4,-8.15) {\Review};
+\draw[arrow] (inputs) -- (prepare);
+\draw[arrow] (prepare) -- (core);
+\draw[arrow] (core) -- (evidence);
+\draw[arrow] (evidence) -- (policy);
+\draw[arrow] (policy.south) -- (0,-7.25) -| (proceed.north);
+\draw[arrow] (policy.south) -- (0,-7.25) -| (review.north);
+\node[align=center,text width=12.7cm,font=\fontsize{9}{12}\selectfont] at (0,-9.45) {\Boundary};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,10 @@
+markers: PASS, ok 117, mismatch 0, not_found 0
+  cds_integrity	ok	6
+  gff_phase	ok	6
+  marker_alt_aa	ok	15
+  marker_name_alt	ok	15
+  marker_name_ref	ok	15
+  marker_number	ok	15
+  marker_position	ok	15
+  marker_ref_aa	ok	15
+  marker_ref_codon	ok	15

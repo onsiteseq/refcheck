@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-01",
+ "machine": "виртуальная машина разработки, AMD EPYC-Genoa, 8 ядер",
+ "runs": [
+  {
+   "checks": 100456,
+   "seconds": 3.9,
+   "set": "каталог ВОЗ 2023 против H37Rv"
+  },
+  {
+   "checks": 837,
+   "seconds": 0.7,
+   "set": "баркод линий Napier против MTBCA"
+  },
+  {
+   "checks": 1338,
+   "seconds": 0.3,
+   "set": "таблица отличий MTBCA/H37Rv"
+  },
+  {
+   "checks": 1315,
+   "seconds": 1.9,
+   "set": "точечные мутации AMRFinderPlus, 15 организмов"
+  },
+  {
+   "checks": 1542,
+   "seconds": 6,
+   "set": "белки геномов панели против эталонов базы (blastp)"
+  },
+  {
+   "checks": 29,
+   "seconds": 0.1,
+   "set": "маркеры риса"
+  }
+ ],
+ "schema": "onsiteseq-refcheck-timing/1",
+ "total_seconds": 12.9
+}

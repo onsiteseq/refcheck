@@ -1,0 +1,3 @@
+markers: INCOMPLETE, ok 0, mismatch 0, not_found 2
+  annotation	not_found	1
+  marker_locus	not_found	1

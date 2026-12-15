@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "RefCheck: reference-catalogue consistency checker"
+message: "If you use this software, please cite the archived release."
+type: software
+authors:
+  - family-names: Gorbenko
+    given-names: Roman A.
+    orcid: "https://orcid.org/0009-0006-4442-4288"
+    affiliation: "Pirogov Russian National Research Medical University, Moscow, Russia"
+repository-code: "https://github.com/onsiteseq/refcheck"
+license: BSD-3-Clause
+version: 0.3.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24834307
+    description: "Concept DOI; always resolves to the latest archived version."
+preferred-citation:
+  type: software
+  title: "RefCheck: checking mutation catalogues against the references that pipelines actually use"
+  authors:
+    - family-names: Gorbenko
+      given-names: Roman A.
+      orcid: "https://orcid.org/0009-0006-4442-4288"
+  year: 2026
+  doi: 10.5281/zenodo.24834307

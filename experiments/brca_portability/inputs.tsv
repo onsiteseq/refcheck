@@ -1,0 +1,9 @@
+file	sha256	url
+brca1.xlsx	e9aa4186b8a5de91d61059d03f8dac1e5573d1e2802f50a6581c3053d22b923a	https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-018-0461-z/MediaObjects/41586_2018_461_MOESM3_ESM.xlsx
+brca2.xlsx	020f3d7acc04357410c0217447bbfcbc5bd3562e7aead39ae5726d16e8da61c0	https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-024-08388-8/MediaObjects/41586_2024_8388_MOESM3_ESM.xlsx
+variant_summary.txt.gz	1d910abfb5b576d92abcf042e118dd7ae1c6cf9e91382931093ae5555816206a	https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz
+NP_009225.1.faa	e537b173aa00bc220b55808090a3cfe0e1091d26473e43c2902b7a8c9f809ce3	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_009225.1&rettype=fasta&retmode=text
+NP_000050.3.faa	bc5d7e5c7ea36112f56b432620e53d09dd139492b7a8b4e2154db21a4efbaa87	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_000050.3&rettype=fasta&retmode=text
+NM_007294.3.gb	f4dfca6dbae3814f4bbc5f4b9d0c6c563d39c8098db3b1a16b3944278ebe5f25	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_007294.3&rettype=gb&retmode=text
+NM_007294.4.gb	511a93a2f163f0155883b818d94cd483b48acfa8873ce8521096c05cfc3345a0	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_007294.4&rettype=gb&retmode=text
+NM_000059.4.gb	da3778f0ab1e1ec49345ee1ec09814f21a882b901e7eefea3f848fcffeb4f113	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_000059.4&rettype=gb&retmode=text

@@ -1,0 +1,10 @@
+source	item	gene	kind	status	expected	observed	note	extra	reason
+locus	AsSdhB	AsSdhB	cds_integrity	ok				- 1..324,377..528,581..979,1038..1083	
+locus	AsSdhB	AsSdhB	gff_phase	ok	[0, 2, 2, 0]	[0, 2, 2, 0]			
+marker	AsSdhB:H277Y	AsSdhB	marker_number	ok	277	277	номер в имени vs номер кодона по аннотации		
+marker	AsSdhB:H277Y	AsSdhB	marker_name_ref	ok	H	H	буква в имени vs ref_aa		
+marker	AsSdhB:H277Y	AsSdhB	marker_name_alt	ok	Y	Y	буква в имени vs alt_aa		
+marker	AsSdhB:H277Y	AsSdhB	marker_ref_codon	ok	CAC	CAC	ref_codon vs референс		
+marker	AsSdhB:H277Y	AsSdhB	marker_ref_aa	ok	His277	His277	ref_aa vs трансляция референса, таблица 1		
+marker	AsSdhB:H277Y	AsSdhB	marker_alt_aa	ok	Tyr	Tyr	трансляция alt_codon, таблица 1		
+marker	AsSdhB:H277Y	AsSdhB	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 1, отличия ref/alt: [1]			

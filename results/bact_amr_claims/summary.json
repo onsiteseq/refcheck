@@ -1,0 +1,334 @@
+{
+ "catalogue": "AMRFinderPlus point mutations",
+ "claims": 1315,
+ "consumer": "onsiteseq_bact_amr (движок А)",
+ "counts": {
+  "MATCH": 1315,
+  "MISMATCH": 0,
+  "UNRESOLVED": 0,
+  "UNSUPPORTED": 0
+ },
+ "date": "2026-12-01",
+ "db_rows": 1515,
+ "db_version": "2026-08-07.1",
+ "multi_residue_claims": 57,
+ "multi_residue_rows": 17,
+ "note": "Позиция утверждения берётся из колонки mutation_position, а не из номера в названии символа. Названия о нескольких остатках разворачиваются в утверждения по одному на остаток с позициями подряд.",
+ "organisms": 15,
+ "packs": 17,
+ "per_organism": {
+  "Acinetobacter_baumannii": {
+   "checked": 51,
+   "counts": {
+    "MATCH": 51,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "0b0aaf8a0c1b1d1ed93f830ab2e1192dc30c565d9d53627fb24f240a9d918c8c",
+   "verdict": "PASS"
+  },
+  "Clostridioides_difficile": {
+   "checked": 69,
+   "counts": {
+    "MATCH": 69,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "fd21f6e510350d1587d22bf30fd4ff524290f117fe2b163c32e9cbc0167ceb8e",
+   "verdict": "PASS"
+  },
+  "Enterobacter_cloacae": {
+   "checked": 12,
+   "counts": {
+    "MATCH": 12,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "1dbe1efb20e67a9bb96fdcc4bbfa535bbbd2a3a335b072a06a707937e1eac1f7",
+   "verdict": "PASS"
+  },
+  "Enterococcus_faecalis": {
+   "checked": 30,
+   "counts": {
+    "MATCH": 30,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "59396c5b8c5d83a82b248435cf52d38d1e928d8f80f512a900d4483e0a2f2a68",
+   "verdict": "PASS"
+  },
+  "Enterococcus_faecium": {
+   "checked": 83,
+   "counts": {
+    "MATCH": 83,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "6ab5d4dcd60482607a9d6d8ec1bacf4ef0b2a9c032dbd4dfcf9d417fa7aac15f",
+   "verdict": "PASS"
+  },
+  "Escherichia": {
+   "checked": 261,
+   "counts": {
+    "MATCH": 261,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "041eab8271f41fe25ee9af20f2c248d10890c757eb6bfc6417efc2da5613ec48",
+   "verdict": "PASS"
+  },
+  "Haemophilus_influenzae": {
+   "checked": 41,
+   "counts": {
+    "MATCH": 41,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "c2ebcfb0fc24be1da4b989a961949abffe9bc678d240d30c7f1b222ad2d537e4",
+   "verdict": "PASS"
+  },
+  "Klebsiella_pneumoniae": {
+   "checked": 129,
+   "counts": {
+    "MATCH": 129,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "567035ea9ac5c4d7600e0336a9940057a51e4ad755d6981f6cdff99ed0ddcad6",
+   "verdict": "PASS"
+  },
+  "Neisseria_gonorrhoeae": {
+   "checked": 83,
+   "counts": {
+    "MATCH": 83,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "d537ebb32122159bfd42dbbd9f85451663dc35dd37e88eb9b5a4260f21f14378",
+   "verdict": "PASS"
+  },
+  "Neisseria_meningitidis": {
+   "checked": 46,
+   "counts": {
+    "MATCH": 46,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "3cb4e87138d80730fdcd2af0ecb83bfeccf90ae6a4e3576b6e80fa2af3937436",
+   "verdict": "PASS"
+  },
+  "Pseudomonas_aeruginosa": {
+   "checked": 235,
+   "counts": {
+    "MATCH": 235,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "400ffd56faf14e73d60e678944d19e9337fa6ee1274112a786df1ec8a6a8db0d",
+   "verdict": "PASS"
+  },
+  "Staphylococcus_aureus": {
+   "checked": 251,
+   "counts": {
+    "MATCH": 251,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "b57c9128360c37f9723e17dd4414b60f7a40e048dae90e286f2465b98b6aecde",
+   "verdict": "PASS"
+  },
+  "Streptococcus_agalactiae": {
+   "checked": 1,
+   "counts": {
+    "MATCH": 1,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "bd81cc298be24be16367eccd01ef36bcb882a601e8e5055d913ae8d698c67432",
+   "verdict": "PASS"
+  },
+  "Streptococcus_pneumoniae": {
+   "checked": 20,
+   "counts": {
+    "MATCH": 20,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "64d47f25e8e87440c6535b82c945e3e1ff71fa24426b389cf3b920e97a01857d",
+   "verdict": "PASS"
+  },
+  "Streptococcus_pyogenes": {
+   "checked": 3,
+   "counts": {
+    "MATCH": 3,
+    "MISMATCH": 0,
+    "UNRESOLVED": 0,
+    "UNSUPPORTED": 0
+   },
+   "input_sha256": "780ad88a45f2e041d4fd4d7e0fc1f682813f1566d46f36ce22116b2e93fb3083",
+   "verdict": "PASS"
+  }
+ },
+ "shifted": 28,
+ "shifted_rows": [
+  {
+   "mutation_position": 192,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "liaR_D191N"
+  },
+  {
+   "mutation_position": 82,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "parC_S80I"
+  },
+  {
+   "mutation_position": 82,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "parC_S80R"
+  },
+  {
+   "mutation_position": 86,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "parC_E84A"
+  },
+  {
+   "mutation_position": 86,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "parC_E84K"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "gyrA_S83I"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "gyrA_S83L"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "gyrA_S83N"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "gyrA_S83R"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "gyrA_S83Y"
+  },
+  {
+   "mutation_position": 88,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "gyrA_E87G"
+  },
+  {
+   "mutation_position": 88,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "gyrA_E87K"
+  },
+  {
+   "mutation_position": 88,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "gyrA_E87L"
+  },
+  {
+   "mutation_position": 88,
+   "organism": "Enterococcus_faecalis",
+   "symbol": "gyrA_E87Y"
+  },
+  {
+   "mutation_position": 82,
+   "organism": "Enterococcus_faecium",
+   "symbol": "parC_S80I"
+  },
+  {
+   "mutation_position": 82,
+   "organism": "Enterococcus_faecium",
+   "symbol": "parC_S80R"
+  },
+  {
+   "mutation_position": 86,
+   "organism": "Enterococcus_faecium",
+   "symbol": "parC_E84A"
+  },
+  {
+   "mutation_position": 86,
+   "organism": "Enterococcus_faecium",
+   "symbol": "parC_E84K"
+  },
+  {
+   "mutation_position": 86,
+   "organism": "Enterococcus_faecium",
+   "symbol": "parC_E84T"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecium",
+   "symbol": "gyrA_S83I"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecium",
+   "symbol": "gyrA_S83L"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecium",
+   "symbol": "gyrA_S83N"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecium",
+   "symbol": "gyrA_S83R"
+  },
+  {
+   "mutation_position": 84,
+   "organism": "Enterococcus_faecium",
+   "symbol": "gyrA_S83Y"
+  },
+  {
+   "mutation_position": 88,
+   "organism": "Enterococcus_faecium",
+   "symbol": "gyrA_E87G"
+  },
+  {
+   "mutation_position": 88,
+   "organism": "Enterococcus_faecium",
+   "symbol": "gyrA_E87K"
+  },
+  {
+   "mutation_position": 88,
+   "organism": "Enterococcus_faecium",
+   "symbol": "gyrA_E87L"
+  },
+  {
+   "mutation_position": 98,
+   "organism": "Enterococcus_faecium",
+   "symbol": "gyrA_S97N"
+  }
+ ],
+ "skipped": 0,
+ "tool": "refcheck.claims",
+ "verdicts": {
+  "PASS": 15
+ }
+}

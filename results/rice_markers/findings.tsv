@@ -1,0 +1,31 @@
+source	item	gene	kind	status	expected	observed	note	extra
+locus	cyt_b	cyt_b	cds_integrity	ok				+ 311..1492
+locus	cyt_b	cyt_b	gff_phase	ok	[0]	[0]		
+locus	CYP51	CYP51	cds_integrity	ok				+ 101..1648
+locus	CYP51	CYP51	gff_phase	ok	[0]	[0]		
+locus	Bos1	Bos1	cds_integrity	ok				+ 773..1628,1707..2566,2800..3066,3127..4620,4721..5167
+locus	Bos1	Bos1	gff_phase	ok	[0, 2, 0, 0, 0]	[0, 2, 0, 0, 0]		
+locus	AVR_Pita	AVR_Pita	cds_integrity	ok				+ 101..303,360..709,798..840,906..984
+locus	AVR_Pita	AVR_Pita	gff_phase	ok	[0, 1, 2, 1]	[0, 1, 2, 1]		
+locus	AVR_Co39	AVR_Co39	annotation	not_found			в GFF нет CDS для этого контига	
+marker	cyt_b:G143A	cyt_b	marker_number	ok	143	143	номер в имени vs номер кодона по аннотации	
+marker	cyt_b:G143A	cyt_b	marker_name_ref	ok	G	G	буква в имени vs ref_aa	
+marker	cyt_b:G143A	cyt_b	marker_name_alt	ok	A	A	буква в имени vs alt_aa	
+marker	cyt_b:G143A	cyt_b	marker_ref_codon	ok	GGT	GGT	ref_codon vs референс	
+marker	cyt_b:G143A	cyt_b	marker_ref_aa	ok	Gly143	Gly143	ref_aa vs трансляция референса, таблица 4	
+marker	cyt_b:G143A	cyt_b	marker_alt_aa	ok	Ala	Ala	трансляция alt_codon, таблица 4	
+marker	cyt_b:G143A	cyt_b	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	cyt_b:F129L	cyt_b	marker_number	ok	129	129	номер в имени vs номер кодона по аннотации	
+marker	cyt_b:F129L	cyt_b	marker_name_ref	ok	F	F	буква в имени vs ref_aa	
+marker	cyt_b:F129L	cyt_b	marker_name_alt	ok	L	L	буква в имени vs alt_aa	
+marker	cyt_b:F129L	cyt_b	marker_ref_codon	ok	TTC	TTC	ref_codon vs референс	
+marker	cyt_b:F129L	cyt_b	marker_ref_aa	ok	Phe129	Phe129	ref_aa vs трансляция референса, таблица 4	
+marker	cyt_b:F129L	cyt_b	marker_alt_aa	ok	Leu	Leu	трансляция alt_codon, таблица 4	
+marker	cyt_b:F129L	cyt_b	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 1, отличия ref/alt: [1]		
+marker	CYP51:R158K	CYP51	marker_number	ok	158	158	номер в имени vs номер кодона по аннотации	
+marker	CYP51:R158K	CYP51	marker_name_ref	ok	R	R	буква в имени vs ref_aa	
+marker	CYP51:R158K	CYP51	marker_name_alt	ok	K	K	буква в имени vs alt_aa	
+marker	CYP51:R158K	CYP51	marker_ref_codon	ok	AGG	AGG	ref_codon vs референс	
+marker	CYP51:R158K	CYP51	marker_ref_aa	ok	Arg158	Arg158	ref_aa vs трансляция референса, таблица 1	
+marker	CYP51:R158K	CYP51	marker_alt_aa	ok	Lys	Lys	трансляция alt_codon, таблица 1	
+marker	CYP51:R158K	CYP51	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		

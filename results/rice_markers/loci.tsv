@@ -1,0 +1,5 @@
+locus	strand	segments	length	table	length_mod3	start_ok	stop_ok	internal_stops	has_N
+cyt_b	+	311..1492	1182	4	true	true	true	0	false
+CYP51	+	101..1648	1548	1	true	true	true	0	false
+Bos1	+	773..1628,1707..2566,2800..3066,3127..4620,4721..5167	3924	1	true	true	true	0	false
+AVR_Pita	+	101..303,360..709,798..840,906..984	675	1	true	true	true	0	false

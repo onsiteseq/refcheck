@@ -1,0 +1,3 @@
+source	item	gene	kind	status	expected	observed	note	extra	reason
+claim	KJ654046.1	cox1	genome_base	ok	A			1 Diagnostic only: the annotated translation starts Asn because codon_start=2; this genome path does not apply that offset	
+claim	KJ654046.1	cox1	ref_residue	mismatch	Asn1	Lys1		1 Diagnostic only: the annotated translation starts Asn because codon_start=2; this genome path does not apply that offset	

@@ -1,0 +1,33 @@
+source	item	gene	kind	status	expected	observed	note	extra
+locus	PiCesA3	PiCesA3	cds_integrity	ok				+ 213..3641
+locus	PiCesA3	PiCesA3	gff_phase	ok	[0]	[0]		
+locus	RPA190	RPA190	cds_integrity	ok				- 1..5436
+locus	RPA190	RPA190	gff_phase	ok	[0]	[0]		
+marker	PiCesA3:G1105S	PiCesA3	marker_number	ok	1105	1105	номер в имени vs номер кодона по аннотации	
+marker	PiCesA3:G1105S	PiCesA3	marker_name_ref	ok	G	G	буква в имени vs ref_aa	
+marker	PiCesA3:G1105S	PiCesA3	marker_name_alt	ok	S	S	буква в имени vs alt_aa	
+marker	PiCesA3:G1105S	PiCesA3	marker_ref_codon	ok	GGC	GGC	ref_codon vs референс	
+marker	PiCesA3:G1105S	PiCesA3	marker_ref_aa	ok	Gly1105	Gly1105	ref_aa vs трансляция референса, таблица 1	
+marker	PiCesA3:G1105S	PiCesA3	marker_alt_aa	ok	Ser	Ser	трансляция alt_codon, таблица 1	
+marker	PiCesA3:G1105S	PiCesA3	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 1, отличия ref/alt: [1]		
+marker	PiCesA3:G1105V	PiCesA3	marker_number	ok	1105	1105	номер в имени vs номер кодона по аннотации	
+marker	PiCesA3:G1105V	PiCesA3	marker_name_ref	ok	G	G	буква в имени vs ref_aa	
+marker	PiCesA3:G1105V	PiCesA3	marker_name_alt	ok	V	V	буква в имени vs alt_aa	
+marker	PiCesA3:G1105V	PiCesA3	marker_ref_codon	ok	GGC	GGC	ref_codon vs референс	
+marker	PiCesA3:G1105V	PiCesA3	marker_ref_aa	ok	Gly1105	Gly1105	ref_aa vs трансляция референса, таблица 1	
+marker	PiCesA3:G1105V	PiCesA3	marker_alt_aa	ok	Val	Val	трансляция alt_codon, таблица 1	
+marker	PiCesA3:G1105V	PiCesA3	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	PiCesA3:G1105A	PiCesA3	marker_number	ok	1105	1105	номер в имени vs номер кодона по аннотации	
+marker	PiCesA3:G1105A	PiCesA3	marker_name_ref	ok	G	G	буква в имени vs ref_aa	
+marker	PiCesA3:G1105A	PiCesA3	marker_name_alt	ok	A	A	буква в имени vs alt_aa	
+marker	PiCesA3:G1105A	PiCesA3	marker_ref_codon	ok	GGC	GGC	ref_codon vs референс	
+marker	PiCesA3:G1105A	PiCesA3	marker_ref_aa	ok	Gly1105	Gly1105	ref_aa vs трансляция референса, таблица 1	
+marker	PiCesA3:G1105A	PiCesA3	marker_alt_aa	ok	Ala	Ala	трансляция alt_codon, таблица 1	
+marker	PiCesA3:G1105A	PiCesA3	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	RPA190:Y382F	RPA190	marker_number	ok	382	382	номер в имени vs номер кодона по аннотации	
+marker	RPA190:Y382F	RPA190	marker_name_ref	ok	Y	Y	буква в имени vs ref_aa	
+marker	RPA190:Y382F	RPA190	marker_name_alt	ok	F	F	буква в имени vs alt_aa	
+marker	RPA190:Y382F	RPA190	marker_ref_codon	ok	TAT	TAT	ref_codon vs референс	
+marker	RPA190:Y382F	RPA190	marker_ref_aa	ok	Tyr382	Tyr382	ref_aa vs трансляция референса, таблица 1	
+marker	RPA190:Y382F	RPA190	marker_alt_aa	ok	Phe	Phe	трансляция alt_codon, таблица 1	
+marker	RPA190:Y382F	RPA190	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		

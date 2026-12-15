@@ -1,0 +1,14 @@
+{
+ "compared_positions": 1542,
+ "consumer": "onsiteseq_bact_amr (движок А)",
+ "date": "2026-12-01",
+ "differs": 72,
+ "matched": 1470,
+ "mutations_in_proteins_without_hit": 22,
+ "note": "Геном панели используется движком А только для определения вида (ANI); мутации считает AMRFinderPlus от своих эталонов.",
+ "packs_total": 17,
+ "packs_with_differences": 7,
+ "panel_carries_catalogue_alt": 31,
+ "positions_outside_alignment": 9,
+ "tool": "panel_vs_db_proteins"
+}

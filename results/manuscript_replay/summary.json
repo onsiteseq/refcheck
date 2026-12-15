@@ -1,0 +1,18 @@
+{
+  "analyses": [
+    "BRCA",
+    "CIViC + depletion",
+    "MAVISp"
+  ],
+  "evidence_path": "evidence",
+  "evidence_revision": "a1e3b1f",
+  "lock_sha256": "ceda3755b4738ed3c3fdf1081acf2fabdad2921323c256e8d87c9e7b9ffb211f",
+  "schema": "onsiteseq-step-summary/1",
+  "scope": "Pinned study replay on reduced inputs; no upstream authenticity or clinical assessment.",
+  "status": "ok",
+  "tool": "refcheck.manuscript_replay",
+  "verdict": "PASS",
+  "verified_inputs": 15,
+  "verified_outputs": 12,
+  "version": "0.1.0"
+}

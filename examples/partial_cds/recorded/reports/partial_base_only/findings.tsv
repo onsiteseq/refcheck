@@ -1,0 +1,2 @@
+source	item	gene	kind	status	expected	observed	note	extra	reason
+claim	KJ654046.1		genome_base	ok	A			1 Annotated partial CDS <1..>660 with codon_start=2; only the sequence base is asserted	

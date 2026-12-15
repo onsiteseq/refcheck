@@ -1,0 +1,38 @@
+{
+  "annotation_origin": "Curated protein-to-genome miniprot 0.18-r281 alignment from source pack; not an independent reannotation",
+  "assembly": "GCA_002952155.1",
+  "assembly_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_002952155.1/",
+  "chromosome": "CP022030.1",
+  "coordinate_conversion": "example_position = original_position - 1345474 + 1; strand/phases unchanged",
+  "distribution": "NCBI reference sequence excerpt and locally curated annotation/marker; no patient reads or full genome included. Source-pack BSD-3-Clause notice retained in SOURCE_LICENSE.txt.",
+  "example": "alternaria-sdhb-numbering",
+  "extracted_bases": 1083,
+  "fixture_sha256": {
+    "annotation.gff": "d364051a45c9f5629e4d24bd6555682abcece35f89e2f3d72a777bacd27d3613",
+    "markers.tsv": "b57dc6befddb9ace41728fd1edfd5ec4cd334beb9761d82ed930fa6474526fd9",
+    "reference.fasta": "831b24a79ed09059a8c1bb45ff48729ad4080c316966b89a5f471093356035d6"
+  },
+  "genomic_interval_1based_inclusive": [
+    1345474,
+    1346556
+  ],
+  "literature": [
+    "https://pubmed.ncbi.nlm.nih.gov/23901829/",
+    "https://pubmed.ncbi.nlm.nih.gov/30673534/",
+    "https://pubmed.ncbi.nlm.nih.gov/31545700/"
+  ],
+  "marker_interpretation_source": "Source pack records NL03003 H277 and literature H278 as corresponding residues; this example does not independently prove that correspondence",
+  "pack_version": "0.1.0",
+  "protein_alignment_target": "XP_018386725.1",
+  "schema": "refcheck-example-provenance/1",
+  "source_commit": "aa03c9a5e234b59a2424a56a34b4d7ee08fd76ed",
+  "source_pack": "packs/alternaria_solani",
+  "source_repository": "https://gitverse.ru/onsiteseq/onsiteseq_agro",
+  "source_sha256": {
+    "markers.tsv": "45ce94ac756b5c70e5078568b722ffe71ddc5bc9e748be7f7c6d127d5e28a5e6",
+    "refcheck.gff": "ee9e8d3cb038fab35a119dc3817f5bc080977e940424fabbce84c7f5a1a1d4d0",
+    "references/source/nl03003.fna.gz": "a13a65aa003bc722dccf6f077a5d1e93c7f40d47d531df0f53a80498d4c4716c",
+    "references/source/sdh_miniprot.gff": "af9f7bf7ed2d2b68f4fc9c9631dc0f439f72213fcb1dcf962e8a8b4bd9629bbe"
+  },
+  "strain": "NL03003"
+}

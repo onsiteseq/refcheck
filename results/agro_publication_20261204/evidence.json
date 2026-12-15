@@ -1,0 +1,164 @@
+{
+  "agro_commit": "fa10a7ba508b9fc936de87b6838c86a2a9e6b7dc",
+  "binary_sha256": "5e33fac22c566497b7c4c224d4e2193ee4befeeeec2005f45b5c2249e67b058c",
+  "cases": {
+    "botrytis": {
+      "command": [
+        "refcheck",
+        "markers",
+        "--fasta",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/botrytis_cinerea/refcheck.fasta",
+        "--gff",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/botrytis_cinerea/refcheck.gff",
+        "--markers",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/botrytis_cinerea/markers.tsv",
+        "--table",
+        "1",
+        "--locus-table",
+        "cytb=4",
+        "--out",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_lean/refcheck/results/agro_publication_20261204/botrytis"
+      ],
+      "exit_code": 0,
+      "inputs": {
+        "fasta": {
+          "path_in_pack": "refcheck.fasta",
+          "sha256": "4d17618522a59bd3a0d8d2a12588f12d810611b244b458dc250ede5cff5fb45e"
+        },
+        "gff": {
+          "path_in_pack": "refcheck.gff",
+          "sha256": "dc0a42f8d9a891041f062fd81f5d52ad9709da651e252651ad1375aef384ea34"
+        },
+        "markers": {
+          "path_in_pack": "markers.tsv",
+          "sha256": "b6df398fec9d8f0a9d71dc7ed55a2900f8b120b2b8305865d3604f8b35fd0330"
+        }
+      },
+      "ok": 117,
+      "reports_sha256": {
+        "findings.tsv": "7858051572d772424b61699c60e91c5dee3f1dbd732c77a5eca948c8a5b0d070",
+        "loci.tsv": "69d976045275e45623935c9fb53b9169e46a7e46f5a80552f0c81530a74395a6",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.txt": "e8414034ad29a802c8bcc93478cd89cfdaf38964e0ee9f481d97729782646e8a",
+        "summary.json": "fa393b0b8aeff5a68d5a70e3e74026f35246c297b3b752ae9a2bffa63661a706"
+      },
+      "unsupported": 0
+    },
+    "botrytis_injected": {
+      "category": "Deliberate inconsistent wild-type encoding, not an error discovered in the curated pack",
+      "changed_fields": {
+        "alt_aa": "A",
+        "alt_codon": "GCG",
+        "marker": "E198A",
+        "ref_aa": "E",
+        "ref_codon": "GAG"
+      },
+      "command": [
+        "refcheck",
+        "markers",
+        "--fasta",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/botrytis_cinerea/refcheck.fasta",
+        "--gff",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/botrytis_cinerea/refcheck.gff",
+        "--markers",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_lean/refcheck/results/agro_publication_20261204/botrytis-injected-markers.tsv",
+        "--table",
+        "1",
+        "--locus-table",
+        "cytb=4",
+        "--out",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_lean/refcheck/results/agro_publication_20261204/botrytis_injected"
+      ],
+      "exit_code": 1,
+      "markers_sha256": "405d48cb0ec5607b326af17ac0584ac3e3111fc09ab520b517f9443dc20c3c62",
+      "mismatches": [
+        {
+          "expected": "GAG",
+          "extra": "",
+          "gene": "BCIN_01g08040",
+          "item": "BCIN_01g08040:E198A",
+          "kind": "marker_ref_codon",
+          "note": "ref_codon vs референс",
+          "observed": "GCG",
+          "source": "marker",
+          "status": "mismatch"
+        },
+        {
+          "expected": "Glu198",
+          "extra": "",
+          "gene": "BCIN_01g08040",
+          "item": "BCIN_01g08040:E198A",
+          "kind": "marker_ref_aa",
+          "note": "ref_aa vs трансляция референса, таблица 1",
+          "observed": "Ala198",
+          "source": "marker",
+          "status": "mismatch"
+        }
+      ],
+      "reports_sha256": {
+        "findings.tsv": "dbba1a8c8400b9b1bc1da9659fbaeea5a0bcf08c176d83c8ad9cc7c5177cc085",
+        "loci.tsv": "69d976045275e45623935c9fb53b9169e46a7e46f5a80552f0c81530a74395a6",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.txt": "97120d7831d2233f0940c9d05c60a8957245f0ea935d3b19e6bbc6c313dff4d3",
+        "summary.json": "e64dcbdf2b76cef422c653f58c53eb44f648e2b39dba6e17b011f0c6457731aa"
+      }
+    },
+    "phytophthora": {
+      "command": [
+        "refcheck",
+        "markers",
+        "--fasta",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/phytophthora_infestans/references/targets.fasta",
+        "--gff",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/phytophthora_infestans/references/targets.gff",
+        "--markers",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/phytophthora_infestans/markers.tsv",
+        "--table",
+        "1",
+        "--out",
+        "/home/gorbenkoteh/onsiteseq/onsiteseq_lean/refcheck/results/agro_publication_20261204/phytophthora"
+      ],
+      "exit_code": 0,
+      "inputs": {
+        "fasta": {
+          "path_in_pack": "references/targets.fasta",
+          "sha256": "1592606e229a1d81d6ceadbbca0409f6d7fba3eb7fb4d345bafd36faf03a1e59"
+        },
+        "gff": {
+          "path_in_pack": "references/targets.gff",
+          "sha256": "7bcb7da7efddc6721fd0074474ac628affefb78d0a606b32199f937ebe7cee28"
+        },
+        "markers": {
+          "path_in_pack": "markers.tsv",
+          "sha256": "4975e48a8abba76a50971296b00b38e2ee44b28d16d9eda56d53ab060983d0fb"
+        }
+      },
+      "ok": 32,
+      "reports_sha256": {
+        "findings.tsv": "0fc7d6f4ac52f50a9dafdbc8aa26b0b0370e90f12aa8455d7a7268dc3c549c00",
+        "loci.tsv": "45fefcaf4dac87dccea95f1a58d3f74e9b7c4d0a460aeddbb9782263f3de1350",
+        "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.txt": "474628a796e0b4cc57637807f0ad481609ceff70aa0f2bd3cdf915e06c14aedd",
+        "summary.json": "74bd9b0a3ebafc42123d77257925751c1c8828509c6c2f880585ae6ea25c2d2d"
+      },
+      "unsupported": 0
+    }
+  },
+  "date": "2026-12-04",
+  "schema": "refcheck-agro-evidence/1",
+  "scope": "Supported single-base markers and CDS checks only; no phenotype or read-level validation. External full inputs are NOT redistributed here.",
+  "sources_sha256": {
+    "Main.lean": "775a7ab0979b11ea5895dbe10cee477c557809362935f2cf7c03b83320001dd2",
+    "RefCheck/Allele.lean": "d6fe55814d39f8738fd14c8a1c787e6cad0cacca434b06fab662acfabd42365c",
+    "RefCheck/Check.lean": "802c54008c10b71367bf6a1ff0021488d0879c540c967fa116aafd1f5ab3a1b2",
+    "RefCheck/Code.lean": "0e881795e6c036fdaef9a078fa1a7f204c4cf3dd82d659ef988ab762bfca741a",
+    "RefCheck/Locus.lean": "64343e64a9079026b8a2b6744d1731d07b56ec85c61f6a5758943224d8008425",
+    "RefCheck/Nuc.lean": "d65c92b7b0686f330f69846df10b8fe382477e4677d7ae6f25ac1e1216f83360",
+    "RefCheck/Parse.lean": "86c88f0d657016c3023f5774b2495f5841e37f99e33e74c614985394f50038ee",
+    "RefCheck/Protein.lean": "713e4ea158a82656c7337287274490fba962f6d09d216a535c38cb97b3ade303",
+    "RefCheck/Report.lean": "087af4d404e1c83b2bc859021ff8f825d100cb16be186f07ced28dd77634e027",
+    "RefCheck/Run.lean": "1f27c93bb4bd5965bb1b17b16272db617c78b05e1759e1f5289a5fcd6368af95",
+    "RefCheck/Tests.lean": "d16d2d4a12f9da5dc98e44a009d49810a71072d58ca10f71dd208f13dab4ead0"
+  },
+  "toolchain": "leanprover/lean4:v4.36.0"
+}

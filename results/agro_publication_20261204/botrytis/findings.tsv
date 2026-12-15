@@ -1,0 +1,118 @@
+source	item	gene	kind	status	expected	observed	note	extra
+locus	BCIN_01g04980	BCIN_01g04980	cds_integrity	ok				+ 1792140..1792569,1792626..1793098
+locus	BCIN_01g04980	BCIN_01g04980	gff_phase	ok	[0, 2]	[0, 2]		
+locus	BCIN_01g06260	BCIN_01g06260	cds_integrity	ok				- 2200193..2200219,2200280..2200708,2200764..2202029,2202233..2203599,2203666..2203810,2203865..2204578
+locus	BCIN_01g06260	BCIN_01g06260	gff_phase	ok	[0, 0, 2, 0, 0, 0]	[0, 0, 2, 0, 0, 0]		
+locus	BCIN_01g08040	BCIN_01g08040	cds_integrity	ok				+ 2812131..2812142,2812278..2812301,2812355..2812380,2812450..2812491,2812548..2812602,2812655..2813445,2813502..2813895
+locus	BCIN_01g08040	BCIN_01g08040	gff_phase	ok	[0, 0, 0, 1, 1, 0, 1]	[0, 0, 0, 1, 1, 0, 1]		
+locus	BCIN_02g03080	BCIN_02g03080	cds_integrity	ok				- 1110525..1110966,1111021..1111108,1111197..1111236
+locus	BCIN_02g03080	BCIN_02g03080	gff_phase	ok	[0, 2, 1]	[0, 2, 1]		
+locus	BCIN_03g05110	BCIN_03g05110	cds_integrity	ok				+ 1722952..1723016,1723096..1724638
+locus	BCIN_03g05110	BCIN_03g05110	gff_phase	ok	[0, 1]	[0, 1]		
+locus	cytb	cytb	cds_integrity	ok				+ 51955..52155,53749..53940,55307..55342,56548..56608,57877..58562
+locus	cytb	cytb	gff_phase	ok	[0, 0, 0, 0, 2]	[0, 0, 0, 0, 2]		
+marker	BCIN_01g08040:A198E	BCIN_01g08040	marker_number	ok	198	198	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g08040:A198E	BCIN_01g08040	marker_name_ref	ok	A	A	буква в имени vs ref_aa	
+marker	BCIN_01g08040:A198E	BCIN_01g08040	marker_name_alt	ok	E	E	буква в имени vs alt_aa	
+marker	BCIN_01g08040:A198E	BCIN_01g08040	marker_ref_codon	ok	GCG	GCG	ref_codon vs референс	
+marker	BCIN_01g08040:A198E	BCIN_01g08040	marker_ref_aa	ok	Ala198	Ala198	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g08040:A198E	BCIN_01g08040	marker_alt_aa	ok	Glu	Glu	трансляция alt_codon, таблица 1	
+marker	BCIN_01g08040:A198E	BCIN_01g08040	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g08040:A198V	BCIN_01g08040	marker_number	ok	198	198	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g08040:A198V	BCIN_01g08040	marker_name_ref	ok	A	A	буква в имени vs ref_aa	
+marker	BCIN_01g08040:A198V	BCIN_01g08040	marker_name_alt	ok	V	V	буква в имени vs alt_aa	
+marker	BCIN_01g08040:A198V	BCIN_01g08040	marker_ref_codon	ok	GCG	GCG	ref_codon vs референс	
+marker	BCIN_01g08040:A198V	BCIN_01g08040	marker_ref_aa	ok	Ala198	Ala198	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g08040:A198V	BCIN_01g08040	marker_alt_aa	ok	Val	Val	трансляция alt_codon, таблица 1	
+marker	BCIN_01g08040:A198V	BCIN_01g08040	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g08040:F200Y	BCIN_01g08040	marker_number	ok	200	200	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g08040:F200Y	BCIN_01g08040	marker_name_ref	ok	F	F	буква в имени vs ref_aa	
+marker	BCIN_01g08040:F200Y	BCIN_01g08040	marker_name_alt	ok	Y	Y	буква в имени vs alt_aa	
+marker	BCIN_01g08040:F200Y	BCIN_01g08040	marker_ref_codon	ok	TTC	TTC	ref_codon vs референс	
+marker	BCIN_01g08040:F200Y	BCIN_01g08040	marker_ref_aa	ok	Phe200	Phe200	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g08040:F200Y	BCIN_01g08040	marker_alt_aa	ok	Tyr	Tyr	трансляция alt_codon, таблица 1	
+marker	BCIN_01g08040:F200Y	BCIN_01g08040	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g06260:I365S	BCIN_01g06260	marker_number	ok	365	365	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g06260:I365S	BCIN_01g06260	marker_name_ref	ok	I	I	буква в имени vs ref_aa	
+marker	BCIN_01g06260:I365S	BCIN_01g06260	marker_name_alt	ok	S	S	буква в имени vs alt_aa	
+marker	BCIN_01g06260:I365S	BCIN_01g06260	marker_ref_codon	ok	ATC	ATC	ref_codon vs референс	
+marker	BCIN_01g06260:I365S	BCIN_01g06260	marker_ref_aa	ok	Ile365	Ile365	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g06260:I365S	BCIN_01g06260	marker_alt_aa	ok	Ser	Ser	трансляция alt_codon, таблица 1	
+marker	BCIN_01g06260:I365S	BCIN_01g06260	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g06260:I365N	BCIN_01g06260	marker_number	ok	365	365	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g06260:I365N	BCIN_01g06260	marker_name_ref	ok	I	I	буква в имени vs ref_aa	
+marker	BCIN_01g06260:I365N	BCIN_01g06260	marker_name_alt	ok	N	N	буква в имени vs alt_aa	
+marker	BCIN_01g06260:I365N	BCIN_01g06260	marker_ref_codon	ok	ATC	ATC	ref_codon vs референс	
+marker	BCIN_01g06260:I365N	BCIN_01g06260	marker_ref_aa	ok	Ile365	Ile365	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g06260:I365N	BCIN_01g06260	marker_alt_aa	ok	Asn	Asn	трансляция alt_codon, таблица 1	
+marker	BCIN_01g06260:I365N	BCIN_01g06260	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g06260:Q369P	BCIN_01g06260	marker_number	ok	369	369	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g06260:Q369P	BCIN_01g06260	marker_name_ref	ok	Q	Q	буква в имени vs ref_aa	
+marker	BCIN_01g06260:Q369P	BCIN_01g06260	marker_name_alt	ok	P	P	буква в имени vs alt_aa	
+marker	BCIN_01g06260:Q369P	BCIN_01g06260	marker_ref_codon	ok	CAG	CAG	ref_codon vs референс	
+marker	BCIN_01g06260:Q369P	BCIN_01g06260	marker_ref_aa	ok	Gln369	Gln369	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g06260:Q369P	BCIN_01g06260	marker_alt_aa	ok	Pro	Pro	трансляция alt_codon, таблица 1	
+marker	BCIN_01g06260:Q369P	BCIN_01g06260	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g06260:N373S	BCIN_01g06260	marker_number	ok	373	373	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g06260:N373S	BCIN_01g06260	marker_name_ref	ok	N	N	буква в имени vs ref_aa	
+marker	BCIN_01g06260:N373S	BCIN_01g06260	marker_name_alt	ok	S	S	буква в имени vs alt_aa	
+marker	BCIN_01g06260:N373S	BCIN_01g06260	marker_ref_codon	ok	AAC	AAC	ref_codon vs референс	
+marker	BCIN_01g06260:N373S	BCIN_01g06260	marker_ref_aa	ok	Asn373	Asn373	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g06260:N373S	BCIN_01g06260	marker_alt_aa	ok	Ser	Ser	трансляция alt_codon, таблица 1	
+marker	BCIN_01g06260:N373S	BCIN_01g06260	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g04980:P225L	BCIN_01g04980	marker_number	ok	225	225	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g04980:P225L	BCIN_01g04980	marker_name_ref	ok	P	P	буква в имени vs ref_aa	
+marker	BCIN_01g04980:P225L	BCIN_01g04980	marker_name_alt	ok	L	L	буква в имени vs alt_aa	
+marker	BCIN_01g04980:P225L	BCIN_01g04980	marker_ref_codon	ok	CCC	CCC	ref_codon vs референс	
+marker	BCIN_01g04980:P225L	BCIN_01g04980	marker_ref_aa	ok	Pro225	Pro225	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g04980:P225L	BCIN_01g04980	marker_alt_aa	ok	Leu	Leu	трансляция alt_codon, таблица 1	
+marker	BCIN_01g04980:P225L	BCIN_01g04980	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g04980:N230I	BCIN_01g04980	marker_number	ok	230	230	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g04980:N230I	BCIN_01g04980	marker_name_ref	ok	N	N	буква в имени vs ref_aa	
+marker	BCIN_01g04980:N230I	BCIN_01g04980	marker_name_alt	ok	I	I	буква в имени vs alt_aa	
+marker	BCIN_01g04980:N230I	BCIN_01g04980	marker_ref_codon	ok	AAC	AAC	ref_codon vs референс	
+marker	BCIN_01g04980:N230I	BCIN_01g04980	marker_ref_aa	ok	Asn230	Asn230	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g04980:N230I	BCIN_01g04980	marker_alt_aa	ok	Ile	Ile	трансляция alt_codon, таблица 1	
+marker	BCIN_01g04980:N230I	BCIN_01g04980	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g04980:H272R	BCIN_01g04980	marker_number	ok	272	272	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g04980:H272R	BCIN_01g04980	marker_name_ref	ok	H	H	буква в имени vs ref_aa	
+marker	BCIN_01g04980:H272R	BCIN_01g04980	marker_name_alt	ok	R	R	буква в имени vs alt_aa	
+marker	BCIN_01g04980:H272R	BCIN_01g04980	marker_ref_codon	ok	CAC	CAC	ref_codon vs референс	
+marker	BCIN_01g04980:H272R	BCIN_01g04980	marker_ref_aa	ok	His272	His272	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g04980:H272R	BCIN_01g04980	marker_alt_aa	ok	Arg	Arg	трансляция alt_codon, таблица 1	
+marker	BCIN_01g04980:H272R	BCIN_01g04980	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_01g04980:H272Y	BCIN_01g04980	marker_number	ok	272	272	номер в имени vs номер кодона по аннотации	
+marker	BCIN_01g04980:H272Y	BCIN_01g04980	marker_name_ref	ok	H	H	буква в имени vs ref_aa	
+marker	BCIN_01g04980:H272Y	BCIN_01g04980	marker_name_alt	ok	Y	Y	буква в имени vs alt_aa	
+marker	BCIN_01g04980:H272Y	BCIN_01g04980	marker_ref_codon	ok	CAC	CAC	ref_codon vs референс	
+marker	BCIN_01g04980:H272Y	BCIN_01g04980	marker_ref_aa	ok	His272	His272	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_01g04980:H272Y	BCIN_01g04980	marker_alt_aa	ok	Tyr	Tyr	трансляция alt_codon, таблица 1	
+marker	BCIN_01g04980:H272Y	BCIN_01g04980	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 1, отличия ref/alt: [1]		
+marker	BCIN_02g03080:P80H	BCIN_02g03080	marker_number	ok	80	80	номер в имени vs номер кодона по аннотации	
+marker	BCIN_02g03080:P80H	BCIN_02g03080	marker_name_ref	ok	P	P	буква в имени vs ref_aa	
+marker	BCIN_02g03080:P80H	BCIN_02g03080	marker_name_alt	ok	H	H	буква в имени vs alt_aa	
+marker	BCIN_02g03080:P80H	BCIN_02g03080	marker_ref_codon	ok	CCT	CCT	ref_codon vs референс	
+marker	BCIN_02g03080:P80H	BCIN_02g03080	marker_ref_aa	ok	Pro80	Pro80	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_02g03080:P80H	BCIN_02g03080	marker_alt_aa	ok	His	His	трансляция alt_codon, таблица 1	
+marker	BCIN_02g03080:P80H	BCIN_02g03080	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_03g05110:F412S	BCIN_03g05110	marker_number	ok	412	412	номер в имени vs номер кодона по аннотации	
+marker	BCIN_03g05110:F412S	BCIN_03g05110	marker_name_ref	ok	F	F	буква в имени vs ref_aa	
+marker	BCIN_03g05110:F412S	BCIN_03g05110	marker_name_alt	ok	S	S	буква в имени vs alt_aa	
+marker	BCIN_03g05110:F412S	BCIN_03g05110	marker_ref_codon	ok	TTC	TTC	ref_codon vs референс	
+marker	BCIN_03g05110:F412S	BCIN_03g05110	marker_ref_aa	ok	Phe412	Phe412	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_03g05110:F412S	BCIN_03g05110	marker_alt_aa	ok	Ser	Ser	трансляция alt_codon, таблица 1	
+marker	BCIN_03g05110:F412S	BCIN_03g05110	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	BCIN_03g05110:T63I	BCIN_03g05110	marker_number	ok	63	63	номер в имени vs номер кодона по аннотации	
+marker	BCIN_03g05110:T63I	BCIN_03g05110	marker_name_ref	ok	T	T	буква в имени vs ref_aa	
+marker	BCIN_03g05110:T63I	BCIN_03g05110	marker_name_alt	ok	I	I	буква в имени vs alt_aa	
+marker	BCIN_03g05110:T63I	BCIN_03g05110	marker_ref_codon	ok	ACA	ACA	ref_codon vs референс	
+marker	BCIN_03g05110:T63I	BCIN_03g05110	marker_ref_aa	ok	Thr63	Thr63	ref_aa vs трансляция референса, таблица 1	
+marker	BCIN_03g05110:T63I	BCIN_03g05110	marker_alt_aa	ok	Ile	Ile	трансляция alt_codon, таблица 1	
+marker	BCIN_03g05110:T63I	BCIN_03g05110	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		
+marker	cytb:G143A	cytb	marker_number	ok	143	143	номер в имени vs номер кодона по аннотации	
+marker	cytb:G143A	cytb	marker_name_ref	ok	G	G	буква в имени vs ref_aa	
+marker	cytb:G143A	cytb	marker_name_alt	ok	A	A	буква в имени vs alt_aa	
+marker	cytb:G143A	cytb	marker_ref_codon	ok	GGT	GGT	ref_codon vs референс	
+marker	cytb:G143A	cytb	marker_ref_aa	ok	Gly143	Gly143	ref_aa vs трансляция референса, таблица 4	
+marker	cytb:G143A	cytb	marker_alt_aa	ok	Ala	Ala	трансляция alt_codon, таблица 4	
+marker	cytb:G143A	cytb	marker_position	ok	position_nt = единственное отличие ref/alt кодона	позиция в кодоне 2, отличия ref/alt: [2]		

@@ -1,0 +1,2 @@
+source	item	gene	kind	status	expected	observed	note	extra	reason
+claim	QB299683.1		genome_base	mismatch	A	G		1 Negative control: the expected base is deliberately changed from G to A	

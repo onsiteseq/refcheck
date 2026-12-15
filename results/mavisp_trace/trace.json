@@ -1,0 +1,43 @@
+{
+  "multi_id_rows": 53,
+  "multi_id_rows_with_distinct_germline_label_strings": 31,
+  "output_rows": 3781,
+  "traces": [
+    {
+      "alleles": [
+        {
+          "g": "NC_000017.10:g.7579316C>G",
+          "id": "1021578",
+          "label": "Uncertain significance"
+        },
+        {
+          "g": "NC_000017.10:g.7579317A>T",
+          "id": "182926",
+          "label": "Likely benign"
+        }
+      ],
+      "input_line": 973,
+      "mutation_key": "C124S",
+      "output_line": 643,
+      "protein": "p.Cys124Ser"
+    },
+    {
+      "alleles": [
+        {
+          "g": "NC_000017.10:g.7578273C>G",
+          "id": "988617",
+          "label": "Likely benign"
+        },
+        {
+          "g": "NC_000017.10:g.7578273C>A",
+          "id": "922531",
+          "label": "Uncertain significance"
+        }
+      ],
+      "input_line": 2260,
+      "mutation_key": "Q192H",
+      "output_line": 1927,
+      "protein": "p.Gln192His"
+    }
+  ]
+}

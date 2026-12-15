@@ -1,0 +1,3 @@
+source	item	gene	kind	status	expected	observed	note	extra	reason
+locus	CP022030.1_window_1345474_1346556	CP022030.1_window_1345474_1346556	annotation	not_found			в GFF нет CDS для этого контига		
+marker	AsSdhB:H277Y	AsSdhB	marker_locus	not_found			локус маркера не найден в GFF		

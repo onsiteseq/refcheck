@@ -1,0 +1,27 @@
+{
+  "lean_synthetic_controls": "PASS",
+  "release_integrity": {
+    "changed": [],
+    "expected_files": 167,
+    "expected_release": {
+      "format_version": "4.2.0",
+      "version": "2026-08-07.1"
+    },
+    "hashes_checked": 167,
+    "hashes_matched": 167,
+    "manifest_sha256": "7ea1c5891f6eedbfa3ec6eb1c3f21d2de8b319ac9e0dd20d7906d1a00c41dc7b",
+    "metadata_matches": true,
+    "missing": [],
+    "observed_release": {
+      "format_version": "4.2.0",
+      "version": "2026-08-07.1"
+    },
+    "unexpected": [],
+    "verdict": "PASS"
+  },
+  "schema": "onsiteseq-step-summary/1",
+  "scope": "Relative to supplied manifest; no upstream authenticity, variant or phenotype validation.",
+  "status": "ok",
+  "tool": "refcheck.release",
+  "version": "0.1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "refcheck-protein-claims/1",
+  "references": [
+    {"reference_id": "fictional", "reference_version": "1", "sequence": "MAVTX", "sha256": "6d391905c74287f2cb27e2e9f516f51169c78189e783c8f42b49d9cecb16ed52"}
+  ],
+  "claims": [
+    {"claim_id": "correct", "reference_id": "fictional", "reference_version": "1", "numbering": "sequence-1-based", "position": 3, "expected": "V"},
+    {"claim_id": "wrong", "reference_id": "fictional", "reference_version": "1", "numbering": "sequence-1-based", "position": 3, "expected": "A"},
+    {"claim_id": "unknown", "reference_id": "fictional", "reference_version": "1", "numbering": "sequence-1-based", "position": 5, "expected": "A"},
+    {"claim_id": "out-of-range", "reference_id": "fictional", "reference_version": "1", "numbering": "sequence-1-based", "position": 6, "expected": "A"},
+    {"claim_id": "missing-version", "reference_id": "fictional", "reference_version": "2", "numbering": "sequence-1-based", "position": 3, "expected": "V"},
+    {"claim_id": "zero-based", "reference_id": "fictional", "reference_version": "1", "numbering": "sequence-0-based", "position": 2, "expected": "V"}
+  ]
+}

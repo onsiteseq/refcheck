@@ -1,0 +1,9 @@
+source	item	gene	kind	status	expected	observed	note	extra
+claim	lineage2.2:1695037	Rv1504c	ref_residue	not_found	F36		гена Rv1504c нет в аннотации	1695037 strand=- gene=Rv1504c
+claim	lineage4:2825466	Rv2509	genome_base	mismatch	A	G	в этой позиции референс несёт alt — маркер назван не от того эталона	2825466 strand=+ gene=Rv2509
+claim	lineage4:2994187	Rv2678c	genome_base	mismatch	C	T	в этой позиции референс несёт alt — маркер назван не от того эталона	2994187 strand=- gene=hemE
+claim	lineage4:3830695	Rv3411c	genome_base	mismatch	G	A	в этой позиции референс несёт alt — маркер назван не от того эталона	3830695 strand=- gene=guaB2
+claim	lineage4.3.4.1:2199684	Rv1949c	ref_residue	not_found	F117		гена Rv1949c нет в аннотации	2199684 strand=- gene=Rv1949c
+claim	lineage4.9:420008	Rv0350	genome_base	mismatch	G	A	в этой позиции референс несёт alt — маркер назван не от того эталона	420008 strand=+ gene=dnaK
+claim	lineage4.9:903913	Rv0809	genome_base	mismatch	C	T	в этой позиции референс несёт alt — маркер назван не от того эталона	903913 strand=+ gene=purM
+claim	lineage4.9:3367765	Rv3009c	genome_base	mismatch	A	G	в этой позиции референс несёт alt — маркер назван не от того эталона	3367765 strand=- gene=gatB

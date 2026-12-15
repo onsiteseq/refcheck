@@ -1,0 +1,50 @@
+{
+  "lean_synthetic_controls": "PASS",
+  "reference_claims": {
+    "checked": 2,
+    "counts": {
+      "MATCH": 1,
+      "MISMATCH": 1,
+      "UNRESOLVED": 3,
+      "UNSUPPORTED": 1
+    },
+    "findings": [
+      {
+        "claim_id": "correct",
+        "verdict": "MATCH"
+      },
+      {
+        "claim_id": "wrong",
+        "verdict": "MISMATCH"
+      },
+      {
+        "claim_id": "unknown",
+        "reason": "outside_sequence_or_unknown_residue",
+        "verdict": "UNRESOLVED"
+      },
+      {
+        "claim_id": "out-of-range",
+        "reason": "outside_sequence_or_unknown_residue",
+        "verdict": "UNRESOLVED"
+      },
+      {
+        "claim_id": "missing-version",
+        "reason": "reference_version_not_found",
+        "verdict": "UNRESOLVED"
+      },
+      {
+        "claim_id": "zero-based",
+        "reason": "unsupported_numbering_or_residue",
+        "verdict": "UNSUPPORTED"
+      }
+    ],
+    "input_sha256": "bf846b24cea45f1748d6d1371c5ca952c17814accec6143dfb7467f6eed475b8",
+    "total": 6,
+    "verdict": "MISMATCH"
+  },
+  "schema": "onsiteseq-step-summary/1",
+  "scope": "Reference residue only; identity and numbering are supplied, not inferred. No variant or phenotype validation.",
+  "status": "needs_decision",
+  "tool": "refcheck.claims",
+  "version": "0.2.0"
+}

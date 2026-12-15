@@ -1,0 +1,6 @@
+##gff-version 3
+CP022030.1_window_1345474_1346556	miniprot	gene	1	1083	1609	-	.	ID=AsSdhB;Name=AsSdhB;locus_tag=AsSdhB
+CP022030.1_window_1345474_1346556	miniprot	CDS	1038	1083	74	-	0	Parent=AsSdhB;locus_tag=AsSdhB;protein_id=XP_018386725.1;Name=AsSdhB
+CP022030.1_window_1345474_1346556	miniprot	CDS	581	979	687	-	2	Parent=AsSdhB;locus_tag=AsSdhB;protein_id=XP_018386725.1;Name=AsSdhB
+CP022030.1_window_1345474_1346556	miniprot	CDS	377	528	262	-	2	Parent=AsSdhB;locus_tag=AsSdhB;protein_id=XP_018386725.1;Name=AsSdhB
+CP022030.1_window_1345474_1346556	miniprot	CDS	1	324	586	-	0	Parent=AsSdhB;locus_tag=AsSdhB;protein_id=XP_018386725.1;Name=AsSdhB

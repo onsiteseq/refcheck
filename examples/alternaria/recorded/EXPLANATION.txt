@@ -1,0 +1,9 @@
+Alternaria / SdhB: reference–catalogue consistency
+
+Correct H277Y: PASS (9 checks).
+Change only H277Y to H278Y: MISMATCH; expected 278, observed 277.
+Remove CDS annotation: INCOMPLETE; the marker cannot be checked.
+
+PASS means consistency of this one marker with the supplied reference and annotation.
+It does not establish a fungicide-resistance phenotype or validate the whole pipeline.
+See evidence.json and reports/*/findings.tsv for exact scope and provenance.

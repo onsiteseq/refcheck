@@ -1,0 +1,135 @@
+{
+  "cases": {
+    "correct": {
+      "checks_mismatch": 0,
+      "checks_not_found": 0,
+      "checks_ok": 9,
+      "checks_unsupported": 0,
+      "command": [
+        "refcheck",
+        "markers",
+        "--fasta",
+        "cases/correct/reference.fasta",
+        "--gff",
+        "cases/correct/annotation.gff",
+        "--markers",
+        "cases/correct/markers.tsv",
+        "--table",
+        "1",
+        "--out",
+        "reports/correct"
+      ],
+      "exit_code": 0,
+      "inputs_sha256": {
+        "annotation.gff": "d364051a45c9f5629e4d24bd6555682abcece35f89e2f3d72a777bacd27d3613",
+        "markers.tsv": "b57dc6befddb9ace41728fd1edfd5ec4cd334beb9761d82ed930fa6474526fd9",
+        "reference.fasta": "831b24a79ed09059a8c1bb45ff48729ad4080c316966b89a5f471093356035d6"
+      },
+      "reports_sha256": {
+        "findings.tsv": "0863203774ba3a3e84b3c7c942ca90fe0722cd91c7d21e108ef614409bf712bf",
+        "loci.tsv": "8f95f74a7fe2e41833aef224c548db6ed92241003184f87c93de9d5bed4c3fd5",
+        "summary.json": "90bcab22000b7e4f93f0e99bb7bf7c5c014d38421ba7ecb6adb2aafdf32ae050"
+      },
+      "scope": "One SdhB marker in one annotated reference window; not phenotype or the whole Agro pack",
+      "verdict": "PASS"
+    },
+    "missing_annotation": {
+      "checks_mismatch": 0,
+      "checks_not_found": 2,
+      "checks_ok": 0,
+      "checks_unsupported": 0,
+      "command": [
+        "refcheck",
+        "markers",
+        "--fasta",
+        "cases/missing_annotation/reference.fasta",
+        "--gff",
+        "cases/missing_annotation/annotation.gff",
+        "--markers",
+        "cases/missing_annotation/markers.tsv",
+        "--table",
+        "1",
+        "--out",
+        "reports/missing_annotation"
+      ],
+      "exit_code": 3,
+      "inputs_sha256": {
+        "annotation.gff": "897007ceaf55680e4fa9d1d9e6ebac641ede633c0a9f2426db36ecbc66177df9",
+        "markers.tsv": "b57dc6befddb9ace41728fd1edfd5ec4cd334beb9761d82ed930fa6474526fd9",
+        "reference.fasta": "831b24a79ed09059a8c1bb45ff48729ad4080c316966b89a5f471093356035d6"
+      },
+      "reports_sha256": {
+        "findings.tsv": "6c33d5ac4d17a7063a680d8d0a77a69f78ea682abe91289fae3e9cf7eb71d748",
+        "loci.tsv": "e76c730f9490bdc8f09fe2aeed0df55f0668747ebb7d104757c18dc05de87b64",
+        "summary.json": "e21645e0b741ad5e6bbae3ac7fd94045ffa9491a207e66e1e0571db31ccf06a6"
+      },
+      "scope": "One SdhB marker in one annotated reference window; not phenotype or the whole Agro pack",
+      "verdict": "INCOMPLETE"
+    },
+    "wrong_number": {
+      "checks_mismatch": 1,
+      "checks_not_found": 0,
+      "checks_ok": 8,
+      "checks_unsupported": 0,
+      "command": [
+        "refcheck",
+        "markers",
+        "--fasta",
+        "cases/wrong_number/reference.fasta",
+        "--gff",
+        "cases/wrong_number/annotation.gff",
+        "--markers",
+        "cases/wrong_number/markers.tsv",
+        "--table",
+        "1",
+        "--out",
+        "reports/wrong_number"
+      ],
+      "exit_code": 1,
+      "inputs_sha256": {
+        "annotation.gff": "d364051a45c9f5629e4d24bd6555682abcece35f89e2f3d72a777bacd27d3613",
+        "markers.tsv": "2fe34122f92ca9bfd15566dd6d32e5e1ec7110ff25d7c59dae3d6a1fc8e7c86e",
+        "reference.fasta": "831b24a79ed09059a8c1bb45ff48729ad4080c316966b89a5f471093356035d6"
+      },
+      "reports_sha256": {
+        "findings.tsv": "f1a1209fbcbd6676c8a9732358f5d78f112be2acd44bd16579268e8d3d57500e",
+        "loci.tsv": "8f95f74a7fe2e41833aef224c548db6ed92241003184f87c93de9d5bed4c3fd5",
+        "summary.json": "b008491fe629d305a7dd0cec651f03f56ba7f8c88a99c0ce409a2f5e217bd0e5"
+      },
+      "scope": "One SdhB marker in one annotated reference window; not phenotype or the whole Agro pack",
+      "verdict": "MISMATCH"
+    }
+  },
+  "checker_binary_sha256": "1ded7ff58b28bb5502f259cdd9ca627862d6e13e4d65ef1d3d9b14dcccad96e6",
+  "checker_sources_sha256": {
+    "Main.lean": "049fe5d3dbb3cc9d3f57c9e10c7f3489a29a849ddfb97744924a8edfc66d448a",
+    "RefCheck/Allele.lean": "d6fe55814d39f8738fd14c8a1c787e6cad0cacca434b06fab662acfabd42365c",
+    "RefCheck/Check.lean": "802c54008c10b71367bf6a1ff0021488d0879c540c967fa116aafd1f5ab3a1b2",
+    "RefCheck/Code.lean": "0e881795e6c036fdaef9a078fa1a7f204c4cf3dd82d659ef988ab762bfca741a",
+    "RefCheck/Locus.lean": "64343e64a9079026b8a2b6744d1731d07b56ec85c61f6a5758943224d8008425",
+    "RefCheck/Nuc.lean": "d65c92b7b0686f330f69846df10b8fe382477e4677d7ae6f25ac1e1216f83360",
+    "RefCheck/Parse.lean": "296a16ab3c450a4aca397ca71c5b2d3d5b632f53bad218a4a9217b55983db471",
+    "RefCheck/Protein.lean": "713e4ea158a82656c7337287274490fba962f6d09d216a535c38cb97b3ade303",
+    "RefCheck/Report.lean": "ba5c57b0bd5622dd919935a86cb0ec1b6a54a6ad2ff9f1ff3911885de9687bc5",
+    "RefCheck/Run.lean": "9bfb7d3d65bcfe590778d9bc8da92f0515bb4048c46f5705036cd9837efa4348",
+    "RefCheck/Tests.lean": "d16d2d4a12f9da5dc98e44a009d49810a71072d58ca10f71dd208f13dab4ead0"
+  },
+  "coverage_caveat": "Current CLI can emit PASS with unsupported findings in other modes. This runner explicitly rejects unsupported findings; do not generalise its scope to all catalogs.",
+  "evidence_categories": {
+    "adapter_failure": "No new adapter failure is claimed. Fixture extraction is outside the proven core and is protected by source/output hashes and reconstruction tests.",
+    "injected_error": "wrong_number changes only the marker name H277Y -> H278Y, deliberately mixing numbering systems.",
+    "missing_annotation": "missing_annotation deliberately removes CDS/GFF; it is a demonstration of incomplete evidence, not a real missing CDS in this pack.",
+    "observed_reference_difference": "Source pack records H277 in NL03003 vs literature H278. Correct H277Y is consistent with supplied sequence and annotation; not a claim that the literature is wrong."
+  },
+  "fixture_provenance_sha256": "567cb186abcdb7b056ff68a3666bd985a2fc782c869d7b953621f6cc5e5f6a1d",
+  "not_checked": [
+    "Clinical or fungicide-resistance phenotype",
+    "Literature evidence quality",
+    "Independent correctness of miniprot annotation or cross-reference alignment",
+    "Read mapping, allele detection, organism identity, mixture thresholds",
+    "Other markers or references not supplied to this example"
+  ],
+  "runner_sha256": "ecc1b292fb4e76077194758f43f8489b7aa1a095d9e27b1251d22ad03b8ba30f",
+  "schema": "refcheck-alternaria-example/1",
+  "toolchain": "leanprover/lean4:v4.36.0"
+}

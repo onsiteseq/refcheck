@@ -1,0 +1,2 @@
+item	position	ref	alt	gene	codon	residue	note
+KJ654046.1	1	A		cox1	1	N	Diagnostic only: the annotated translation starts Asn because codon_start=2; this genome path does not apply that offset

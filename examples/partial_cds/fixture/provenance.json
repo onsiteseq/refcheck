@@ -1,0 +1,63 @@
+{
+  "distribution": "Two complete short public GenBank responses retrieved directly from NCBI EFetch on 2026-12-08 and retained byte-for-byte; FASTA is a sequence-only representation of the same ORIGIN bases. No reads, full genomes or patient data.",
+  "downstream_context": {
+    "field_note": "docs/field-notes/caps-150-2026-12-05.md",
+    "note": "The limitation was encountered in private downstream packages. GenBank inputs here were re-fetched directly from NCBI; they differ in formatting from the historical snapshots but preserve sequences, locations and codon_start. Historical input hashes are retained in the field note, not relabelled.",
+    "repository": "https://gitverse.ru/onsiteseq/onsiteseq_agro",
+    "repository_access": "Private; a URL is not a promise of public access.",
+    "source_commit": "9604caa31637195533d2b6beb3dd41cc697648dc"
+  },
+  "example": "partial-cds-codon-start",
+  "fixture_sha256": {
+    "KJ654046.1.fasta": "463d0ba4d127c2a65851b9956f819166fe51ba9448eaeaac7f1e55bba1ffb7c3",
+    "KJ654046.1.gb": "d8a1188ed1b549c058728b0612a3a72dd6153bb1ca637d91f2e235a8d2c92b1a",
+    "QB299683.1.fasta": "8604ec8e9ff65edfbdbb3af4362a39434cd4e8b0b91cf0ec98959d9e34725f14",
+    "QB299683.1.gb": "5f6037ee934f48963a18e1cbba23bf8d2e97482710322ca978b040ab5c0bbb3b",
+    "claims/partial_base_only.tsv": "2d578bede38bc95ba04ab8180123c2e662524b113a47786097726564ebb68a45",
+    "claims/partial_protein_diagnostic.tsv": "b2fd01d9447d843d36b21febd8370642690459f241deda497dff3b736e822c8d",
+    "claims/supported.tsv": "3abc551efa7e49445c6167e9bbe0a3590828d4d839769d4eb0ebf1e79b58be94",
+    "claims/wrong_base.tsv": "d46e9963d106b56c5932693c49e6722a319a8260993c10e5dcfd9e1e062d07a2"
+  },
+  "not_established": [
+    "Correctness of the NCBI annotation or of either annotated translation",
+    "Species identity of any real sample, mapping specificity or cross-mapping between related oomycetes",
+    "Race, fungicide response or any phenotype",
+    "Completeness of the catalogue or of annotation checking"
+  ],
+  "records": [
+    {
+      "accession": "QB299683.1",
+      "annotated_protein": "YHH29154.1",
+      "cds_location": "<1..>469",
+      "codon_start": 1,
+      "gene": "cox1",
+      "length_bases": 469,
+      "molecule": "mitochondrial",
+      "organism": "Plasmopara halstedii",
+      "role": "Supported case: the first annotated residue can be checked.",
+      "url": "https://www.ncbi.nlm.nih.gov/nuccore/QB299683.1"
+    },
+    {
+      "accession": "KJ654046.1",
+      "annotated_protein": "AIL86827.1",
+      "cds_location": "<1..>660",
+      "codon_start": 2,
+      "gene": "cox1",
+      "length_bases": 660,
+      "molecule": "mitochondrial",
+      "organism": "Peronospora destructor",
+      "role": "Limitation case: the annotated translation starts at base 2, which this genome path does not apply.",
+      "url": "https://www.ncbi.nlm.nih.gov/nuccore/KJ654046.1"
+    }
+  ],
+  "retrieval": {
+    "date": "2026-12-08",
+    "method": "NCBI EFetch db=nuccore, rettype=gb, retmode=text; responses retained byte-for-byte, including record terminators",
+    "sequence_crosscheck": "Full ORIGIN sequences equal the previously retained downstream FASTA sequences; no sequence edits."
+  },
+  "schema": "refcheck-example-provenance/1",
+  "translation_table": {
+    "caveat": "Table 1 is supplied explicitly. Both residue assertions here concern the first annotated codon (GGT -> Gly; AAT -> Asn), where tables 1 and 4 agree. A complete translation of a mitochondrial CDS requires the appropriate table, which RefCheck does not infer from the organism name.",
+    "used": 1
+  }
+}

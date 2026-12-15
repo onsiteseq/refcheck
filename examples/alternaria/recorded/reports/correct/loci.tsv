@@ -1,0 +1,2 @@
+locus	strand	segments	length	table	length_mod3	start_ok	stop_ok	internal_stops	has_N
+AsSdhB	-	1..324,377..528,581..979,1038..1083	921	1	true	true	true	0	false

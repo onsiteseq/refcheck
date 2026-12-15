@@ -1,0 +1,53 @@
+LOCUS       QB299683                 469 bp    DNA     linear   PLN 11-NOV-2026
+DEFINITION  Plasmopara halstedii isolate Pl2-4(R730) cytochrome c oxidase
+            subunit I (cox1) gene, partial cds; mitochondrial.
+ACCESSION   QB299683
+VERSION     QB299683.1
+KEYWORDS    .
+SOURCE      mitochondrion Plasmopara halstedii
+  ORGANISM  Plasmopara halstedii
+            Eukaryota; Sar; Stramenopiles; Oomycota; Peronosporomycetes;
+            Peronosporales; Peronosporaceae; Plasmopara.
+REFERENCE   1  (bases 1 to 469)
+  AUTHORS   Khosnutdinova,T., Kali,Z., Suleimenov,Y., Baigelenova,A.,
+            Martynova,E., Bogatko,D., Jazina,K., Smagulova,A., Manabayeva,S.,
+            Dedic,B., Miklic,V. and Sutula,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-NOV-2026) Laboratory of Plants Genetic Engineering,
+            National Center of Biotechnology, Kurgalzhynskoye road, Astana
+            010000, Kazakhstan
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..469
+                     /organism="Plasmopara halstedii"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /strain="730"
+                     /isolate="Pl2-4(R730)"
+                     /host="Helianthus annuus L."
+                     /db_xref="taxon:4781"
+                     /geo_loc_name="Serbia"
+                     /collection_date="2026"
+     gene            <1..>469
+                     /gene="cox1"
+     CDS             <1..>469
+                     /gene="cox1"
+                     /codon_start=1
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YHH29154.1"
+                     /translation="GFGNWFVPLMIGAPDMAFPRMNNISFWLLPPALLLLVSSAIVES
+                     GAGTGWTVYPPLSSVQAHSGPSVDLAIFSLHLTGISSLLGAINFISTIYNMRAPGLSF
+                     HRLPLFVWSILITAFLLLLTLPVLAGAITMLLTDRNLNTSFYDPSGGGDPVLYQ"
+ORIGIN      
+        1 ggttttggta attggtttgt tcctttaatg attggtgctc ctgatatggc atttcctcgt
+       61 atgaataata taagtttttg gttattacct ccagcattat tattattagt ttcatcggca
+      121 attgttgaat caggtgctgg aaccggttgg acagtttacc ccccattatc aagtgtacaa
+      181 gcacattcag gaccttcagt agatttagca atttttagtt tacatttaac aggtatttca
+      241 tctttattag gtgcaattaa ttttatatcg acaatttata atatgagagc accaggttta
+      301 agttttcata gactaccgtt gtttgtttgg tcaatattaa ttaccgcttt tcttttatta
+      361 ttaacattac cagttttagc aggtgcaata actatgttat taactgatag aaatttaaac
+      421 acttcatttt atgatccatc aggcggcggc gatcctgtat tatatcaac
+//
+

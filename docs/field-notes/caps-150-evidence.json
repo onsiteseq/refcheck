@@ -1,0 +1,2035 @@
+{
+  "date": "2026-12-05",
+  "downstream": {
+    "all_used_sources_match_commit": true,
+    "commit": "b2769cdfbbf15d0118ffe40a26a36be172d9c14d",
+    "repository": "onsiteseq_agro",
+    "source_sha256": {
+      "packs/peronospora_destructor/refcheck_expected.json": "377357333b86dd09845b35e309d6618010ce6c8371ff41e67615d150776ac624",
+      "packs/peronospora_destructor/refcheck_inputs/DQ361156.1.fasta": "90d2038d7529b96470488938bcebca834aca19b696be495d62df6c0e7e9e0e17",
+      "packs/peronospora_destructor/refcheck_inputs/DQ361156.1.gb": "15b6704d1b58da2d810c64dfb66dcb79cf687a33e25a3e4ecedaf86da8cb4cf8",
+      "packs/peronospora_destructor/refcheck_inputs/DQ361156.1.tsv": "e3ca64b9741df7f86d8772cd47f2464b66dc1bbf6389063ca484f55b8ff3b553",
+      "packs/peronospora_destructor/refcheck_inputs/EF553506.1.fasta": "8a132c9e2cfda008bbb8929a7e8c5a594034acd32fd55dece25f5ac92ccf1680",
+      "packs/peronospora_destructor/refcheck_inputs/EF553506.1.gb": "37e3ecc04d21c4b20888e2480c7643035ec6eb77bed24822a2b7c193c6e5c234",
+      "packs/peronospora_destructor/refcheck_inputs/EF553506.1.tsv": "850fa6860bdbdb51e18794ec00a3b58e0b2b79ee6e995cf53b22700a5ff70aeb",
+      "packs/peronospora_destructor/refcheck_inputs/HM628730.1.fasta": "2763b75a78ec749c448d09792f58147e7d90ff0f14563f5a7fadb6d7aad9710c",
+      "packs/peronospora_destructor/refcheck_inputs/HM628730.1.gb": "42dcc1f24d83ffe87e4f8905397ba7d83d97269c9e02199d9ebc486d696d8784",
+      "packs/peronospora_destructor/refcheck_inputs/HM628730.1.tsv": "e9defb1f552ffb7365fca70cda9babffa48783b747d4b7baa162ac01b670ecde",
+      "packs/peronospora_destructor/refcheck_inputs/HM628731.1.fasta": "137dd415941ee39b55b0f0d5887e7620093bd1b9806a7b26f4dddce14a974e99",
+      "packs/peronospora_destructor/refcheck_inputs/HM628731.1.gb": "27f88b8827dc437013c96c3ec971a587d77da5fad1923ebdb324fba5d57e1603",
+      "packs/peronospora_destructor/refcheck_inputs/HM628731.1.tsv": "5dbbd8bfa7c0a65617703994860770ea2826f034762e4eb6ec9992f56e3e57b6",
+      "packs/peronospora_destructor/refcheck_inputs/HQ636482.1.fasta": "5f7001605a41484b6a5a99808c10ac34bf63c7d3ac5b20a4bfadb8e52815e76c",
+      "packs/peronospora_destructor/refcheck_inputs/HQ636482.1.gb": "b6e02111f8aed9e09c5cf751dcc93d1c06878b71313fb44eca60012735533cee",
+      "packs/peronospora_destructor/refcheck_inputs/HQ636482.1.tsv": "022d7be36e482c687d569dee23d20dac45740eb4c713ae03f0552d326f7ec8d9",
+      "packs/peronospora_destructor/refcheck_inputs/JF304714.1.fasta": "16f466459f7bf3dd927ae7629de10885838e1c09fe830f01519aab7fe824e736",
+      "packs/peronospora_destructor/refcheck_inputs/JF304714.1.gb": "2a1dd42389ef6eef2eb9285f428fe28a1bdc052cad152fec6f691c4e8b7dd84b",
+      "packs/peronospora_destructor/refcheck_inputs/JF304714.1.tsv": "8a294eaecdae01965d2c1033f71e1325a7a2c4280c4a61261b4877f797d6f660",
+      "packs/peronospora_destructor/refcheck_inputs/JQ966211.1.fasta": "39ede2975d02450d31509817efb9a0fe91f47000ad40e13551533eeb66c721eb",
+      "packs/peronospora_destructor/refcheck_inputs/JQ966211.1.gb": "4bde889b1fe47034bd8dd0e1c119d29701cf83584fd0d9f62dae4addd8c946fa",
+      "packs/peronospora_destructor/refcheck_inputs/JQ966211.1.tsv": "6f2e500b16daaf08a4328fd71c37bae46cb464fde204255cd708775e346a08c9",
+      "packs/peronospora_destructor/refcheck_inputs/KC733443.1.fasta": "2d22d56bba957739e078ce0e8d33abc04b7d37aa31a606e7f1aec61b0aa7bd4d",
+      "packs/peronospora_destructor/refcheck_inputs/KC733443.1.gb": "cbc5e1b85c16f571342209ad8ee455f3360c15161a8d67fb1d055cb58e002ee5",
+      "packs/peronospora_destructor/refcheck_inputs/KC733443.1.tsv": "16c90a7af8bbba586a80e3e40b891f1e0f8015fd7053966ebed0b524ec5fedac",
+      "packs/peronospora_destructor/refcheck_inputs/KC733447.1.fasta": "b9409d01cf860d46733145bb4f53c244692605fafcbd2f38a710a597726fc568",
+      "packs/peronospora_destructor/refcheck_inputs/KC733447.1.gb": "2be35243f7467765c96888b866e987d39138a12b095dc393108baed929350918",
+      "packs/peronospora_destructor/refcheck_inputs/KC733447.1.tsv": "94d91b26fb57eb110bc6f04894b7579ba9bd777341ad10ed6109b5f854ba6401",
+      "packs/peronospora_destructor/refcheck_inputs/KJ140930.1.fasta": "8188a425b90d606d46d053b00170f1f82c836da0334305ed733663dda2d580cc",
+      "packs/peronospora_destructor/refcheck_inputs/KJ140930.1.gb": "675210793223bf8f393d5db088f08b9fba0ed46e8942f0100769d5bdccd49857",
+      "packs/peronospora_destructor/refcheck_inputs/KJ140930.1.tsv": "d68c9adb565e4602e22d819b562a28925b121701ee8d89cebe2beca3a692f753",
+      "packs/peronospora_destructor/refcheck_inputs/KJ654046.1.fasta": "463d0ba4d127c2a65851b9956f819166fe51ba9448eaeaac7f1e55bba1ffb7c3",
+      "packs/peronospora_destructor/refcheck_inputs/KJ654046.1.gb": "4c3bcdf44a0d5fa41fc0b4a38b67640b907925949228b4b3a20f194a3ebf4911",
+      "packs/peronospora_destructor/refcheck_inputs/KJ654046.1.tsv": "bb76af20719c46e58a0b37ab24ae1f3aacf6c53bf9a0c6ec27e2208b863af63e",
+      "packs/peronospora_destructor/refcheck_inputs/KJ654195.1.fasta": "7feda22d27b8e4e95ac6178c7684fbdda04cce471800de7daf3d7b665391ccba",
+      "packs/peronospora_destructor/refcheck_inputs/KJ654195.1.gb": "f695dee8b3f1b4abb5f45878514a9fab3fb13034e4e40029bfc33ea9e45618c0",
+      "packs/peronospora_destructor/refcheck_inputs/KJ654195.1.tsv": "4da733e5f1f958a9da1a47f84c2df0ac9a92ef04972cbaa474e006868ee11a94",
+      "packs/peronospora_destructor/refcheck_inputs/KX250475.1.fasta": "4ea9f6915d5ab8c58ef39b0ca529b3d4d5bf1f0d173c5716d46d632689d7be63",
+      "packs/peronospora_destructor/refcheck_inputs/KX250475.1.gb": "cb8eee211d1d1e892e423af4b307675bb6286fcb86aa1fc286efe685ddfdb8ce",
+      "packs/peronospora_destructor/refcheck_inputs/KX250475.1.tsv": "7174850d95c4e4741a17aea9a20d76c97f4e4cd815c8337660bea2c6034f76f3",
+      "packs/peronospora_destructor/refcheck_inputs/KY934041.1.fasta": "0319287e2bfeb84c336eb1d2c9fe09d902c419245cca325b0b156eb5b130bdb8",
+      "packs/peronospora_destructor/refcheck_inputs/KY934041.1.gb": "bf84f4035b130521fa70479d3973067ab4e876887a650ccf1450c4dcf0dc9f50",
+      "packs/peronospora_destructor/refcheck_inputs/KY934041.1.tsv": "3f29b58580395194ef5656c9c8cb0f7d1a87ac9bb85eb91590ca59bc30ffdc04",
+      "packs/peronospora_destructor/refcheck_inputs/KY934042.1.fasta": "bc8f7f1181e46881b16177baa85b8499a9f3b0befd5c6902b115c9113683aa01",
+      "packs/peronospora_destructor/refcheck_inputs/KY934042.1.gb": "1ca50505d69598bf4ebc47bd2d00a3b9a47fd842726e46520653ed8d8dbfdf13",
+      "packs/peronospora_destructor/refcheck_inputs/KY934042.1.tsv": "9ea219cdcbc17b9b91459c0a30196c8b0a422828e3ee4e4a5c29eec0ec7dccc5",
+      "packs/peronospora_destructor/refcheck_inputs/KY989518.1.fasta": "2505934cdc8863f9bee03ea5a6548ce08e8b2079d4e38190593cd8a1964b8aa3",
+      "packs/peronospora_destructor/refcheck_inputs/KY989518.1.gb": "c308434e32118b9e1987e2ea77426c87042afd7dfb3a3cb017e98b3444c38bce",
+      "packs/peronospora_destructor/refcheck_inputs/KY989518.1.tsv": "db70143aee798c73fc78dba9c07738796f85d44259a1e777f234c216b33c1484",
+      "packs/peronospora_destructor/refcheck_inputs/LC596250.1.fasta": "61aba3f56b4c1cf256864f72c96caac9a963c5b25681059cadaee1250af39743",
+      "packs/peronospora_destructor/refcheck_inputs/LC596250.1.gb": "5af9e60a5ec5610bd8d49978d44ac8737270f9cfd3cd64dd72fd398e6ed97ab7",
+      "packs/peronospora_destructor/refcheck_inputs/LC596250.1.tsv": "c791fc5c3c0f7a269ac9febecf90dfe7411f449f7908bcc4cef3d3aea3057ea0",
+      "packs/peronospora_destructor/refcheck_inputs/MZ226685.1.fasta": "5d549b85e73395a32d11f82f79d8f52d5aabfd70ae743d36084387d7c1b9a4c7",
+      "packs/peronospora_destructor/refcheck_inputs/MZ226685.1.gb": "a2463a5e26f3e29bd30d25b828284570bdfea117e03896ef89389a0d01b6c4f8",
+      "packs/peronospora_destructor/refcheck_inputs/MZ226685.1.tsv": "20afdab49dc08649a70c848062e563954128dba98ffc79bafe0347a74a75caba",
+      "packs/peronospora_destructor/refcheck_inputs/OM658354.1.fasta": "69a59d668fa4a8d68144cd12b9e34d70a8c342ce37b4131c4a1b5227b91a33f4",
+      "packs/peronospora_destructor/refcheck_inputs/OM658354.1.gb": "b1414b88ec8bf6a94f1eed6151e370cdbcff520a4d19e99f60bf23b875bcd0d4",
+      "packs/peronospora_destructor/refcheck_inputs/OM658354.1.tsv": "434de4469380179e8057be7d252b596726a28646e21a8de1c5d917d776165ebc",
+      "packs/peronospora_destructor/refcheck_inputs/OQ725605.1.fasta": "74c9d52e0f1cf15bf1a70fa9bfe4e49fb6b8921de03bcf38686e3dc68a1ddaa0",
+      "packs/peronospora_destructor/refcheck_inputs/OQ725605.1.gb": "fa2deb4257adce6fd1b145e2791298bab686eba5410e8c978df98920603bf54d",
+      "packs/peronospora_destructor/refcheck_inputs/OQ725605.1.tsv": "ffb9b3b0110e6a74af79e7283a4428972ecc07cc7861dbf40bb82f5fb4742024",
+      "packs/peronospora_destructor/refcheck_inputs/PQ384518.1.fasta": "2e74eeda7697d398cfe3be5e462c22333a2f6cfbfcc6cbbcfc9191c017d5741d",
+      "packs/peronospora_destructor/refcheck_inputs/PQ384518.1.gb": "aa38cf3a92ade4389a5b0401b5680032243e28a49e8e1602a2fd154415a81460",
+      "packs/peronospora_destructor/refcheck_inputs/PQ384518.1.tsv": "46c8beacaf08db6134b7b41a39dd95d1c83822ad054dd731f6676095140ee6fb",
+      "packs/peronospora_destructor/refcheck_inputs/PQ901291.1.fasta": "4cb97d4d47f0ed20021ee8973deff3736ce161f8d17ec00876924293362a6927",
+      "packs/peronospora_destructor/refcheck_inputs/PQ901291.1.gb": "52a9ee18c35d39d02a493755c596e19c780081be2c27a56be8715a20d25baa68",
+      "packs/peronospora_destructor/refcheck_inputs/PQ901291.1.tsv": "b5d8ec682516d2da0a4f7532f63be6d07751a4eccbff849aef1b754d2d63f734",
+      "packs/peronospora_destructor/refcheck_inputs/PQ901292.1.fasta": "c3029f5d14b67901d4d1e49cfe7451988decb1d3ca185972b55b9ee88d4c6b2e",
+      "packs/peronospora_destructor/refcheck_inputs/PQ901292.1.gb": "d546e75b77e157e32e986df44ebe6da30d7f2bcd463aaf38717b86ecbd67cd6a",
+      "packs/peronospora_destructor/refcheck_inputs/PQ901292.1.tsv": "2d21c115b263764eff4fd9969d85889a964c600587e43356c55f75b10c35bf37",
+      "packs/peronospora_destructor/refcheck_inputs/PQ901293.1.fasta": "b0f5dad6e3cbcff426eef9c9b3a7918b3383720718f6c7b4dc314b33ed6983fe",
+      "packs/peronospora_destructor/refcheck_inputs/PQ901293.1.gb": "82e4cf4012c73fc7ec5c954575357ab80d3108129241be7e9c1fa5261606a688",
+      "packs/peronospora_destructor/refcheck_inputs/PQ901293.1.tsv": "84818c690625326f8de641cd69061ba515f27602ebef44e72a9751aaaf3cdc2a",
+      "packs/peronospora_destructor/refcheck_inputs/PX286105.1.fasta": "f90b0759de700b1cc8f82943afa86c2811fd15048dcead15734a6e678595558e",
+      "packs/peronospora_destructor/refcheck_inputs/PX286105.1.gb": "2a00bdd4361ac02c166359833dad587e474cf61f43676eb296658edbf6750664",
+      "packs/peronospora_destructor/refcheck_inputs/PX286105.1.tsv": "58fc43efaa2ddc26160bed21ce59d2efac348a1cfe35b96e4070e720f0f262d7",
+      "packs/peronospora_destructor/refcheck_inputs/PX286111.1.fasta": "47f14f8e940a38115b37b60f885562b54f509ff436e3bb2e78bd2b392a7052b8",
+      "packs/peronospora_destructor/refcheck_inputs/PX286111.1.gb": "353592cb04a04dff34fc1d9309ebcda8db3114327ace96f047f51834811b97c7",
+      "packs/peronospora_destructor/refcheck_inputs/PX286111.1.tsv": "2eb8d25f5adf951b50841d9111bfd858ab286e351c8703ad680089f15c69056a",
+      "packs/peronospora_destructor/refcheck_inputs/PX648573.1.fasta": "6e1e5c83b076a74d656a7dd8b2b660da8ed5bf475201974f787b995e5fc61d69",
+      "packs/peronospora_destructor/refcheck_inputs/PX648573.1.gb": "0142a8419db70c74bff4639fbf56ee708c2ddc95a9775a9875f8a03f8dfea56e",
+      "packs/peronospora_destructor/refcheck_inputs/PX648573.1.tsv": "97d76b6cb84fce88448f691f8a888abe6d8967f6e9a17d9aefcc7ee31a3920e8",
+      "packs/peronospora_destructor/refcheck_inputs/PZ498721.1.fasta": "b79e8cd70ea02b9c146a10ffb226d7cbe1d7946a1b36a3ceaac642f7328b253a",
+      "packs/peronospora_destructor/refcheck_inputs/PZ498721.1.gb": "45a9016457e6942888df4a2b4a81a2221f5ce121d9e66bbe10ad204abe15ee4e",
+      "packs/peronospora_destructor/refcheck_inputs/PZ498721.1.tsv": "d616ab92e4d94812795a1ec84621497e9aa30d2d838cf64a14b94d47eb355e10",
+      "packs/peronospora_destructor/refcheck_inputs/PZ507956.1.fasta": "8140da2dae44020e0c6466130cc2479db9131e3781cf3f865309460b16b44ffb",
+      "packs/peronospora_destructor/refcheck_inputs/PZ507956.1.gb": "b83c696655d181a714fda004d82145d76a1efb3f1df7a7058dcd8620cdfec535",
+      "packs/peronospora_destructor/refcheck_inputs/PZ507956.1.tsv": "5194f149e345f8adbc269a08c500e84ed04a3a1b6aff789573ff5c8aa5711ae8",
+      "packs/peronospora_destructor/refcheck_inputs/PZ507979.1.fasta": "c9bd8fce3387f08798bd2afea4826295963dc8bfe5e6928fa2c69938a85f2070",
+      "packs/peronospora_destructor/refcheck_inputs/PZ507979.1.gb": "3f0330e03865e1b620a7a20731b49e2a4678bba4e1eec3fe031182cf256ee809",
+      "packs/peronospora_destructor/refcheck_inputs/PZ507979.1.tsv": "84ab93ad153d1fbe53b1425500d4f160f0cb8121f7402f92fdaadf02d5185cc4",
+      "packs/peronospora_destructor/refcheck_inputs/PZ662941.1.fasta": "69b5e41a1382e338a48141ef392beb5f8ec8961c93755bbffc3fcc1bff84b777",
+      "packs/peronospora_destructor/refcheck_inputs/PZ662941.1.gb": "b766097a326f49af88dd8a8be5885c81744bfe0dc05776b93588b3f83067bcf2",
+      "packs/peronospora_destructor/refcheck_inputs/PZ662941.1.tsv": "44ae0b3bed617c0a08c534ab9bac385e94f2c8f72974667af89ebef803c6d760",
+      "packs/peronospora_destructor/refcheck_inputs/QB063886.1.fasta": "00f37eed64b913a8ffa50cbc15dc129a1ffa8ed6030415a941a9c52119f2f1b9",
+      "packs/peronospora_destructor/refcheck_inputs/QB063886.1.gb": "af59effd7174525994cd0ff6fbdb63649c472c750f01e2ae1a0ecaed41932dcd",
+      "packs/peronospora_destructor/refcheck_inputs/QB063886.1.tsv": "95c0b247187d6f53fbfc1290e303a0ded0173efec3005bab3f961da8b906c545",
+      "packs/peronospora_destructor/refcheck_inputs/QB299683.1.fasta": "8604ec8e9ff65edfbdbb3af4362a39434cd4e8b0b91cf0ec98959d9e34725f14",
+      "packs/peronospora_destructor/refcheck_inputs/QB299683.1.gb": "992b46e3c253dd3053e0af7f006f4c7ae397e739d0be63b0ba628fd9f83ce745",
+      "packs/peronospora_destructor/refcheck_inputs/QB299683.1.tsv": "5f66010c4dd6b2493d7681f1dcee8b1ddce07d83cf1b40ad388bf075088487c6",
+      "packs/peronospora_destructor/refcheck_inputs/QB299684.1.fasta": "bdec20f2d1642d52c43a4e171acd6907033176ab5cb856ae604ccf314ca08f61",
+      "packs/peronospora_destructor/refcheck_inputs/QB299684.1.gb": "d7e36f708c0e0319ceaf3e00388c1a84899ac6b6020aa6bc8410af99ae3571f6",
+      "packs/peronospora_destructor/refcheck_inputs/QB299684.1.tsv": "733aae06e704f70e0d84b6454e335bc7475d03ea63f2faa1f835854a6c8f35c4",
+      "packs/peronospora_destructor/refcheck_inputs/QB331897.1.fasta": "23a7b22fb8158f50659070cd6a3b4b01048f4093f17efd7a3f6a088d71da071e",
+      "packs/peronospora_destructor/refcheck_inputs/QB331897.1.gb": "fae8d1e7847067076ffbbe3c2986f6868dd87e4d49d16ebfabc27cfdd169b5e1",
+      "packs/peronospora_destructor/refcheck_inputs/QB331897.1.tsv": "77e4297027fd001710d0d7dd1b400bdb7ca88eb1d631688d279527e59dc22e1a",
+      "packs/peronospora_destructor/refcheck_inputs/XM_024719101.1.fasta": "24e2be74bff5c8d9aa932c341db6639907758bfa1e5964389a7137f7abd8f8b3",
+      "packs/peronospora_destructor/refcheck_inputs/XM_024719101.1.gb": "2f77f719236dfc19b5329a1a4f38aa28c30b568baf1331a53f943373d22658b2",
+      "packs/peronospora_destructor/refcheck_inputs/XM_024719101.1.tsv": "762281ed913254843c6078832a9d5a256bc50ae357407cea003ae9a24f743ba1",
+      "packs/peronospora_destructor/source_manifest.json": "e70ea3b19e45f5ba5f3ca890da9d9f6cd3406c3b642d27be5905cb8b67e83965",
+      "packs/peronospora_destructor/species_loci.json": "e1ca3d44ab3c866d26afc44b6b394be54d44521036cf6dbedab6893fb7da7d16",
+      "packs/plasmopara_halstedii/refcheck_expected.json": "377357333b86dd09845b35e309d6618010ce6c8371ff41e67615d150776ac624",
+      "packs/plasmopara_halstedii/refcheck_inputs/DQ361156.1.fasta": "90d2038d7529b96470488938bcebca834aca19b696be495d62df6c0e7e9e0e17",
+      "packs/plasmopara_halstedii/refcheck_inputs/DQ361156.1.gb": "15b6704d1b58da2d810c64dfb66dcb79cf687a33e25a3e4ecedaf86da8cb4cf8",
+      "packs/plasmopara_halstedii/refcheck_inputs/DQ361156.1.tsv": "e3ca64b9741df7f86d8772cd47f2464b66dc1bbf6389063ca484f55b8ff3b553",
+      "packs/plasmopara_halstedii/refcheck_inputs/EF553506.1.fasta": "8a132c9e2cfda008bbb8929a7e8c5a594034acd32fd55dece25f5ac92ccf1680",
+      "packs/plasmopara_halstedii/refcheck_inputs/EF553506.1.gb": "37e3ecc04d21c4b20888e2480c7643035ec6eb77bed24822a2b7c193c6e5c234",
+      "packs/plasmopara_halstedii/refcheck_inputs/EF553506.1.tsv": "850fa6860bdbdb51e18794ec00a3b58e0b2b79ee6e995cf53b22700a5ff70aeb",
+      "packs/plasmopara_halstedii/refcheck_inputs/HM628730.1.fasta": "2763b75a78ec749c448d09792f58147e7d90ff0f14563f5a7fadb6d7aad9710c",
+      "packs/plasmopara_halstedii/refcheck_inputs/HM628730.1.gb": "42dcc1f24d83ffe87e4f8905397ba7d83d97269c9e02199d9ebc486d696d8784",
+      "packs/plasmopara_halstedii/refcheck_inputs/HM628730.1.tsv": "e9defb1f552ffb7365fca70cda9babffa48783b747d4b7baa162ac01b670ecde",
+      "packs/plasmopara_halstedii/refcheck_inputs/HM628731.1.fasta": "137dd415941ee39b55b0f0d5887e7620093bd1b9806a7b26f4dddce14a974e99",
+      "packs/plasmopara_halstedii/refcheck_inputs/HM628731.1.gb": "27f88b8827dc437013c96c3ec971a587d77da5fad1923ebdb324fba5d57e1603",
+      "packs/plasmopara_halstedii/refcheck_inputs/HM628731.1.tsv": "5dbbd8bfa7c0a65617703994860770ea2826f034762e4eb6ec9992f56e3e57b6",
+      "packs/plasmopara_halstedii/refcheck_inputs/HQ636482.1.fasta": "5f7001605a41484b6a5a99808c10ac34bf63c7d3ac5b20a4bfadb8e52815e76c",
+      "packs/plasmopara_halstedii/refcheck_inputs/HQ636482.1.gb": "b6e02111f8aed9e09c5cf751dcc93d1c06878b71313fb44eca60012735533cee",
+      "packs/plasmopara_halstedii/refcheck_inputs/HQ636482.1.tsv": "022d7be36e482c687d569dee23d20dac45740eb4c713ae03f0552d326f7ec8d9",
+      "packs/plasmopara_halstedii/refcheck_inputs/JF304714.1.fasta": "16f466459f7bf3dd927ae7629de10885838e1c09fe830f01519aab7fe824e736",
+      "packs/plasmopara_halstedii/refcheck_inputs/JF304714.1.gb": "2a1dd42389ef6eef2eb9285f428fe28a1bdc052cad152fec6f691c4e8b7dd84b",
+      "packs/plasmopara_halstedii/refcheck_inputs/JF304714.1.tsv": "8a294eaecdae01965d2c1033f71e1325a7a2c4280c4a61261b4877f797d6f660",
+      "packs/plasmopara_halstedii/refcheck_inputs/JQ966211.1.fasta": "39ede2975d02450d31509817efb9a0fe91f47000ad40e13551533eeb66c721eb",
+      "packs/plasmopara_halstedii/refcheck_inputs/JQ966211.1.gb": "4bde889b1fe47034bd8dd0e1c119d29701cf83584fd0d9f62dae4addd8c946fa",
+      "packs/plasmopara_halstedii/refcheck_inputs/JQ966211.1.tsv": "6f2e500b16daaf08a4328fd71c37bae46cb464fde204255cd708775e346a08c9",
+      "packs/plasmopara_halstedii/refcheck_inputs/KC733443.1.fasta": "2d22d56bba957739e078ce0e8d33abc04b7d37aa31a606e7f1aec61b0aa7bd4d",
+      "packs/plasmopara_halstedii/refcheck_inputs/KC733443.1.gb": "cbc5e1b85c16f571342209ad8ee455f3360c15161a8d67fb1d055cb58e002ee5",
+      "packs/plasmopara_halstedii/refcheck_inputs/KC733443.1.tsv": "16c90a7af8bbba586a80e3e40b891f1e0f8015fd7053966ebed0b524ec5fedac",
+      "packs/plasmopara_halstedii/refcheck_inputs/KC733447.1.fasta": "b9409d01cf860d46733145bb4f53c244692605fafcbd2f38a710a597726fc568",
+      "packs/plasmopara_halstedii/refcheck_inputs/KC733447.1.gb": "2be35243f7467765c96888b866e987d39138a12b095dc393108baed929350918",
+      "packs/plasmopara_halstedii/refcheck_inputs/KC733447.1.tsv": "94d91b26fb57eb110bc6f04894b7579ba9bd777341ad10ed6109b5f854ba6401",
+      "packs/plasmopara_halstedii/refcheck_inputs/KJ140930.1.fasta": "8188a425b90d606d46d053b00170f1f82c836da0334305ed733663dda2d580cc",
+      "packs/plasmopara_halstedii/refcheck_inputs/KJ140930.1.gb": "675210793223bf8f393d5db088f08b9fba0ed46e8942f0100769d5bdccd49857",
+      "packs/plasmopara_halstedii/refcheck_inputs/KJ140930.1.tsv": "d68c9adb565e4602e22d819b562a28925b121701ee8d89cebe2beca3a692f753",
+      "packs/plasmopara_halstedii/refcheck_inputs/KJ654046.1.fasta": "463d0ba4d127c2a65851b9956f819166fe51ba9448eaeaac7f1e55bba1ffb7c3",
+      "packs/plasmopara_halstedii/refcheck_inputs/KJ654046.1.gb": "4c3bcdf44a0d5fa41fc0b4a38b67640b907925949228b4b3a20f194a3ebf4911",
+      "packs/plasmopara_halstedii/refcheck_inputs/KJ654046.1.tsv": "bb76af20719c46e58a0b37ab24ae1f3aacf6c53bf9a0c6ec27e2208b863af63e",
+      "packs/plasmopara_halstedii/refcheck_inputs/KJ654195.1.fasta": "7feda22d27b8e4e95ac6178c7684fbdda04cce471800de7daf3d7b665391ccba",
+      "packs/plasmopara_halstedii/refcheck_inputs/KJ654195.1.gb": "f695dee8b3f1b4abb5f45878514a9fab3fb13034e4e40029bfc33ea9e45618c0",
+      "packs/plasmopara_halstedii/refcheck_inputs/KJ654195.1.tsv": "4da733e5f1f958a9da1a47f84c2df0ac9a92ef04972cbaa474e006868ee11a94",
+      "packs/plasmopara_halstedii/refcheck_inputs/KX250475.1.fasta": "4ea9f6915d5ab8c58ef39b0ca529b3d4d5bf1f0d173c5716d46d632689d7be63",
+      "packs/plasmopara_halstedii/refcheck_inputs/KX250475.1.gb": "cb8eee211d1d1e892e423af4b307675bb6286fcb86aa1fc286efe685ddfdb8ce",
+      "packs/plasmopara_halstedii/refcheck_inputs/KX250475.1.tsv": "7174850d95c4e4741a17aea9a20d76c97f4e4cd815c8337660bea2c6034f76f3",
+      "packs/plasmopara_halstedii/refcheck_inputs/KY934041.1.fasta": "0319287e2bfeb84c336eb1d2c9fe09d902c419245cca325b0b156eb5b130bdb8",
+      "packs/plasmopara_halstedii/refcheck_inputs/KY934041.1.gb": "bf84f4035b130521fa70479d3973067ab4e876887a650ccf1450c4dcf0dc9f50",
+      "packs/plasmopara_halstedii/refcheck_inputs/KY934041.1.tsv": "3f29b58580395194ef5656c9c8cb0f7d1a87ac9bb85eb91590ca59bc30ffdc04",
+      "packs/plasmopara_halstedii/refcheck_inputs/KY934042.1.fasta": "bc8f7f1181e46881b16177baa85b8499a9f3b0befd5c6902b115c9113683aa01",
+      "packs/plasmopara_halstedii/refcheck_inputs/KY934042.1.gb": "1ca50505d69598bf4ebc47bd2d00a3b9a47fd842726e46520653ed8d8dbfdf13",
+      "packs/plasmopara_halstedii/refcheck_inputs/KY934042.1.tsv": "9ea219cdcbc17b9b91459c0a30196c8b0a422828e3ee4e4a5c29eec0ec7dccc5",
+      "packs/plasmopara_halstedii/refcheck_inputs/KY989518.1.fasta": "2505934cdc8863f9bee03ea5a6548ce08e8b2079d4e38190593cd8a1964b8aa3",
+      "packs/plasmopara_halstedii/refcheck_inputs/KY989518.1.gb": "c308434e32118b9e1987e2ea77426c87042afd7dfb3a3cb017e98b3444c38bce",
+      "packs/plasmopara_halstedii/refcheck_inputs/KY989518.1.tsv": "db70143aee798c73fc78dba9c07738796f85d44259a1e777f234c216b33c1484",
+      "packs/plasmopara_halstedii/refcheck_inputs/LC596250.1.fasta": "61aba3f56b4c1cf256864f72c96caac9a963c5b25681059cadaee1250af39743",
+      "packs/plasmopara_halstedii/refcheck_inputs/LC596250.1.gb": "5af9e60a5ec5610bd8d49978d44ac8737270f9cfd3cd64dd72fd398e6ed97ab7",
+      "packs/plasmopara_halstedii/refcheck_inputs/LC596250.1.tsv": "c791fc5c3c0f7a269ac9febecf90dfe7411f449f7908bcc4cef3d3aea3057ea0",
+      "packs/plasmopara_halstedii/refcheck_inputs/MZ226685.1.fasta": "5d549b85e73395a32d11f82f79d8f52d5aabfd70ae743d36084387d7c1b9a4c7",
+      "packs/plasmopara_halstedii/refcheck_inputs/MZ226685.1.gb": "a2463a5e26f3e29bd30d25b828284570bdfea117e03896ef89389a0d01b6c4f8",
+      "packs/plasmopara_halstedii/refcheck_inputs/MZ226685.1.tsv": "20afdab49dc08649a70c848062e563954128dba98ffc79bafe0347a74a75caba",
+      "packs/plasmopara_halstedii/refcheck_inputs/OM658354.1.fasta": "69a59d668fa4a8d68144cd12b9e34d70a8c342ce37b4131c4a1b5227b91a33f4",
+      "packs/plasmopara_halstedii/refcheck_inputs/OM658354.1.gb": "b1414b88ec8bf6a94f1eed6151e370cdbcff520a4d19e99f60bf23b875bcd0d4",
+      "packs/plasmopara_halstedii/refcheck_inputs/OM658354.1.tsv": "434de4469380179e8057be7d252b596726a28646e21a8de1c5d917d776165ebc",
+      "packs/plasmopara_halstedii/refcheck_inputs/OQ725605.1.fasta": "74c9d52e0f1cf15bf1a70fa9bfe4e49fb6b8921de03bcf38686e3dc68a1ddaa0",
+      "packs/plasmopara_halstedii/refcheck_inputs/OQ725605.1.gb": "fa2deb4257adce6fd1b145e2791298bab686eba5410e8c978df98920603bf54d",
+      "packs/plasmopara_halstedii/refcheck_inputs/OQ725605.1.tsv": "ffb9b3b0110e6a74af79e7283a4428972ecc07cc7861dbf40bb82f5fb4742024",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ384518.1.fasta": "2e74eeda7697d398cfe3be5e462c22333a2f6cfbfcc6cbbcfc9191c017d5741d",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ384518.1.gb": "aa38cf3a92ade4389a5b0401b5680032243e28a49e8e1602a2fd154415a81460",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ384518.1.tsv": "46c8beacaf08db6134b7b41a39dd95d1c83822ad054dd731f6676095140ee6fb",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ901291.1.fasta": "4cb97d4d47f0ed20021ee8973deff3736ce161f8d17ec00876924293362a6927",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ901291.1.gb": "52a9ee18c35d39d02a493755c596e19c780081be2c27a56be8715a20d25baa68",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ901291.1.tsv": "b5d8ec682516d2da0a4f7532f63be6d07751a4eccbff849aef1b754d2d63f734",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ901292.1.fasta": "c3029f5d14b67901d4d1e49cfe7451988decb1d3ca185972b55b9ee88d4c6b2e",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ901292.1.gb": "d546e75b77e157e32e986df44ebe6da30d7f2bcd463aaf38717b86ecbd67cd6a",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ901292.1.tsv": "2d21c115b263764eff4fd9969d85889a964c600587e43356c55f75b10c35bf37",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ901293.1.fasta": "b0f5dad6e3cbcff426eef9c9b3a7918b3383720718f6c7b4dc314b33ed6983fe",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ901293.1.gb": "82e4cf4012c73fc7ec5c954575357ab80d3108129241be7e9c1fa5261606a688",
+      "packs/plasmopara_halstedii/refcheck_inputs/PQ901293.1.tsv": "84818c690625326f8de641cd69061ba515f27602ebef44e72a9751aaaf3cdc2a",
+      "packs/plasmopara_halstedii/refcheck_inputs/PX286105.1.fasta": "f90b0759de700b1cc8f82943afa86c2811fd15048dcead15734a6e678595558e",
+      "packs/plasmopara_halstedii/refcheck_inputs/PX286105.1.gb": "2a00bdd4361ac02c166359833dad587e474cf61f43676eb296658edbf6750664",
+      "packs/plasmopara_halstedii/refcheck_inputs/PX286105.1.tsv": "58fc43efaa2ddc26160bed21ce59d2efac348a1cfe35b96e4070e720f0f262d7",
+      "packs/plasmopara_halstedii/refcheck_inputs/PX286111.1.fasta": "47f14f8e940a38115b37b60f885562b54f509ff436e3bb2e78bd2b392a7052b8",
+      "packs/plasmopara_halstedii/refcheck_inputs/PX286111.1.gb": "353592cb04a04dff34fc1d9309ebcda8db3114327ace96f047f51834811b97c7",
+      "packs/plasmopara_halstedii/refcheck_inputs/PX286111.1.tsv": "2eb8d25f5adf951b50841d9111bfd858ab286e351c8703ad680089f15c69056a",
+      "packs/plasmopara_halstedii/refcheck_inputs/PX648573.1.fasta": "6e1e5c83b076a74d656a7dd8b2b660da8ed5bf475201974f787b995e5fc61d69",
+      "packs/plasmopara_halstedii/refcheck_inputs/PX648573.1.gb": "0142a8419db70c74bff4639fbf56ee708c2ddc95a9775a9875f8a03f8dfea56e",
+      "packs/plasmopara_halstedii/refcheck_inputs/PX648573.1.tsv": "97d76b6cb84fce88448f691f8a888abe6d8967f6e9a17d9aefcc7ee31a3920e8",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ498721.1.fasta": "b79e8cd70ea02b9c146a10ffb226d7cbe1d7946a1b36a3ceaac642f7328b253a",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ498721.1.gb": "45a9016457e6942888df4a2b4a81a2221f5ce121d9e66bbe10ad204abe15ee4e",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ498721.1.tsv": "d616ab92e4d94812795a1ec84621497e9aa30d2d838cf64a14b94d47eb355e10",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ507956.1.fasta": "8140da2dae44020e0c6466130cc2479db9131e3781cf3f865309460b16b44ffb",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ507956.1.gb": "b83c696655d181a714fda004d82145d76a1efb3f1df7a7058dcd8620cdfec535",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ507956.1.tsv": "5194f149e345f8adbc269a08c500e84ed04a3a1b6aff789573ff5c8aa5711ae8",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ507979.1.fasta": "c9bd8fce3387f08798bd2afea4826295963dc8bfe5e6928fa2c69938a85f2070",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ507979.1.gb": "3f0330e03865e1b620a7a20731b49e2a4678bba4e1eec3fe031182cf256ee809",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ507979.1.tsv": "84ab93ad153d1fbe53b1425500d4f160f0cb8121f7402f92fdaadf02d5185cc4",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ662941.1.fasta": "69b5e41a1382e338a48141ef392beb5f8ec8961c93755bbffc3fcc1bff84b777",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ662941.1.gb": "b766097a326f49af88dd8a8be5885c81744bfe0dc05776b93588b3f83067bcf2",
+      "packs/plasmopara_halstedii/refcheck_inputs/PZ662941.1.tsv": "44ae0b3bed617c0a08c534ab9bac385e94f2c8f72974667af89ebef803c6d760",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB063886.1.fasta": "00f37eed64b913a8ffa50cbc15dc129a1ffa8ed6030415a941a9c52119f2f1b9",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB063886.1.gb": "af59effd7174525994cd0ff6fbdb63649c472c750f01e2ae1a0ecaed41932dcd",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB063886.1.tsv": "95c0b247187d6f53fbfc1290e303a0ded0173efec3005bab3f961da8b906c545",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB299683.1.fasta": "8604ec8e9ff65edfbdbb3af4362a39434cd4e8b0b91cf0ec98959d9e34725f14",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB299683.1.gb": "992b46e3c253dd3053e0af7f006f4c7ae397e739d0be63b0ba628fd9f83ce745",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB299683.1.tsv": "5f66010c4dd6b2493d7681f1dcee8b1ddce07d83cf1b40ad388bf075088487c6",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB299684.1.fasta": "bdec20f2d1642d52c43a4e171acd6907033176ab5cb856ae604ccf314ca08f61",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB299684.1.gb": "d7e36f708c0e0319ceaf3e00388c1a84899ac6b6020aa6bc8410af99ae3571f6",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB299684.1.tsv": "733aae06e704f70e0d84b6454e335bc7475d03ea63f2faa1f835854a6c8f35c4",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB331897.1.fasta": "23a7b22fb8158f50659070cd6a3b4b01048f4093f17efd7a3f6a088d71da071e",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB331897.1.gb": "fae8d1e7847067076ffbbe3c2986f6868dd87e4d49d16ebfabc27cfdd169b5e1",
+      "packs/plasmopara_halstedii/refcheck_inputs/QB331897.1.tsv": "77e4297027fd001710d0d7dd1b400bdb7ca88eb1d631688d279527e59dc22e1a",
+      "packs/plasmopara_halstedii/refcheck_inputs/XM_024719101.1.fasta": "24e2be74bff5c8d9aa932c341db6639907758bfa1e5964389a7137f7abd8f8b3",
+      "packs/plasmopara_halstedii/refcheck_inputs/XM_024719101.1.gb": "2f77f719236dfc19b5329a1a4f38aa28c30b568baf1331a53f943373d22658b2",
+      "packs/plasmopara_halstedii/refcheck_inputs/XM_024719101.1.tsv": "762281ed913254843c6078832a9d5a256bc50ae357407cea003ae9a24f743ba1",
+      "packs/plasmopara_halstedii/source_manifest.json": "446ff91c18b2b3b97c288efe9116bb9231681146497d723e45d3bf4a46f5e293",
+      "packs/plasmopara_halstedii/species_loci.json": "f150b043edeca2d74e3b293e22f417ab586ca9a74b8c86f7f02f83eb76a9d47f",
+      "peronospora_common/scripts/refcheck_gate.py": "f9e6a22d244590659479171405c6502286385c7337518030db22e33cd7be82e9"
+    }
+  },
+  "evidence_status": "Local rerun of committed downstream gates; not part of the 2026-12-04 Zenodo archive or manuscript.",
+  "packs": {
+    "peronospora_destructor": {
+      "input_claims": [
+        {
+          "accession": "DQ361156.1",
+          "claims_sha256": "e3ca64b9741df7f86d8772cd47f2464b66dc1bbf6389063ca484f55b8ff3b553",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "90d2038d7529b96470488938bcebca834aca19b696be495d62df6c0e7e9e0e17",
+          "genbank_sha256": "15b6704d1b58da2d810c64dfb66dcb79cf687a33e25a3e4ecedaf86da8cb4cf8",
+          "gene": "btub",
+          "position": 1,
+          "ref": "C",
+          "residue": "L",
+          "translation_table": 1
+        },
+        {
+          "accession": "EF553506.1",
+          "claims_sha256": "850fa6860bdbdb51e18794ec00a3b58e0b2b79ee6e995cf53b22700a5ff70aeb",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "8a132c9e2cfda008bbb8929a7e8c5a594034acd32fd55dece25f5ac92ccf1680",
+          "genbank_sha256": "37e3ecc04d21c4b20888e2480c7643035ec6eb77bed24822a2b7c193c6e5c234",
+          "gene": "",
+          "position": 145,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "HM628730.1",
+          "claims_sha256": "e9defb1f552ffb7365fca70cda9babffa48783b747d4b7baa162ac01b670ecde",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "2763b75a78ec749c448d09792f58147e7d90ff0f14563f5a7fadb6d7aad9710c",
+          "genbank_sha256": "42dcc1f24d83ffe87e4f8905397ba7d83d97269c9e02199d9ebc486d696d8784",
+          "gene": "ypt1",
+          "position": 66,
+          "ref": "A",
+          "residue": "K",
+          "translation_table": 1
+        },
+        {
+          "accession": "HM628731.1",
+          "claims_sha256": "5dbbd8bfa7c0a65617703994860770ea2826f034762e4eb6ec9992f56e3e57b6",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "137dd415941ee39b55b0f0d5887e7620093bd1b9806a7b26f4dddce14a974e99",
+          "genbank_sha256": "27f88b8827dc437013c96c3ec971a587d77da5fad1923ebdb324fba5d57e1603",
+          "gene": "ypt1",
+          "position": 66,
+          "ref": "A",
+          "residue": "K",
+          "translation_table": 1
+        },
+        {
+          "accession": "HQ636482.1",
+          "claims_sha256": "022d7be36e482c687d569dee23d20dac45740eb4c713ae03f0552d326f7ec8d9",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "5f7001605a41484b6a5a99808c10ac34bf63c7d3ac5b20a4bfadb8e52815e76c",
+          "genbank_sha256": "b6e02111f8aed9e09c5cf751dcc93d1c06878b71313fb44eca60012735533cee",
+          "gene": "Btub",
+          "position": 1,
+          "ref": "T",
+          "residue": "C",
+          "translation_table": 1
+        },
+        {
+          "accession": "JF304714.1",
+          "claims_sha256": "8a294eaecdae01965d2c1033f71e1325a7a2c4280c4a61261b4877f797d6f660",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "16f466459f7bf3dd927ae7629de10885838e1c09fe830f01519aab7fe824e736",
+          "genbank_sha256": "2a1dd42389ef6eef2eb9285f428fe28a1bdc052cad152fec6f691c4e8b7dd84b",
+          "gene": "",
+          "position": 1,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "JQ966211.1",
+          "claims_sha256": "6f2e500b16daaf08a4328fd71c37bae46cb464fde204255cd708775e346a08c9",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "39ede2975d02450d31509817efb9a0fe91f47000ad40e13551533eeb66c721eb",
+          "genbank_sha256": "4bde889b1fe47034bd8dd0e1c119d29701cf83584fd0d9f62dae4addd8c946fa",
+          "gene": "",
+          "position": 406,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KC733443.1",
+          "claims_sha256": "16c90a7af8bbba586a80e3e40b891f1e0f8015fd7053966ebed0b524ec5fedac",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "2d22d56bba957739e078ce0e8d33abc04b7d37aa31a606e7f1aec61b0aa7bd4d",
+          "genbank_sha256": "cbc5e1b85c16f571342209ad8ee455f3360c15161a8d67fb1d055cb58e002ee5",
+          "gene": "",
+          "position": 399,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KC733447.1",
+          "claims_sha256": "94d91b26fb57eb110bc6f04894b7579ba9bd777341ad10ed6109b5f854ba6401",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "b9409d01cf860d46733145bb4f53c244692605fafcbd2f38a710a597726fc568",
+          "genbank_sha256": "2be35243f7467765c96888b866e987d39138a12b095dc393108baed929350918",
+          "gene": "",
+          "position": 1,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KJ140930.1",
+          "claims_sha256": "d68c9adb565e4602e22d819b562a28925b121701ee8d89cebe2beca3a692f753",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "8188a425b90d606d46d053b00170f1f82c836da0334305ed733663dda2d580cc",
+          "genbank_sha256": "675210793223bf8f393d5db088f08b9fba0ed46e8942f0100769d5bdccd49857",
+          "gene": "cox1",
+          "position": 1,
+          "ref": "A",
+          "residue": "M",
+          "translation_table": 1
+        },
+        {
+          "accession": "KJ654046.1",
+          "claims_sha256": "bb76af20719c46e58a0b37ab24ae1f3aacf6c53bf9a0c6ec27e2208b863af63e",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "463d0ba4d127c2a65851b9956f819166fe51ba9448eaeaac7f1e55bba1ffb7c3",
+          "genbank_sha256": "4c3bcdf44a0d5fa41fc0b4a38b67640b907925949228b4b3a20f194a3ebf4911",
+          "gene": "",
+          "position": 1,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KJ654195.1",
+          "claims_sha256": "4da733e5f1f958a9da1a47f84c2df0ac9a92ef04972cbaa474e006868ee11a94",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "7feda22d27b8e4e95ac6178c7684fbdda04cce471800de7daf3d7b665391ccba",
+          "genbank_sha256": "f695dee8b3f1b4abb5f45878514a9fab3fb13034e4e40029bfc33ea9e45618c0",
+          "gene": "",
+          "position": 1,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KX250475.1",
+          "claims_sha256": "7174850d95c4e4741a17aea9a20d76c97f4e4cd815c8337660bea2c6034f76f3",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "4ea9f6915d5ab8c58ef39b0ca529b3d4d5bf1f0d173c5716d46d632689d7be63",
+          "genbank_sha256": "cb8eee211d1d1e892e423af4b307675bb6286fcb86aa1fc286efe685ddfdb8ce",
+          "gene": "",
+          "position": 1,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KY934041.1",
+          "claims_sha256": "3f29b58580395194ef5656c9c8cb0f7d1a87ac9bb85eb91590ca59bc30ffdc04",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "0319287e2bfeb84c336eb1d2c9fe09d902c419245cca325b0b156eb5b130bdb8",
+          "genbank_sha256": "bf84f4035b130521fa70479d3973067ab4e876887a650ccf1450c4dcf0dc9f50",
+          "gene": "TUB",
+          "position": 1,
+          "ref": "A",
+          "residue": "N",
+          "translation_table": 1
+        },
+        {
+          "accession": "KY934042.1",
+          "claims_sha256": "9ea219cdcbc17b9b91459c0a30196c8b0a422828e3ee4e4a5c29eec0ec7dccc5",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "bc8f7f1181e46881b16177baa85b8499a9f3b0befd5c6902b115c9113683aa01",
+          "genbank_sha256": "1ca50505d69598bf4ebc47bd2d00a3b9a47fd842726e46520653ed8d8dbfdf13",
+          "gene": "TUB",
+          "position": 1,
+          "ref": "A",
+          "residue": "N",
+          "translation_table": 1
+        },
+        {
+          "accession": "KY989518.1",
+          "claims_sha256": "db70143aee798c73fc78dba9c07738796f85d44259a1e777f234c216b33c1484",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "2505934cdc8863f9bee03ea5a6548ce08e8b2079d4e38190593cd8a1964b8aa3",
+          "genbank_sha256": "c308434e32118b9e1987e2ea77426c87042afd7dfb3a3cb017e98b3444c38bce",
+          "gene": "",
+          "position": 336,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "LC596250.1",
+          "claims_sha256": "c791fc5c3c0f7a269ac9febecf90dfe7411f449f7908bcc4cef3d3aea3057ea0",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "61aba3f56b4c1cf256864f72c96caac9a963c5b25681059cadaee1250af39743",
+          "genbank_sha256": "5af9e60a5ec5610bd8d49978d44ac8737270f9cfd3cd64dd72fd398e6ed97ab7",
+          "gene": "Ypt1",
+          "position": 1,
+          "ref": "G",
+          "residue": "D",
+          "translation_table": 1
+        },
+        {
+          "accession": "MZ226685.1",
+          "claims_sha256": "20afdab49dc08649a70c848062e563954128dba98ffc79bafe0347a74a75caba",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "5d549b85e73395a32d11f82f79d8f52d5aabfd70ae743d36084387d7c1b9a4c7",
+          "genbank_sha256": "a2463a5e26f3e29bd30d25b828284570bdfea117e03896ef89389a0d01b6c4f8",
+          "gene": "nad9",
+          "position": 1,
+          "ref": "T",
+          "residue": "S",
+          "translation_table": 1
+        },
+        {
+          "accession": "OM658354.1",
+          "claims_sha256": "434de4469380179e8057be7d252b596726a28646e21a8de1c5d917d776165ebc",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "69a59d668fa4a8d68144cd12b9e34d70a8c342ce37b4131c4a1b5227b91a33f4",
+          "genbank_sha256": "b1414b88ec8bf6a94f1eed6151e370cdbcff520a4d19e99f60bf23b875bcd0d4",
+          "gene": "",
+          "position": 356,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "OQ725605.1",
+          "claims_sha256": "ffb9b3b0110e6a74af79e7283a4428972ecc07cc7861dbf40bb82f5fb4742024",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "74c9d52e0f1cf15bf1a70fa9bfe4e49fb6b8921de03bcf38686e3dc68a1ddaa0",
+          "genbank_sha256": "fa2deb4257adce6fd1b145e2791298bab686eba5410e8c978df98920603bf54d",
+          "gene": "COX1",
+          "position": 1,
+          "ref": "A",
+          "residue": "M",
+          "translation_table": 4
+        },
+        {
+          "accession": "PQ384518.1",
+          "claims_sha256": "46c8beacaf08db6134b7b41a39dd95d1c83822ad054dd731f6676095140ee6fb",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "2e74eeda7697d398cfe3be5e462c22333a2f6cfbfcc6cbbcfc9191c017d5741d",
+          "genbank_sha256": "aa38cf3a92ade4389a5b0401b5680032243e28a49e8e1602a2fd154415a81460",
+          "gene": "cox1",
+          "position": 1,
+          "ref": "T",
+          "residue": "F",
+          "translation_table": 1
+        },
+        {
+          "accession": "PQ901291.1",
+          "claims_sha256": "b5d8ec682516d2da0a4f7532f63be6d07751a4eccbff849aef1b754d2d63f734",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "4cb97d4d47f0ed20021ee8973deff3736ce161f8d17ec00876924293362a6927",
+          "genbank_sha256": "52a9ee18c35d39d02a493755c596e19c780081be2c27a56be8715a20d25baa68",
+          "gene": "",
+          "position": 1,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PQ901292.1",
+          "claims_sha256": "2d21c115b263764eff4fd9969d85889a964c600587e43356c55f75b10c35bf37",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "c3029f5d14b67901d4d1e49cfe7451988decb1d3ca185972b55b9ee88d4c6b2e",
+          "genbank_sha256": "d546e75b77e157e32e986df44ebe6da30d7f2bcd463aaf38717b86ecbd67cd6a",
+          "gene": "",
+          "position": 1,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PQ901293.1",
+          "claims_sha256": "84818c690625326f8de641cd69061ba515f27602ebef44e72a9751aaaf3cdc2a",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "b0f5dad6e3cbcff426eef9c9b3a7918b3383720718f6c7b4dc314b33ed6983fe",
+          "genbank_sha256": "82e4cf4012c73fc7ec5c954575357ab80d3108129241be7e9c1fa5261606a688",
+          "gene": "cox1",
+          "position": 1,
+          "ref": "G",
+          "residue": "G",
+          "translation_table": 1
+        },
+        {
+          "accession": "PX286105.1",
+          "claims_sha256": "58fc43efaa2ddc26160bed21ce59d2efac348a1cfe35b96e4070e720f0f262d7",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "f90b0759de700b1cc8f82943afa86c2811fd15048dcead15734a6e678595558e",
+          "genbank_sha256": "2a00bdd4361ac02c166359833dad587e474cf61f43676eb296658edbf6750664",
+          "gene": "",
+          "position": 156,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PX286111.1",
+          "claims_sha256": "2eb8d25f5adf951b50841d9111bfd858ab286e351c8703ad680089f15c69056a",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "47f14f8e940a38115b37b60f885562b54f509ff436e3bb2e78bd2b392a7052b8",
+          "genbank_sha256": "353592cb04a04dff34fc1d9309ebcda8db3114327ace96f047f51834811b97c7",
+          "gene": "",
+          "position": 155,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PX648573.1",
+          "claims_sha256": "97d76b6cb84fce88448f691f8a888abe6d8967f6e9a17d9aefcc7ee31a3920e8",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "6e1e5c83b076a74d656a7dd8b2b660da8ed5bf475201974f787b995e5fc61d69",
+          "genbank_sha256": "0142a8419db70c74bff4639fbf56ee708c2ddc95a9775a9875f8a03f8dfea56e",
+          "gene": "",
+          "position": 301,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PZ498721.1",
+          "claims_sha256": "d616ab92e4d94812795a1ec84621497e9aa30d2d838cf64a14b94d47eb355e10",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "b79e8cd70ea02b9c146a10ffb226d7cbe1d7946a1b36a3ceaac642f7328b253a",
+          "genbank_sha256": "45a9016457e6942888df4a2b4a81a2221f5ce121d9e66bbe10ad204abe15ee4e",
+          "gene": "",
+          "position": 506,
+          "ref": "G",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PZ507956.1",
+          "claims_sha256": "5194f149e345f8adbc269a08c500e84ed04a3a1b6aff789573ff5c8aa5711ae8",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "8140da2dae44020e0c6466130cc2479db9131e3781cf3f865309460b16b44ffb",
+          "genbank_sha256": "b83c696655d181a714fda004d82145d76a1efb3f1df7a7058dcd8620cdfec535",
+          "gene": "",
+          "position": 1,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PZ507979.1",
+          "claims_sha256": "84ab93ad153d1fbe53b1425500d4f160f0cb8121f7402f92fdaadf02d5185cc4",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "c9bd8fce3387f08798bd2afea4826295963dc8bfe5e6928fa2c69938a85f2070",
+          "genbank_sha256": "3f0330e03865e1b620a7a20731b49e2a4678bba4e1eec3fe031182cf256ee809",
+          "gene": "",
+          "position": 1,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PZ662941.1",
+          "claims_sha256": "44ae0b3bed617c0a08c534ab9bac385e94f2c8f72974667af89ebef803c6d760",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "69b5e41a1382e338a48141ef392beb5f8ec8961c93755bbffc3fcc1bff84b777",
+          "genbank_sha256": "b766097a326f49af88dd8a8be5885c81744bfe0dc05776b93588b3f83067bcf2",
+          "gene": "tub",
+          "position": 40,
+          "ref": "G",
+          "residue": "G",
+          "translation_table": 1
+        },
+        {
+          "accession": "QB063886.1",
+          "claims_sha256": "95c0b247187d6f53fbfc1290e303a0ded0173efec3005bab3f961da8b906c545",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "00f37eed64b913a8ffa50cbc15dc129a1ffa8ed6030415a941a9c52119f2f1b9",
+          "genbank_sha256": "af59effd7174525994cd0ff6fbdb63649c472c750f01e2ae1a0ecaed41932dcd",
+          "gene": "",
+          "position": 342,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "QB299683.1",
+          "claims_sha256": "5f66010c4dd6b2493d7681f1dcee8b1ddce07d83cf1b40ad388bf075088487c6",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "8604ec8e9ff65edfbdbb3af4362a39434cd4e8b0b91cf0ec98959d9e34725f14",
+          "genbank_sha256": "992b46e3c253dd3053e0af7f006f4c7ae397e739d0be63b0ba628fd9f83ce745",
+          "gene": "cox1",
+          "position": 1,
+          "ref": "G",
+          "residue": "G",
+          "translation_table": 1
+        },
+        {
+          "accession": "QB299684.1",
+          "claims_sha256": "733aae06e704f70e0d84b6454e335bc7475d03ea63f2faa1f835854a6c8f35c4",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "bdec20f2d1642d52c43a4e171acd6907033176ab5cb856ae604ccf314ca08f61",
+          "genbank_sha256": "d7e36f708c0e0319ceaf3e00388c1a84899ac6b6020aa6bc8410af99ae3571f6",
+          "gene": "",
+          "position": 1,
+          "ref": "G",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "QB331897.1",
+          "claims_sha256": "77e4297027fd001710d0d7dd1b400bdb7ca88eb1d631688d279527e59dc22e1a",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "23a7b22fb8158f50659070cd6a3b4b01048f4093f17efd7a3f6a088d71da071e",
+          "genbank_sha256": "fae8d1e7847067076ffbbe3c2986f6868dd87e4d49d16ebfabc27cfdd169b5e1",
+          "gene": "",
+          "position": 157,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "XM_024719101.1",
+          "claims_sha256": "762281ed913254843c6078832a9d5a256bc50ae357407cea003ae9a24f743ba1",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "24e2be74bff5c8d9aa932c341db6639907758bfa1e5964389a7137f7abd8f8b3",
+          "genbank_sha256": "2f77f719236dfc19b5329a1a4f38aa28c30b568baf1331a53f943373d22658b2",
+          "gene": "PHALS_02193",
+          "position": 1,
+          "ref": "A",
+          "residue": "M",
+          "translation_table": 1
+        }
+      ],
+      "partial_cds_excluded_from_protein_checks": [
+        {
+          "accession": "JF304714.1",
+          "codon_start": 2
+        },
+        {
+          "accession": "KC733447.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "KJ654046.1",
+          "codon_start": 2
+        },
+        {
+          "accession": "KJ654195.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "PQ901291.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "PQ901292.1",
+          "codon_start": 2
+        },
+        {
+          "accession": "PZ507956.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "PZ507979.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "QB299684.1",
+          "codon_start": 2
+        }
+      ],
+      "rerun_report": {
+        "coordinate_system": "sequence-1-based",
+        "expected_sha256": "377357333b86dd09845b35e309d6618010ce6c8371ff41e67615d150776ac624",
+        "lean": "4.36.0",
+        "mode": "genome",
+        "negative_control": {
+          "accession": "KJ654046.1",
+          "change": "1:A>C",
+          "exit_code": 1,
+          "mismatch_kinds": [
+            "genome_base"
+          ],
+          "n_mismatch": 1,
+          "verdict": "MISMATCH"
+        },
+        "pack": "Peronospora_destructor",
+        "positive": {
+          "counts": {
+            "genome_base": 36,
+            "ref_residue": 15
+          },
+          "n_mismatch": 0,
+          "n_not_found": 0,
+          "n_ok": 51,
+          "n_records": 36,
+          "verdict": "PASS"
+        },
+        "records": [
+          {
+            "accession": "DQ361156.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "EF553506.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "HM628730.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "HM628731.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "HQ636482.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "JF304714.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "JQ966211.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KC733443.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KC733447.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KJ140930.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KJ654046.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KJ654195.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KX250475.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KY934041.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KY934042.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KY989518.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "LC596250.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "MZ226685.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "OM658354.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "OQ725605.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 4,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PQ384518.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PQ901291.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PQ901292.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PQ901293.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PX286105.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PX286111.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PX648573.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PZ498721.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PZ507956.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PZ507979.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PZ662941.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "QB063886.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "QB299683.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "QB299684.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "QB331897.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "XM_024719101.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          }
+        ],
+        "schema": "onsiteseq-refcheck-gate/1",
+        "scope": "All 36 versioned references, including hosts and non-targets. Coding records also assert the first annotated residue where codon_start=1; partial codon_start=2/3 records have base-level checks only. No race, phenotype or fungicide claim is validated.",
+        "source_manifest_sha256": "e70ea3b19e45f5ba5f3ca890da9d9f6cd3406c3b642d27be5905cb8b67e83965",
+        "tool": "refcheck",
+        "version": "0.3.0"
+      }
+    },
+    "plasmopara_halstedii": {
+      "input_claims": [
+        {
+          "accession": "DQ361156.1",
+          "claims_sha256": "e3ca64b9741df7f86d8772cd47f2464b66dc1bbf6389063ca484f55b8ff3b553",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "90d2038d7529b96470488938bcebca834aca19b696be495d62df6c0e7e9e0e17",
+          "genbank_sha256": "15b6704d1b58da2d810c64dfb66dcb79cf687a33e25a3e4ecedaf86da8cb4cf8",
+          "gene": "btub",
+          "position": 1,
+          "ref": "C",
+          "residue": "L",
+          "translation_table": 1
+        },
+        {
+          "accession": "EF553506.1",
+          "claims_sha256": "850fa6860bdbdb51e18794ec00a3b58e0b2b79ee6e995cf53b22700a5ff70aeb",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "8a132c9e2cfda008bbb8929a7e8c5a594034acd32fd55dece25f5ac92ccf1680",
+          "genbank_sha256": "37e3ecc04d21c4b20888e2480c7643035ec6eb77bed24822a2b7c193c6e5c234",
+          "gene": "",
+          "position": 145,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "HM628730.1",
+          "claims_sha256": "e9defb1f552ffb7365fca70cda9babffa48783b747d4b7baa162ac01b670ecde",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "2763b75a78ec749c448d09792f58147e7d90ff0f14563f5a7fadb6d7aad9710c",
+          "genbank_sha256": "42dcc1f24d83ffe87e4f8905397ba7d83d97269c9e02199d9ebc486d696d8784",
+          "gene": "ypt1",
+          "position": 66,
+          "ref": "A",
+          "residue": "K",
+          "translation_table": 1
+        },
+        {
+          "accession": "HM628731.1",
+          "claims_sha256": "5dbbd8bfa7c0a65617703994860770ea2826f034762e4eb6ec9992f56e3e57b6",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "137dd415941ee39b55b0f0d5887e7620093bd1b9806a7b26f4dddce14a974e99",
+          "genbank_sha256": "27f88b8827dc437013c96c3ec971a587d77da5fad1923ebdb324fba5d57e1603",
+          "gene": "ypt1",
+          "position": 66,
+          "ref": "A",
+          "residue": "K",
+          "translation_table": 1
+        },
+        {
+          "accession": "HQ636482.1",
+          "claims_sha256": "022d7be36e482c687d569dee23d20dac45740eb4c713ae03f0552d326f7ec8d9",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "5f7001605a41484b6a5a99808c10ac34bf63c7d3ac5b20a4bfadb8e52815e76c",
+          "genbank_sha256": "b6e02111f8aed9e09c5cf751dcc93d1c06878b71313fb44eca60012735533cee",
+          "gene": "Btub",
+          "position": 1,
+          "ref": "T",
+          "residue": "C",
+          "translation_table": 1
+        },
+        {
+          "accession": "JF304714.1",
+          "claims_sha256": "8a294eaecdae01965d2c1033f71e1325a7a2c4280c4a61261b4877f797d6f660",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "16f466459f7bf3dd927ae7629de10885838e1c09fe830f01519aab7fe824e736",
+          "genbank_sha256": "2a1dd42389ef6eef2eb9285f428fe28a1bdc052cad152fec6f691c4e8b7dd84b",
+          "gene": "",
+          "position": 1,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "JQ966211.1",
+          "claims_sha256": "6f2e500b16daaf08a4328fd71c37bae46cb464fde204255cd708775e346a08c9",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "39ede2975d02450d31509817efb9a0fe91f47000ad40e13551533eeb66c721eb",
+          "genbank_sha256": "4bde889b1fe47034bd8dd0e1c119d29701cf83584fd0d9f62dae4addd8c946fa",
+          "gene": "",
+          "position": 406,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KC733443.1",
+          "claims_sha256": "16c90a7af8bbba586a80e3e40b891f1e0f8015fd7053966ebed0b524ec5fedac",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "2d22d56bba957739e078ce0e8d33abc04b7d37aa31a606e7f1aec61b0aa7bd4d",
+          "genbank_sha256": "cbc5e1b85c16f571342209ad8ee455f3360c15161a8d67fb1d055cb58e002ee5",
+          "gene": "",
+          "position": 399,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KC733447.1",
+          "claims_sha256": "94d91b26fb57eb110bc6f04894b7579ba9bd777341ad10ed6109b5f854ba6401",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "b9409d01cf860d46733145bb4f53c244692605fafcbd2f38a710a597726fc568",
+          "genbank_sha256": "2be35243f7467765c96888b866e987d39138a12b095dc393108baed929350918",
+          "gene": "",
+          "position": 1,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KJ140930.1",
+          "claims_sha256": "d68c9adb565e4602e22d819b562a28925b121701ee8d89cebe2beca3a692f753",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "8188a425b90d606d46d053b00170f1f82c836da0334305ed733663dda2d580cc",
+          "genbank_sha256": "675210793223bf8f393d5db088f08b9fba0ed46e8942f0100769d5bdccd49857",
+          "gene": "cox1",
+          "position": 1,
+          "ref": "A",
+          "residue": "M",
+          "translation_table": 1
+        },
+        {
+          "accession": "KJ654046.1",
+          "claims_sha256": "bb76af20719c46e58a0b37ab24ae1f3aacf6c53bf9a0c6ec27e2208b863af63e",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "463d0ba4d127c2a65851b9956f819166fe51ba9448eaeaac7f1e55bba1ffb7c3",
+          "genbank_sha256": "4c3bcdf44a0d5fa41fc0b4a38b67640b907925949228b4b3a20f194a3ebf4911",
+          "gene": "",
+          "position": 1,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KJ654195.1",
+          "claims_sha256": "4da733e5f1f958a9da1a47f84c2df0ac9a92ef04972cbaa474e006868ee11a94",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "7feda22d27b8e4e95ac6178c7684fbdda04cce471800de7daf3d7b665391ccba",
+          "genbank_sha256": "f695dee8b3f1b4abb5f45878514a9fab3fb13034e4e40029bfc33ea9e45618c0",
+          "gene": "",
+          "position": 1,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KX250475.1",
+          "claims_sha256": "7174850d95c4e4741a17aea9a20d76c97f4e4cd815c8337660bea2c6034f76f3",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "4ea9f6915d5ab8c58ef39b0ca529b3d4d5bf1f0d173c5716d46d632689d7be63",
+          "genbank_sha256": "cb8eee211d1d1e892e423af4b307675bb6286fcb86aa1fc286efe685ddfdb8ce",
+          "gene": "",
+          "position": 1,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "KY934041.1",
+          "claims_sha256": "3f29b58580395194ef5656c9c8cb0f7d1a87ac9bb85eb91590ca59bc30ffdc04",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "0319287e2bfeb84c336eb1d2c9fe09d902c419245cca325b0b156eb5b130bdb8",
+          "genbank_sha256": "bf84f4035b130521fa70479d3973067ab4e876887a650ccf1450c4dcf0dc9f50",
+          "gene": "TUB",
+          "position": 1,
+          "ref": "A",
+          "residue": "N",
+          "translation_table": 1
+        },
+        {
+          "accession": "KY934042.1",
+          "claims_sha256": "9ea219cdcbc17b9b91459c0a30196c8b0a422828e3ee4e4a5c29eec0ec7dccc5",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "bc8f7f1181e46881b16177baa85b8499a9f3b0befd5c6902b115c9113683aa01",
+          "genbank_sha256": "1ca50505d69598bf4ebc47bd2d00a3b9a47fd842726e46520653ed8d8dbfdf13",
+          "gene": "TUB",
+          "position": 1,
+          "ref": "A",
+          "residue": "N",
+          "translation_table": 1
+        },
+        {
+          "accession": "KY989518.1",
+          "claims_sha256": "db70143aee798c73fc78dba9c07738796f85d44259a1e777f234c216b33c1484",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "2505934cdc8863f9bee03ea5a6548ce08e8b2079d4e38190593cd8a1964b8aa3",
+          "genbank_sha256": "c308434e32118b9e1987e2ea77426c87042afd7dfb3a3cb017e98b3444c38bce",
+          "gene": "",
+          "position": 336,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "LC596250.1",
+          "claims_sha256": "c791fc5c3c0f7a269ac9febecf90dfe7411f449f7908bcc4cef3d3aea3057ea0",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "61aba3f56b4c1cf256864f72c96caac9a963c5b25681059cadaee1250af39743",
+          "genbank_sha256": "5af9e60a5ec5610bd8d49978d44ac8737270f9cfd3cd64dd72fd398e6ed97ab7",
+          "gene": "Ypt1",
+          "position": 1,
+          "ref": "G",
+          "residue": "D",
+          "translation_table": 1
+        },
+        {
+          "accession": "MZ226685.1",
+          "claims_sha256": "20afdab49dc08649a70c848062e563954128dba98ffc79bafe0347a74a75caba",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "5d549b85e73395a32d11f82f79d8f52d5aabfd70ae743d36084387d7c1b9a4c7",
+          "genbank_sha256": "a2463a5e26f3e29bd30d25b828284570bdfea117e03896ef89389a0d01b6c4f8",
+          "gene": "nad9",
+          "position": 1,
+          "ref": "T",
+          "residue": "S",
+          "translation_table": 1
+        },
+        {
+          "accession": "OM658354.1",
+          "claims_sha256": "434de4469380179e8057be7d252b596726a28646e21a8de1c5d917d776165ebc",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "69a59d668fa4a8d68144cd12b9e34d70a8c342ce37b4131c4a1b5227b91a33f4",
+          "genbank_sha256": "b1414b88ec8bf6a94f1eed6151e370cdbcff520a4d19e99f60bf23b875bcd0d4",
+          "gene": "",
+          "position": 356,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "OQ725605.1",
+          "claims_sha256": "ffb9b3b0110e6a74af79e7283a4428972ecc07cc7861dbf40bb82f5fb4742024",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "74c9d52e0f1cf15bf1a70fa9bfe4e49fb6b8921de03bcf38686e3dc68a1ddaa0",
+          "genbank_sha256": "fa2deb4257adce6fd1b145e2791298bab686eba5410e8c978df98920603bf54d",
+          "gene": "COX1",
+          "position": 1,
+          "ref": "A",
+          "residue": "M",
+          "translation_table": 4
+        },
+        {
+          "accession": "PQ384518.1",
+          "claims_sha256": "46c8beacaf08db6134b7b41a39dd95d1c83822ad054dd731f6676095140ee6fb",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "2e74eeda7697d398cfe3be5e462c22333a2f6cfbfcc6cbbcfc9191c017d5741d",
+          "genbank_sha256": "aa38cf3a92ade4389a5b0401b5680032243e28a49e8e1602a2fd154415a81460",
+          "gene": "cox1",
+          "position": 1,
+          "ref": "T",
+          "residue": "F",
+          "translation_table": 1
+        },
+        {
+          "accession": "PQ901291.1",
+          "claims_sha256": "b5d8ec682516d2da0a4f7532f63be6d07751a4eccbff849aef1b754d2d63f734",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "4cb97d4d47f0ed20021ee8973deff3736ce161f8d17ec00876924293362a6927",
+          "genbank_sha256": "52a9ee18c35d39d02a493755c596e19c780081be2c27a56be8715a20d25baa68",
+          "gene": "",
+          "position": 1,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PQ901292.1",
+          "claims_sha256": "2d21c115b263764eff4fd9969d85889a964c600587e43356c55f75b10c35bf37",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "c3029f5d14b67901d4d1e49cfe7451988decb1d3ca185972b55b9ee88d4c6b2e",
+          "genbank_sha256": "d546e75b77e157e32e986df44ebe6da30d7f2bcd463aaf38717b86ecbd67cd6a",
+          "gene": "",
+          "position": 1,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PQ901293.1",
+          "claims_sha256": "84818c690625326f8de641cd69061ba515f27602ebef44e72a9751aaaf3cdc2a",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "b0f5dad6e3cbcff426eef9c9b3a7918b3383720718f6c7b4dc314b33ed6983fe",
+          "genbank_sha256": "82e4cf4012c73fc7ec5c954575357ab80d3108129241be7e9c1fa5261606a688",
+          "gene": "cox1",
+          "position": 1,
+          "ref": "G",
+          "residue": "G",
+          "translation_table": 1
+        },
+        {
+          "accession": "PX286105.1",
+          "claims_sha256": "58fc43efaa2ddc26160bed21ce59d2efac348a1cfe35b96e4070e720f0f262d7",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "f90b0759de700b1cc8f82943afa86c2811fd15048dcead15734a6e678595558e",
+          "genbank_sha256": "2a00bdd4361ac02c166359833dad587e474cf61f43676eb296658edbf6750664",
+          "gene": "",
+          "position": 156,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PX286111.1",
+          "claims_sha256": "2eb8d25f5adf951b50841d9111bfd858ab286e351c8703ad680089f15c69056a",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "47f14f8e940a38115b37b60f885562b54f509ff436e3bb2e78bd2b392a7052b8",
+          "genbank_sha256": "353592cb04a04dff34fc1d9309ebcda8db3114327ace96f047f51834811b97c7",
+          "gene": "",
+          "position": 155,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PX648573.1",
+          "claims_sha256": "97d76b6cb84fce88448f691f8a888abe6d8967f6e9a17d9aefcc7ee31a3920e8",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "6e1e5c83b076a74d656a7dd8b2b660da8ed5bf475201974f787b995e5fc61d69",
+          "genbank_sha256": "0142a8419db70c74bff4639fbf56ee708c2ddc95a9775a9875f8a03f8dfea56e",
+          "gene": "",
+          "position": 301,
+          "ref": "A",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PZ498721.1",
+          "claims_sha256": "d616ab92e4d94812795a1ec84621497e9aa30d2d838cf64a14b94d47eb355e10",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "b79e8cd70ea02b9c146a10ffb226d7cbe1d7946a1b36a3ceaac642f7328b253a",
+          "genbank_sha256": "45a9016457e6942888df4a2b4a81a2221f5ce121d9e66bbe10ad204abe15ee4e",
+          "gene": "",
+          "position": 506,
+          "ref": "G",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PZ507956.1",
+          "claims_sha256": "5194f149e345f8adbc269a08c500e84ed04a3a1b6aff789573ff5c8aa5711ae8",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "8140da2dae44020e0c6466130cc2479db9131e3781cf3f865309460b16b44ffb",
+          "genbank_sha256": "b83c696655d181a714fda004d82145d76a1efb3f1df7a7058dcd8620cdfec535",
+          "gene": "",
+          "position": 1,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PZ507979.1",
+          "claims_sha256": "84ab93ad153d1fbe53b1425500d4f160f0cb8121f7402f92fdaadf02d5185cc4",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "c9bd8fce3387f08798bd2afea4826295963dc8bfe5e6928fa2c69938a85f2070",
+          "genbank_sha256": "3f0330e03865e1b620a7a20731b49e2a4678bba4e1eec3fe031182cf256ee809",
+          "gene": "",
+          "position": 1,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "PZ662941.1",
+          "claims_sha256": "44ae0b3bed617c0a08c534ab9bac385e94f2c8f72974667af89ebef803c6d760",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "69b5e41a1382e338a48141ef392beb5f8ec8961c93755bbffc3fcc1bff84b777",
+          "genbank_sha256": "b766097a326f49af88dd8a8be5885c81744bfe0dc05776b93588b3f83067bcf2",
+          "gene": "tub",
+          "position": 40,
+          "ref": "G",
+          "residue": "G",
+          "translation_table": 1
+        },
+        {
+          "accession": "QB063886.1",
+          "claims_sha256": "95c0b247187d6f53fbfc1290e303a0ded0173efec3005bab3f961da8b906c545",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "00f37eed64b913a8ffa50cbc15dc129a1ffa8ed6030415a941a9c52119f2f1b9",
+          "genbank_sha256": "af59effd7174525994cd0ff6fbdb63649c472c750f01e2ae1a0ecaed41932dcd",
+          "gene": "",
+          "position": 342,
+          "ref": "T",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "QB299683.1",
+          "claims_sha256": "5f66010c4dd6b2493d7681f1dcee8b1ddce07d83cf1b40ad388bf075088487c6",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "8604ec8e9ff65edfbdbb3af4362a39434cd4e8b0b91cf0ec98959d9e34725f14",
+          "genbank_sha256": "992b46e3c253dd3053e0af7f006f4c7ae397e739d0be63b0ba628fd9f83ce745",
+          "gene": "cox1",
+          "position": 1,
+          "ref": "G",
+          "residue": "G",
+          "translation_table": 1
+        },
+        {
+          "accession": "QB299684.1",
+          "claims_sha256": "733aae06e704f70e0d84b6454e335bc7475d03ea63f2faa1f835854a6c8f35c4",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "bdec20f2d1642d52c43a4e171acd6907033176ab5cb856ae604ccf314ca08f61",
+          "genbank_sha256": "d7e36f708c0e0319ceaf3e00388c1a84899ac6b6020aa6bc8410af99ae3571f6",
+          "gene": "",
+          "position": 1,
+          "ref": "G",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "QB331897.1",
+          "claims_sha256": "77e4297027fd001710d0d7dd1b400bdb7ca88eb1d631688d279527e59dc22e1a",
+          "codon": "",
+          "expected_n_ok": 1,
+          "fasta_sha256": "23a7b22fb8158f50659070cd6a3b4b01048f4093f17efd7a3f6a088d71da071e",
+          "genbank_sha256": "fae8d1e7847067076ffbbe3c2986f6868dd87e4d49d16ebfabc27cfdd169b5e1",
+          "gene": "",
+          "position": 157,
+          "ref": "C",
+          "residue": "",
+          "translation_table": 1
+        },
+        {
+          "accession": "XM_024719101.1",
+          "claims_sha256": "762281ed913254843c6078832a9d5a256bc50ae357407cea003ae9a24f743ba1",
+          "codon": "1",
+          "expected_n_ok": 2,
+          "fasta_sha256": "24e2be74bff5c8d9aa932c341db6639907758bfa1e5964389a7137f7abd8f8b3",
+          "genbank_sha256": "2f77f719236dfc19b5329a1a4f38aa28c30b568baf1331a53f943373d22658b2",
+          "gene": "PHALS_02193",
+          "position": 1,
+          "ref": "A",
+          "residue": "M",
+          "translation_table": 1
+        }
+      ],
+      "partial_cds_excluded_from_protein_checks": [
+        {
+          "accession": "JF304714.1",
+          "codon_start": 2
+        },
+        {
+          "accession": "KC733447.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "KJ654046.1",
+          "codon_start": 2
+        },
+        {
+          "accession": "KJ654195.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "PQ901291.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "PQ901292.1",
+          "codon_start": 2
+        },
+        {
+          "accession": "PZ507956.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "PZ507979.1",
+          "codon_start": 3
+        },
+        {
+          "accession": "QB299684.1",
+          "codon_start": 2
+        }
+      ],
+      "rerun_report": {
+        "coordinate_system": "sequence-1-based",
+        "expected_sha256": "377357333b86dd09845b35e309d6618010ce6c8371ff41e67615d150776ac624",
+        "lean": "4.36.0",
+        "mode": "genome",
+        "negative_control": {
+          "accession": "QB299683.1",
+          "change": "1:G>A",
+          "exit_code": 1,
+          "mismatch_kinds": [
+            "genome_base"
+          ],
+          "n_mismatch": 1,
+          "verdict": "MISMATCH"
+        },
+        "pack": "Plasmopara_halstedii",
+        "positive": {
+          "counts": {
+            "genome_base": 36,
+            "ref_residue": 15
+          },
+          "n_mismatch": 0,
+          "n_not_found": 0,
+          "n_ok": 51,
+          "n_records": 36,
+          "verdict": "PASS"
+        },
+        "records": [
+          {
+            "accession": "DQ361156.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "EF553506.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "HM628730.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "HM628731.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "HQ636482.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "JF304714.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "JQ966211.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KC733443.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KC733447.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KJ140930.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KJ654046.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KJ654195.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KX250475.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KY934041.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KY934042.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "KY989518.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "LC596250.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "MZ226685.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "OM658354.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "OQ725605.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 4,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PQ384518.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PQ901291.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PQ901292.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PQ901293.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PX286105.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PX286111.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PX648573.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PZ498721.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PZ507956.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PZ507979.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "PZ662941.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "QB063886.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "QB299683.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "QB299684.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "QB331897.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 1,
+            "translation_table": 1,
+            "verdict": "PASS"
+          },
+          {
+            "accession": "XM_024719101.1",
+            "n_mismatch": 0,
+            "n_not_found": 0,
+            "n_ok": 2,
+            "translation_table": 1,
+            "verdict": "PASS"
+          }
+        ],
+        "schema": "onsiteseq-refcheck-gate/1",
+        "scope": "All 36 versioned references, including hosts and non-targets. Coding records also assert the first annotated residue where codon_start=1; partial codon_start=2/3 records have base-level checks only. No race, phenotype or fungicide claim is validated.",
+        "source_manifest_sha256": "446ff91c18b2b3b97c288efe9116bb9231681146497d723e45d3bf4a46f5e293",
+        "tool": "refcheck",
+        "version": "0.3.0"
+      }
+    }
+  },
+  "panels_share_identical_reference_claims": true,
+  "partial_cds_diagnostic": {
+    "accession": "KJ654046.1",
+    "claims_sha256": "ab8c68cb2ddeb00b6c79a516681b87b5a5944bf0782c706a05e9ad3a8a10eb9f",
+    "claims_tsv": "item\tposition\tref\talt\tgene\tcodon\tresidue\tnote\nKJ654046.1\t1\tA\t\tcox1\t1\tN\tDiagnostic only: annotated partial translation starts N; codon_start=2 is not applied by this genome path.\n",
+    "codon_start": 2,
+    "exit_code": 1,
+    "interpretation": "Frame-handling limitation in this genome path, not an error in the NCBI record or a resistance phenotype.",
+    "summary": {
+      "counts": [
+        {
+          "kind": "genome_base",
+          "n": 1,
+          "status": "ok"
+        },
+        {
+          "kind": "ref_residue",
+          "n": 1,
+          "status": "mismatch"
+        }
+      ],
+      "genome_length": 660,
+      "inputs": {
+        "circular": "false",
+        "claims": "/tmp/refcheck-caps150-note-20261205/partial-cds-protein-diagnostic.tsv",
+        "fasta": "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/peronospora_destructor/refcheck_inputs/KJ654046.1.fasta",
+        "genbank": "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_agro/packs/peronospora_destructor/refcheck_inputs/KJ654046.1.gb"
+      },
+      "lean": "4.36.0",
+      "mismatches": [
+        {
+          "expected": "Asn1",
+          "extra": "1 Diagnostic only: annotated partial translation starts N; codon_start=2 is not applied by this genome path.",
+          "gene": "cox1",
+          "item": "KJ654046.1",
+          "kind": "ref_residue",
+          "note": "",
+          "observed": "Lys1",
+          "source": "claim",
+          "status": "mismatch"
+        }
+      ],
+      "mode": "genome",
+      "n_claims": 1,
+      "n_genbank_features": 1,
+      "n_mismatch": 1,
+      "n_not_found": 0,
+      "n_ok": 1,
+      "tool": "refcheck",
+      "trusted_base": "Доказано: всё в RefCheck.{Nuc,Code,Locus,Check}. Не доказано (доверенная база): разбор форматов RefCheck.Parse (HGVS, GenBank, GFF3, FASTA, VCF, TSV; покрыт тестами), ядро и компилятор Lean, распаковка gzip внешней утилитой.",
+      "verdict": "MISMATCH",
+      "verified_properties": [
+        {
+          "meaning": "быстрый обход экзонов = позиции спецификации (обе цепи, любое число экзонов)",
+          "theorem": "RefCheck.Locus.toGenomic_eq"
+        },
+        {
+          "meaning": "ген на минус-цепи = обратный комплемент склеенных экзонов",
+          "theorem": "RefCheck.Locus.seq_minus"
+        },
+        {
+          "meaning": "остаток по трём основаниям = k-й остаток трансляции всей CDS",
+          "theorem": "RefCheck.Locus.residueAt_eq"
+        },
+        {
+          "meaning": "c.n (n>0) = n-е основание кодирующей последовательности",
+          "theorem": "RefCheck.Locus.baseAtC_pos"
+        },
+        {
+          "meaning": "c.-1 примыкает к c.1 с 5'-стороны на обеих цепях",
+          "theorem": "RefCheck.Locus.cMinusOne_adjacent"
+        },
+        {
+          "meaning": "кольцевая хромосома: c.-n гена в позиции 1 = L-n+1",
+          "theorem": "RefCheck.Locus.cToGenomic_wrap"
+        },
+        {
+          "meaning": "обратное отображение позиция→индекс проверено прямым",
+          "theorem": "RefCheck.Locus.ofGenomicFast_sound"
+        },
+        {
+          "meaning": "проверка эталонного остатка ⇔ спецификация",
+          "theorem": "RefCheck.checkRefResidue_iff"
+        },
+        {
+          "meaning": "проверка эталонных оснований ⇔ спецификация",
+          "theorem": "RefCheck.checkRefBases_iff"
+        },
+        {
+          "meaning": "проверка записи VCF для p. ⇔ спецификация",
+          "theorem": "RefCheck.checkVcfProtein_iff"
+        },
+        {
+          "meaning": "проверка записи VCF для c./n. ⇔ спецификация",
+          "theorem": "RefCheck.checkVcfBase_iff"
+        },
+        {
+          "meaning": "проверка оснований по координате генома ⇔ спецификация",
+          "theorem": "RefCheck.checkGenomeBases_iff"
+        },
+        {
+          "meaning": "правка вне кодона не меняет его остаток",
+          "theorem": "RefCheck.residueAt_applyEdit_outside"
+        },
+        {
+          "meaning": "ожидаемая фаза GFF выравнивает экзон по кодонам",
+          "theorem": "RefCheck.expectedPhases_spec"
+        },
+        {
+          "meaning": "таблица 4 отличается от 1 ровно кодоном TGA (Trp вместо стопа)",
+          "theorem": "RefCheck.table4_vs_table1"
+        },
+        {
+          "meaning": "вырожденность таблицы 1 совпадает с учебной",
+          "theorem": "RefCheck.table1_degeneracy"
+        },
+        {
+          "meaning": "стопы таблицы 1 — ровно TAA, TAG, TGA",
+          "theorem": "RefCheck.table1_stops"
+        }
+      ],
+      "version": "0.3.0"
+    },
+    "translation_table": 1
+  },
+  "refcheck": {
+    "binary_sha256": "1bdcbde763c102e7cafa8a94d97f4816a1b5b3fd5df52a557c4db599d105998c",
+    "repository_commit": "013f04a26df3ddcb138af4dba5f8abee7521744e",
+    "version": "0.3.0"
+  },
+  "schema": "refcheck-field-note/1",
+  "scope": "Only supplied base and selected first-residue assertions; no full-CDS translation, mapping specificity, species validation, race, phenotype or clinical claim. Parsers, gate wrapper and aggregation are outside the proved comparison core.",
+  "task": "CAPS-150"
+}

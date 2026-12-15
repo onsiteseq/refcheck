@@ -1,0 +1,149 @@
+{
+  "assembly": "GRCh37",
+  "clinvar_snapshot_rows": 28306,
+  "lean_checks_agreeing_with_independent_python": 12909,
+  "paper_full": {
+    "BRCA1": {
+      "cv_exact": 2086,
+      "cv_exact_with_p": 2086,
+      "exact_without_p": 0,
+      "explicit": {
+        "MATCH": 2086
+      },
+      "false_split_available_p": 0,
+      "modern_control": {
+        "MATCH": 2086
+      },
+      "total": 2086,
+      "true_hits": 2086,
+      "wrong_pairs": 565,
+      "wrong_rows": 473,
+      "wrong_rows_matching_modern": 473,
+      "wrong_with_no_exact": 0,
+      "wrong_with_true_hit": 473
+    },
+    "BRCA2": {
+      "cv_exact": 2076,
+      "cv_exact_with_p": 2068,
+      "exact_without_p": 8,
+      "explicit": {
+        "UNRESOLVED": 4583
+      },
+      "false_split_available_p": 0,
+      "modern_control": {
+        "MATCH": 4583
+      },
+      "total": 4583,
+      "true_hits": 2068,
+      "wrong_pairs": 353,
+      "wrong_rows": 339,
+      "wrong_rows_matching_modern": 339,
+      "wrong_with_no_exact": 229,
+      "wrong_with_true_hit": 109
+    },
+    "all": {
+      "cv_exact": 4162,
+      "cv_exact_with_p": 4154,
+      "exact_without_p": 8,
+      "explicit": {
+        "MATCH": 2086,
+        "UNRESOLVED": 4583
+      },
+      "false_split_available_p": 0,
+      "modern_control": {
+        "MATCH": 6669
+      },
+      "total": 6669,
+      "true_hits": 4154,
+      "wrong_pairs": 918,
+      "wrong_rows": 812,
+      "wrong_rows_matching_modern": 812,
+      "wrong_with_no_exact": 229,
+      "wrong_with_true_hit": 582
+    }
+  },
+  "paper_inclusion": {
+    "BRCA1": {
+      "eligible_alleles": 2086,
+      "exact_duplicate_rows": 0,
+      "missense_rows": 2086
+    },
+    "BRCA2": {
+      "eligible_alleles": 4583,
+      "exact_duplicate_rows": 0,
+      "missense_rows": 4583
+    }
+  },
+  "paper_pilot": {
+    "BRCA1": {
+      "cv_exact": 40,
+      "cv_exact_with_p": 40,
+      "exact_without_p": 0,
+      "explicit": {
+        "MATCH": 40
+      },
+      "false_split_available_p": 0,
+      "modern_control": {
+        "MATCH": 40
+      },
+      "total": 40,
+      "true_hits": 40,
+      "wrong_pairs": 7,
+      "wrong_rows": 7,
+      "wrong_rows_matching_modern": 7,
+      "wrong_with_no_exact": 0,
+      "wrong_with_true_hit": 7
+    },
+    "BRCA2": {
+      "cv_exact": 25,
+      "cv_exact_with_p": 25,
+      "exact_without_p": 0,
+      "explicit": {
+        "UNRESOLVED": 40
+      },
+      "false_split_available_p": 0,
+      "modern_control": {
+        "MATCH": 40
+      },
+      "total": 40,
+      "true_hits": 25,
+      "wrong_pairs": 5,
+      "wrong_rows": 5,
+      "wrong_rows_matching_modern": 5,
+      "wrong_with_no_exact": 3,
+      "wrong_with_true_hit": 2
+    },
+    "all": {
+      "cv_exact": 65,
+      "cv_exact_with_p": 65,
+      "exact_without_p": 0,
+      "explicit": {
+        "MATCH": 40,
+        "UNRESOLVED": 40
+      },
+      "false_split_available_p": 0,
+      "modern_control": {
+        "MATCH": 80
+      },
+      "total": 80,
+      "true_hits": 65,
+      "wrong_pairs": 12,
+      "wrong_rows": 12,
+      "wrong_rows_matching_modern": 12,
+      "wrong_with_no_exact": 3,
+      "wrong_with_true_hit": 9
+    }
+  },
+  "residue_verdicts_by_mode": {
+    "clinvar_explicit": {
+      "MATCH": 4154
+    },
+    "paper_explicit": {
+      "MATCH": 2086,
+      "UNRESOLVED": 4583
+    },
+    "paper_modern_control": {
+      "MATCH": 6669
+    }
+  }
+}

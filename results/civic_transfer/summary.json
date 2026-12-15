@@ -1,0 +1,361 @@
+{
+  "candidate_counts": {
+    "0": 134,
+    "1": 274,
+    "2": 22,
+    "3": 1
+  },
+  "depletion": {
+    "after": {
+      "genomic_exact": {
+        "abstain": 302
+      },
+      "guard_protein_pool": {
+        "abstain": 302
+      },
+      "guard_union_pool": {
+        "abstain": 302
+      },
+      "protein_singleton": {
+        "abstain": 280,
+        "wrong": 22
+      }
+    },
+    "before": {
+      "genomic_exact": {
+        "correct": 302
+      },
+      "guard_protein_pool": {
+        "abstain": 7,
+        "correct": 295
+      },
+      "guard_union_pool": {
+        "correct": 302
+      },
+      "protein_singleton": {
+        "abstain": 30,
+        "correct": 272
+      }
+    },
+    "query_count": 302,
+    "singleton_transitions": {
+      "abstain_to_abstain": 8,
+      "abstain_to_wrong": 22,
+      "correct_to_abstain": 272
+    }
+  },
+  "gene_count": 82,
+  "lean_controls": 8,
+  "lean_python_agreement": 328,
+  "observed": {
+    "genomic_exact": {
+      "abstain": 129,
+      "correct": 302
+    },
+    "guard_protein_pool": {
+      "abstain": 136,
+      "correct": 295
+    },
+    "guard_union_pool": {
+      "abstain": 129,
+      "correct": 302
+    },
+    "protein_singleton": {
+      "abstain": 157,
+      "correct": 272,
+      "wrong": 2
+    }
+  },
+  "observed_singleton_by_exact_availability": {
+    "0": {
+      "abstain": 127,
+      "wrong": 2
+    },
+    "1": {
+      "abstain": 30,
+      "correct": 272
+    }
+  },
+  "observed_singleton_by_gene": {
+    "ABCB1": {
+      "correct": 1
+    },
+    "ABCG2": {
+      "correct": 1
+    },
+    "ABL1": {
+      "abstain": 43,
+      "correct": 10
+    },
+    "ACVR1": {
+      "correct": 2
+    },
+    "AKT1": {
+      "abstain": 1,
+      "correct": 1
+    },
+    "AKT3": {
+      "correct": 1
+    },
+    "ALK": {
+      "abstain": 7,
+      "correct": 6
+    },
+    "AR": {
+      "correct": 1
+    },
+    "ARAF": {
+      "abstain": 2
+    },
+    "ATM": {
+      "abstain": 2,
+      "correct": 8
+    },
+    "BCL2": {
+      "abstain": 1
+    },
+    "BRAF": {
+      "abstain": 6,
+      "correct": 15
+    },
+    "BTK": {
+      "abstain": 1,
+      "correct": 1
+    },
+    "CASP8": {
+      "abstain": 1
+    },
+    "CDK4": {
+      "correct": 1
+    },
+    "CHEK2": {
+      "correct": 1
+    },
+    "CSF3R": {
+      "correct": 1
+    },
+    "CTNNB1": {
+      "correct": 3
+    },
+    "DDR2": {
+      "abstain": 5,
+      "correct": 2
+    },
+    "EGFR": {
+      "abstain": 11,
+      "correct": 23
+    },
+    "ERBB2": {
+      "abstain": 10,
+      "correct": 9
+    },
+    "ERBB3": {
+      "abstain": 2,
+      "correct": 2
+    },
+    "ERCC2": {
+      "correct": 1
+    },
+    "ESR1": {
+      "abstain": 1,
+      "correct": 4
+    },
+    "EZH2": {
+      "abstain": 6,
+      "correct": 1
+    },
+    "FCGR2A": {
+      "correct": 1
+    },
+    "FCGR2B": {
+      "correct": 1
+    },
+    "FCGR3A": {
+      "abstain": 1
+    },
+    "FGFR1": {
+      "abstain": 1
+    },
+    "FGFR2": {
+      "abstain": 1
+    },
+    "FGFR3": {
+      "abstain": 4,
+      "correct": 19
+    },
+    "FLT3": {
+      "abstain": 2,
+      "correct": 4
+    },
+    "FOXL2": {
+      "correct": 1
+    },
+    "GNAQ": {
+      "correct": 1
+    },
+    "GNAS": {
+      "correct": 1
+    },
+    "GSTP1": {
+      "correct": 1
+    },
+    "H3-3A": {
+      "abstain": 1,
+      "correct": 3
+    },
+    "HOXB13": {
+      "correct": 1
+    },
+    "HRAS": {
+      "correct": 3
+    },
+    "IDH1": {
+      "correct": 5
+    },
+    "IDH2": {
+      "correct": 1
+    },
+    "JAK1": {
+      "correct": 1
+    },
+    "JAK2": {
+      "correct": 1
+    },
+    "KDR": {
+      "abstain": 1,
+      "correct": 2
+    },
+    "KIT": {
+      "abstain": 3,
+      "correct": 15
+    },
+    "KRAS": {
+      "abstain": 1,
+      "correct": 13
+    },
+    "MAP2K1": {
+      "abstain": 2,
+      "correct": 2
+    },
+    "MAP2K7": {
+      "abstain": 1
+    },
+    "MET": {
+      "correct": 2
+    },
+    "MLH1": {
+      "abstain": 3,
+      "correct": 8
+    },
+    "MSH2": {
+      "abstain": 1
+    },
+    "MSH6": {
+      "abstain": 1,
+      "correct": 3
+    },
+    "MTHFR": {
+      "correct": 1
+    },
+    "MTOR": {
+      "abstain": 3,
+      "correct": 5,
+      "wrong": 1
+    },
+    "MYD88": {
+      "abstain": 1
+    },
+    "MYOD1": {
+      "correct": 1
+    },
+    "NOTCH1": {
+      "abstain": 1,
+      "correct": 1
+    },
+    "NQO1": {
+      "correct": 1
+    },
+    "NRAS": {
+      "abstain": 1,
+      "correct": 7
+    },
+    "NT5C2": {
+      "abstain": 3
+    },
+    "PAX5": {
+      "correct": 1
+    },
+    "PDGFRA": {
+      "abstain": 3,
+      "correct": 6
+    },
+    "PIK3CA": {
+      "abstain": 7,
+      "correct": 22,
+      "wrong": 1
+    },
+    "PIK3R2": {
+      "correct": 1
+    },
+    "PML": {
+      "abstain": 2
+    },
+    "POLE": {
+      "correct": 1
+    },
+    "PTEN": {
+      "correct": 1
+    },
+    "PTPRD": {
+      "abstain": 1
+    },
+    "RAC1": {
+      "abstain": 1
+    },
+    "RET": {
+      "correct": 3
+    },
+    "ROS1": {
+      "abstain": 4
+    },
+    "RUNX1": {
+      "abstain": 2,
+      "correct": 1
+    },
+    "SETBP1": {
+      "correct": 1
+    },
+    "SF3B1": {
+      "abstain": 1
+    },
+    "SLCO1B1": {
+      "correct": 1
+    },
+    "SMO": {
+      "abstain": 1,
+      "correct": 1
+    },
+    "SRSF2": {
+      "abstain": 1,
+      "correct": 1
+    },
+    "STK11": {
+      "abstain": 1
+    },
+    "TERT": {
+      "abstain": 1
+    },
+    "TP53": {
+      "abstain": 1,
+      "correct": 29
+    },
+    "TSC1": {
+      "correct": 1
+    },
+    "XRCC1": {
+      "correct": 2
+    }
+  },
+  "query_count": 431,
+  "target_rows": 136709
+}

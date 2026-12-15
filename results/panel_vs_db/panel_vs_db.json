@@ -1,0 +1,3273 @@
+{
+ "db": "/home/gorbenkoteh/onsiteseq/onsiteseq_pipelines/onsiteseq_bact_amr/utils/amrfinder_db/2026-08-07.1",
+ "packs": [
+  {
+   "db_reference_proteins": 15,
+   "findings": [
+    {
+     "db_residue": "T",
+     "panel_residue": "A",
+     "position": 153,
+     "reference": "WP_031379793.1",
+     "symbol": "adeS_T153M",
+     "verdict": "DIFFERS"
+    }
+   ],
+   "identical_proteins": 7,
+   "mutations": 51,
+   "no_hit": 0,
+   "organism": "Acinetobacter_baumannii",
+   "pack": "acinetobacter_baumannii",
+   "panel_genome": "GCF_009035845.1",
+   "proteins": {
+    "WP_000064875.1": {
+     "covered": "1-262",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 262,
+     "slen": 262,
+     "status": "hit",
+     "subject": "WP_000064875.1"
+    },
+    "WP_000070912.1": {
+     "covered": "1-103",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 103,
+     "slen": 103,
+     "status": "hit",
+     "subject": "WP_000070912.1"
+    },
+    "WP_000116450.1": {
+     "covered": "1-904",
+     "identical": false,
+     "pident": 99.889,
+     "qlen": 904,
+     "slen": 904,
+     "status": "hit",
+     "subject": "WP_000116449.1"
+    },
+    "WP_000161505.1": {
+     "covered": "1-224",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 224,
+     "slen": 224,
+     "status": "hit",
+     "subject": "WP_000161505.1"
+    },
+    "WP_000202259.1": {
+     "covered": "1-739",
+     "identical": false,
+     "pident": 99.865,
+     "qlen": 739,
+     "slen": 739,
+     "status": "hit",
+     "subject": "WP_000202262.1"
+    },
+    "WP_000227936.1": {
+     "covered": "1-610",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 610,
+     "slen": 610,
+     "status": "hit",
+     "subject": "WP_000227936.1"
+    },
+    "WP_000240700.1": {
+     "covered": "1-300",
+     "identical": false,
+     "pident": 99.667,
+     "qlen": 300,
+     "slen": 300,
+     "status": "hit",
+     "subject": "WP_000240701.1"
+    },
+    "WP_000331899.1": {
+     "covered": "1-1362",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1362,
+     "slen": 1362,
+     "status": "hit",
+     "subject": "WP_000331899.1"
+    },
+    "WP_000559382.1": {
+     "covered": "1-443",
+     "identical": false,
+     "pident": 99.774,
+     "qlen": 444,
+     "slen": 444,
+     "status": "hit",
+     "subject": "WP_000559383.1"
+    },
+    "WP_000680577.1": {
+     "covered": "1-228",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 228,
+     "slen": 228,
+     "status": "hit",
+     "subject": "WP_000680577.1"
+    },
+    "WP_002000718.1": {
+     "covered": "1-343",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 343,
+     "slen": 343,
+     "status": "hit",
+     "subject": "WP_002000718.1"
+    },
+    "WP_005119692.1": {
+     "covered": "1-552",
+     "identical": false,
+     "pident": 99.638,
+     "qlen": 552,
+     "slen": 552,
+     "status": "hit",
+     "subject": "WP_001984796.1"
+    },
+    "WP_031379793.1": {
+     "covered": "1-357",
+     "identical": false,
+     "pident": 96.919,
+     "qlen": 361,
+     "slen": 357,
+     "status": "hit",
+     "subject": "WP_000837455.1"
+    },
+    "WP_031379794.1": {
+     "covered": "1-247",
+     "identical": false,
+     "pident": 97.571,
+     "qlen": 247,
+     "slen": 247,
+     "status": "hit",
+     "subject": "WP_000459547.1"
+    },
+    "WP_031946942.1": {
+     "covered": "1-549",
+     "identical": false,
+     "pident": 99.818,
+     "qlen": 549,
+     "slen": 549,
+     "status": "hit",
+     "subject": "WP_031946429.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 9,
+   "findings": [
+    {
+     "db_residue": "T",
+     "panel_residue": "I",
+     "position": 369,
+     "reference": "WP_011861275.1",
+     "symbol": "vanS-Cd_T369I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "V",
+     "panel_residue": "L",
+     "position": 497,
+     "reference": "WP_016729515.1",
+     "symbol": "mreE_V497L",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "V",
+     "position": 778,
+     "reference": "WP_016729515.1",
+     "symbol": "mreE_A778V",
+     "verdict": "DIFFERS"
+    }
+   ],
+   "identical_proteins": 5,
+   "mutations": 69,
+   "no_hit": 0,
+   "organism": "Clostridioides_difficile",
+   "pack": "clostridioides_difficile",
+   "panel_genome": "GCF_018885085.1",
+   "proteins": {
+    "WP_003429305.1": {
+     "covered": "1-808",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 808,
+     "slen": 808,
+     "status": "hit",
+     "subject": "WP_003429305.1"
+    },
+    "WP_003429485.1": {
+     "covered": "1-1161",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1161,
+     "slen": 1161,
+     "status": "hit",
+     "subject": "WP_003429485.1"
+    },
+    "WP_003434229.1": {
+     "covered": "1-633",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 633,
+     "slen": 633,
+     "status": "hit",
+     "subject": "WP_003434229.1"
+    },
+    "WP_003436174.1": {
+     "covered": "1-1238",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1238,
+     "slen": 1238,
+     "status": "hit",
+     "subject": "WP_003436174.1"
+    },
+    "WP_003436401.1": {
+     "covered": "1-233",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 233,
+     "slen": 233,
+     "status": "hit",
+     "subject": "WP_003436401.1"
+    },
+    "WP_011861275.1": {
+     "covered": "21-380",
+     "identical": false,
+     "pident": 99.444,
+     "qlen": 380,
+     "slen": 360,
+     "status": "hit",
+     "subject": "WP_021367800.1"
+    },
+    "WP_011861625.1": {
+     "covered": "2-409",
+     "identical": false,
+     "pident": 100.0,
+     "qlen": 409,
+     "slen": 408,
+     "status": "hit",
+     "subject": "WP_009893705.1"
+    },
+    "WP_012816446.1": {
+     "covered": "1-384",
+     "identical": false,
+     "pident": 97.656,
+     "qlen": 384,
+     "slen": 393,
+     "status": "hit",
+     "subject": "WP_022618638.1"
+    },
+    "WP_016729515.1": {
+     "covered": "1-992",
+     "identical": false,
+     "pident": 99.798,
+     "qlen": 992,
+     "slen": 992,
+     "status": "hit",
+     "subject": "WP_009896080.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 6,
+   "findings": [],
+   "identical_proteins": 4,
+   "mutations": 12,
+   "no_hit": 0,
+   "organism": "Enterobacter_cloacae",
+   "pack": "enterobacter_cloacae",
+   "panel_genome": "GCF_905331265.2",
+   "proteins": {
+    "WP_013095890.1": {
+     "covered": "1-1048",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1048,
+     "slen": 1048,
+     "status": "hit",
+     "subject": "WP_013095890.1"
+    },
+    "WP_013097903.1": {
+     "covered": "1-467",
+     "identical": false,
+     "pident": 99.786,
+     "qlen": 467,
+     "slen": 467,
+     "status": "hit",
+     "subject": "WP_020690175.1"
+    },
+    "WP_013098009.1": {
+     "covered": "1-878",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 878,
+     "slen": 878,
+     "status": "hit",
+     "subject": "WP_013098009.1"
+    },
+    "WP_013098723.1": {
+     "covered": "1-752",
+     "identical": false,
+     "pident": 99.867,
+     "qlen": 752,
+     "slen": 752,
+     "status": "hit",
+     "subject": "WP_038983486.1"
+    },
+    "WP_013099331.1": {
+     "covered": "1-457",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 457,
+     "slen": 457,
+     "status": "hit",
+     "subject": "WP_013099331.1"
+    },
+    "WP_058651097.1": {
+     "covered": "1-183",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 183,
+     "slen": 183,
+     "status": "hit",
+     "subject": "WP_058651097.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 9,
+   "findings": [],
+   "identical_proteins": 4,
+   "mutations": 24,
+   "no_hit": 0,
+   "organism": "Enterococcus_faecalis",
+   "pack": "enterococcus_faecalis",
+   "panel_genome": "GCF_000393015.1",
+   "proteins": {
+    "WP_002355137.1": {
+     "covered": "1-210",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 210,
+     "slen": 210,
+     "status": "hit",
+     "subject": "WP_002355137.1"
+    },
+    "WP_002356022.1": {
+     "covered": "1-658",
+     "identical": false,
+     "pident": 99.848,
+     "qlen": 658,
+     "slen": 658,
+     "status": "hit",
+     "subject": "WP_010710952.1"
+    },
+    "WP_002365182.1": {
+     "covered": "1-367",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 367,
+     "slen": 367,
+     "status": "hit",
+     "subject": "WP_002365182.1"
+    },
+    "WP_002371880.1": {
+     "covered": "1-820",
+     "identical": false,
+     "pident": 99.878,
+     "qlen": 820,
+     "slen": 820,
+     "status": "hit",
+     "subject": "WP_002357527.1"
+    },
+    "WP_002381168.1": {
+     "covered": "1-243",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 243,
+     "slen": 243,
+     "status": "hit",
+     "subject": "WP_002381168.1"
+    },
+    "WP_002389492.1": {
+     "covered": "1-756",
+     "identical": false,
+     "pident": 99.868,
+     "qlen": 756,
+     "slen": 756,
+     "status": "hit",
+     "subject": "WP_002354955.1"
+    },
+    "WP_002389727.1": {
+     "covered": "1-102",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 102,
+     "slen": 102,
+     "status": "hit",
+     "subject": "WP_002389727.1"
+    },
+    "WP_002413481.1": {
+     "covered": "1-481",
+     "identical": false,
+     "pident": 99.792,
+     "qlen": 481,
+     "slen": 481,
+     "status": "hit",
+     "subject": "WP_002361214.1"
+    },
+    "WP_033785346.1": {
+     "covered": "1-833",
+     "identical": false,
+     "pident": 99.76,
+     "qlen": 833,
+     "slen": 833,
+     "status": "hit",
+     "subject": "WP_002379833.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 15,
+   "findings": [
+    {
+     "db_residue": "E",
+     "panel_residue": "K",
+     "position": 75,
+     "reference": "WP_002289153.1",
+     "symbol": "liaR_E75K",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "M",
+     "panel_residue": "A",
+     "position": 485,
+     "reference": "WP_070676928.1",
+     "symbol": "pbp5_M485A",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "M",
+     "panel_residue": "A",
+     "position": 485,
+     "reference": "WP_070676928.1",
+     "symbol": "pbp5_M485T",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "N",
+     "panel_residue": "K",
+     "position": 496,
+     "reference": "WP_070676928.1",
+     "symbol": "pbp5_N496K",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "T",
+     "position": 499,
+     "reference": "WP_070676928.1",
+     "symbol": "pbp5_A499T",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "E",
+     "panel_residue": "V",
+     "position": 629,
+     "reference": "WP_070676928.1",
+     "symbol": "pbp5_E629V",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 82,
+     "reference": "WP_115256011.1",
+     "symbol": "parC_S80I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 82,
+     "reference": "WP_115256011.1",
+     "symbol": "parC_S80R",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 84,
+     "reference": "WP_137277832.1",
+     "symbol": "gyrA_S83I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 84,
+     "reference": "WP_137277832.1",
+     "symbol": "gyrA_S83L",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 84,
+     "reference": "WP_137277832.1",
+     "symbol": "gyrA_S83N",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 84,
+     "reference": "WP_137277832.1",
+     "symbol": "gyrA_S83R",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 84,
+     "reference": "WP_137277832.1",
+     "symbol": "gyrA_S83Y",
+     "verdict": "DIFFERS"
+    }
+   ],
+   "identical_proteins": 8,
+   "mutations": 70,
+   "no_hit": 0,
+   "organism": "Enterococcus_faecium",
+   "pack": "enterococcus_faecium",
+   "panel_genome": "GCF_009734005.1",
+   "proteins": {
+    "WP_002288092.1": {
+     "covered": "1-77",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 77,
+     "slen": 77,
+     "status": "hit",
+     "subject": "WP_002288092.1"
+    },
+    "WP_002288141.1": {
+     "covered": "8-1224",
+     "identical": false,
+     "pident": 99.918,
+     "qlen": 1224,
+     "slen": 1217,
+     "status": "hit",
+     "subject": "WP_002295965.1"
+    },
+    "WP_002288657.1": {
+     "covered": "1-115",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 115,
+     "slen": 115,
+     "status": "hit",
+     "subject": "WP_002288657.1"
+    },
+    "WP_002289153.1": {
+     "covered": "1-210",
+     "identical": false,
+     "pident": 98.571,
+     "qlen": 210,
+     "slen": 210,
+     "status": "hit",
+     "subject": "WP_002295404.1"
+    },
+    "WP_002289154.1": {
+     "covered": "1-355",
+     "identical": false,
+     "pident": 96.62,
+     "qlen": 355,
+     "slen": 355,
+     "status": "hit",
+     "subject": "WP_002312578.1"
+    },
+    "WP_002289473.1": {
+     "covered": "1-483",
+     "identical": false,
+     "pident": 99.793,
+     "qlen": 483,
+     "slen": 483,
+     "status": "hit",
+     "subject": "WP_002294371.1"
+    },
+    "WP_002290443.1": {
+     "covered": "1-102",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 102,
+     "slen": 102,
+     "status": "hit",
+     "subject": "WP_002290443.1"
+    },
+    "WP_002290445.1": {
+     "covered": "1-209",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 209,
+     "slen": 209,
+     "status": "hit",
+     "subject": "WP_002290445.1"
+    },
+    "WP_002290446.1": {
+     "covered": "1-207",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 207,
+     "slen": 207,
+     "status": "hit",
+     "subject": "WP_002290446.1"
+    },
+    "WP_002295408.1": {
+     "covered": "1-243",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 243,
+     "slen": 243,
+     "status": "hit",
+     "subject": "WP_002295408.1"
+    },
+    "WP_002295964.1": {
+     "covered": "1-1205",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1205,
+     "slen": 1205,
+     "status": "hit",
+     "subject": "WP_002295964.1"
+    },
+    "WP_002296175.1": {
+     "covered": "1-500",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 500,
+     "slen": 500,
+     "status": "hit",
+     "subject": "WP_002296175.1"
+    },
+    "WP_070676928.1": {
+     "covered": "1-678",
+     "identical": false,
+     "pident": 95.582,
+     "qlen": 678,
+     "slen": 679,
+     "status": "hit",
+     "subject": "WP_086321967.1"
+    },
+    "WP_115256011.1": {
+     "covered": "1-816",
+     "identical": false,
+     "pident": 99.755,
+     "qlen": 816,
+     "slen": 816,
+     "status": "hit",
+     "subject": "WP_002320956.1"
+    },
+    "WP_137277832.1": {
+     "covered": "1-823",
+     "identical": false,
+     "pident": 99.757,
+     "qlen": 823,
+     "slen": 823,
+     "status": "hit",
+     "subject": "WP_002321575.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 35,
+   "findings": [],
+   "identical_proteins": 28,
+   "mutations": 256,
+   "no_hit": 0,
+   "organism": "Escherichia",
+   "pack": "escherichia_coli",
+   "panel_genome": "GCF_000005845.2",
+   "proteins": {
+    "WP_000019358.1": {
+     "covered": "1-107",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 107,
+     "slen": 107,
+     "status": "hit",
+     "subject": "NP_418486.1"
+    },
+    "WP_000031783.1": {
+     "covered": "1-394",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 394,
+     "slen": 394,
+     "status": "hit",
+     "subject": "NP_417798.1"
+    },
+    "WP_000072067.1": {
+     "covered": "1-804",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 804,
+     "slen": 804,
+     "status": "hit",
+     "subject": "YP_026241.1"
+    },
+    "WP_000101737.1": {
+     "covered": "1-215",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 215,
+     "slen": 215,
+     "status": "hit",
+     "subject": "NP_414997.1"
+    },
+    "WP_000137877.1": {
+     "covered": "1-240",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 240,
+     "slen": 240,
+     "status": "hit",
+     "subject": "NP_416583.1"
+    },
+    "WP_000246815.1": {
+     "covered": "1-124",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 124,
+     "slen": 124,
+     "status": "hit",
+     "subject": "NP_417801.1"
+    },
+    "WP_000263098.1": {
+     "covered": "1-1342",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1342,
+     "slen": 1342,
+     "status": "hit",
+     "subject": "NP_418414.1"
+    },
+    "WP_000281668.1": {
+     "covered": "1-848",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 848,
+     "slen": 848,
+     "status": "hit",
+     "subject": "NP_418250.1"
+    },
+    "WP_000351450.1": {
+     "covered": "1-217",
+     "identical": false,
+     "pident": 98.618,
+     "qlen": 217,
+     "slen": 217,
+     "status": "hit",
+     "subject": "NP_415110.1"
+    },
+    "WP_000357259.1": {
+     "covered": "1-419",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 419,
+     "slen": 419,
+     "status": "hit",
+     "subject": "NP_417656.1"
+    },
+    "WP_000378442.1": {
+     "covered": "1-176",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 176,
+     "slen": 176,
+     "status": "hit",
+     "subject": "NP_417169.1"
+    },
+    "WP_000412428.1": {
+     "covered": "1-154",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 154,
+     "slen": 154,
+     "status": "hit",
+     "subject": "NP_418487.1"
+    },
+    "WP_000489247.1": {
+     "covered": "1-663",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 663,
+     "slen": 663,
+     "status": "hit",
+     "subject": "NP_416660.1"
+    },
+    "WP_000506490.1": {
+     "covered": "1-262",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 262,
+     "slen": 262,
+     "status": "hit",
+     "subject": "NP_415804.1"
+    },
+    "WP_000623140.1": {
+     "covered": "1-575",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 575,
+     "slen": 575,
+     "status": "hit",
+     "subject": "NP_416911.1"
+    },
+    "WP_000633668.1": {
+     "covered": "1-196",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 196,
+     "slen": 196,
+     "status": "hit",
+     "subject": "NP_418125.1"
+    },
+    "WP_000642196.1": {
+     "covered": "1-588",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 588,
+     "slen": 588,
+     "status": "hit",
+     "subject": "NP_414626.1"
+    },
+    "WP_000675150.1": {
+     "covered": "1-467",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 467,
+     "slen": 467,
+     "status": "hit",
+     "subject": "NP_416582.1"
+    },
+    "WP_000764731.1": {
+     "covered": "1-282",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 282,
+     "slen": 282,
+     "status": "hit",
+     "subject": "NP_417644.4"
+    },
+    "WP_000776191.1": {
+     "covered": "1-633",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 633,
+     "slen": 633,
+     "status": "hit",
+     "subject": "NP_415168.1"
+    },
+    "WP_000843414.1": {
+     "covered": "1-144",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 144,
+     "slen": 144,
+     "status": "hit",
+     "subject": "NP_416047.4"
+    },
+    "WP_000865568.1": {
+     "covered": "1-367",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 367,
+     "slen": 367,
+     "status": "hit",
+     "subject": "NP_416719.1"
+    },
+    "WP_000879194.1": {
+     "covered": "1-463",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 463,
+     "slen": 463,
+     "status": "hit",
+     "subject": "NP_418122.1"
+    },
+    "WP_000977920.1": {
+     "covered": "1-362",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 362,
+     "slen": 362,
+     "status": "hit",
+     "subject": "NP_415449.1"
+    },
+    "WP_001157751.1": {
+     "covered": "1-239",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 239,
+     "slen": 239,
+     "status": "hit",
+     "subject": "NP_417864.1"
+    },
+    "WP_001181004.1": {
+     "covered": "1-103",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 103,
+     "slen": 103,
+     "status": "hit",
+     "subject": "NP_417780.1"
+    },
+    "WP_001281243.1": {
+     "covered": "1-871",
+     "identical": false,
+     "pident": 99.656,
+     "qlen": 878,
+     "slen": 875,
+     "status": "hit",
+     "subject": "NP_416734.1"
+    },
+    "WP_001281881.1": {
+     "covered": "1-752",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 752,
+     "slen": 752,
+     "status": "hit",
+     "subject": "NP_417491.1"
+    },
+    "WP_001295325.1": {
+     "covered": "1-784",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 784,
+     "slen": 784,
+     "status": "hit",
+     "subject": "NP_414973.1"
+    },
+    "WP_001300761.1": {
+     "covered": "1-363",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 363,
+     "slen": 363,
+     "status": "hit",
+     "subject": "NP_418536.1"
+    },
+    "WP_001718014.1": {
+     "covered": "1-244",
+     "identical": false,
+     "pident": 99.59,
+     "qlen": 244,
+     "slen": 244,
+     "status": "hit",
+     "subject": "NP_415611.1"
+    },
+    "WP_033554192.1": {
+     "covered": "1-630",
+     "identical": false,
+     "pident": 99.841,
+     "qlen": 630,
+     "slen": 630,
+     "status": "hit",
+     "subject": "NP_417502.1"
+    },
+    "WP_086259262.1": {
+     "covered": "1-1049",
+     "identical": false,
+     "pident": 99.905,
+     "qlen": 1049,
+     "slen": 1049,
+     "status": "hit",
+     "subject": "NP_414995.1"
+    },
+    "WP_089631889.1": {
+     "covered": "1-240",
+     "identical": false,
+     "pident": 99.583,
+     "qlen": 240,
+     "slen": 240,
+     "status": "hit",
+     "subject": "NP_415372.1"
+    },
+    "WP_094970923.1": {
+     "covered": "1-222",
+     "identical": false,
+     "pident": 99.099,
+     "qlen": 222,
+     "slen": 222,
+     "status": "hit",
+     "subject": "NP_418537.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 7,
+   "findings": [],
+   "identical_proteins": 0,
+   "mutations": 41,
+   "no_hit": 0,
+   "organism": "Haemophilus_influenzae",
+   "pack": "haemophilus_influenzae",
+   "panel_genome": "GCF_020736045.1",
+   "proteins": {
+    "WP_005648125.1": {
+     "covered": "1-160",
+     "identical": false,
+     "pident": 98.125,
+     "qlen": 160,
+     "slen": 160,
+     "status": "hit",
+     "subject": "WP_038440308.1"
+    },
+    "WP_005666423.1": {
+     "covered": "1-1343",
+     "identical": false,
+     "pident": 99.926,
+     "qlen": 1343,
+     "slen": 1343,
+     "status": "hit",
+     "subject": "WP_011272094.1"
+    },
+    "WP_005693446.1": {
+     "covered": "1-610",
+     "identical": false,
+     "pident": 99.344,
+     "qlen": 610,
+     "slen": 610,
+     "status": "hit",
+     "subject": "WP_014550929.1"
+    },
+    "WP_005693553.1": {
+     "covered": "1-632",
+     "identical": false,
+     "pident": 98.734,
+     "qlen": 632,
+     "slen": 632,
+     "status": "hit",
+     "subject": "WP_005656818.1"
+    },
+    "WP_005693555.1": {
+     "covered": "1-747",
+     "identical": false,
+     "pident": 99.063,
+     "qlen": 747,
+     "slen": 747,
+     "status": "hit",
+     "subject": "WP_005656820.1"
+    },
+    "WP_005694321.1": {
+     "covered": "1-880",
+     "identical": false,
+     "pident": 99.318,
+     "qlen": 880,
+     "slen": 880,
+     "status": "hit",
+     "subject": "WP_005689853.1"
+    },
+    "WP_005694653.1": {
+     "covered": "1-275",
+     "identical": false,
+     "pident": 98.909,
+     "qlen": 275,
+     "slen": 275,
+     "status": "hit",
+     "subject": "WP_042594530.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 25,
+   "findings": [
+    {
+     "db_residue": "E",
+     "panel_residue": null,
+     "position": 132,
+     "reference": "WP_004141771.1",
+     "symbol": "ompK35_E132K",
+     "verdict": "NOT_COMPARED"
+    },
+    {
+     "db_residue": "R",
+     "panel_residue": null,
+     "position": 14,
+     "reference": "WP_004179093.1",
+     "symbol": "pmrB_R14del",
+     "verdict": "NOT_COMPARED"
+    },
+    {
+     "db_residue": "L",
+     "panel_residue": null,
+     "position": 17,
+     "reference": "WP_004179093.1",
+     "symbol": "pmrB_L17Q",
+     "verdict": "NOT_COMPARED"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 80,
+     "reference": "WP_101982161.1",
+     "symbol": "parC_S80I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 83,
+     "reference": "WP_117036963.1",
+     "symbol": "gyrA_S83F",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 83,
+     "reference": "WP_117036963.1",
+     "symbol": "gyrA_S83I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 83,
+     "reference": "WP_117036963.1",
+     "symbol": "gyrA_S83L",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 83,
+     "reference": "WP_117036963.1",
+     "symbol": "gyrA_S83T",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "I",
+     "position": 83,
+     "reference": "WP_117036963.1",
+     "symbol": "gyrA_S83Y",
+     "verdict": "DIFFERS"
+    }
+   ],
+   "identical_proteins": 11,
+   "mutations": 124,
+   "no_hit": 2,
+   "organism": "Klebsiella_pneumoniae",
+   "pack": "klebsiella_pneumoniae",
+   "panel_genome": "GCF_000240185.1",
+   "proteins": {
+    "WP_000888203.1": {
+     "status": "no_hit"
+    },
+    "WP_001181005.1": {
+     "covered": "1-103",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 103,
+     "slen": 103,
+     "status": "hit",
+     "subject": "YP_005229170.1"
+    },
+    "WP_002884747.1": {
+     "covered": "1-429",
+     "identical": false,
+     "pident": 99.767,
+     "qlen": 429,
+     "slen": 429,
+     "status": "hit",
+     "subject": "YP_005224560.1"
+    },
+    "WP_002892080.1": {
+     "covered": "1-216",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 216,
+     "slen": 216,
+     "status": "hit",
+     "subject": "YP_005225490.1"
+    },
+    "WP_002893020.1": {
+     "covered": "1-217",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 217,
+     "slen": 217,
+     "status": "hit",
+     "subject": "YP_005225685.1"
+    },
+    "WP_002894617.1": {
+     "covered": "1-633",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 633,
+     "slen": 633,
+     "status": "hit",
+     "subject": "YP_005225806.1"
+    },
+    "WP_002895659.1": {
+     "covered": "1-223",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 223,
+     "slen": 223,
+     "status": "hit",
+     "subject": "YP_005225934.1"
+    },
+    "WP_002911375.1": {
+     "status": "no_hit"
+    },
+    "WP_002911442.1": {
+     "covered": "1-324",
+     "identical": false,
+     "pident": 99.691,
+     "qlen": 324,
+     "slen": 324,
+     "status": "hit",
+     "subject": "YP_005227691.1"
+    },
+    "WP_002912926.1": {
+     "covered": "1-466",
+     "identical": false,
+     "pident": 99.785,
+     "qlen": 657,
+     "slen": 481,
+     "status": "hit",
+     "subject": "YP_005227957.1"
+    },
+    "WP_002913005.1": {
+     "covered": "1-367",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 367,
+     "slen": 367,
+     "status": "hit",
+     "subject": "YP_005228001.1"
+    },
+    "WP_002914072.1": {
+     "covered": "1-216",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 216,
+     "slen": 216,
+     "status": "hit",
+     "subject": "YP_005228269.1"
+    },
+    "WP_004140292.1": {
+     "covered": "1-271",
+     "identical": false,
+     "pident": 97.417,
+     "qlen": 389,
+     "slen": 285,
+     "status": "hit",
+     "subject": "YP_005226483.1"
+    },
+    "WP_004141771.1": {
+     "covered": "134-359",
+     "identical": false,
+     "pident": 100.0,
+     "qlen": 359,
+     "slen": 227,
+     "status": "hit",
+     "subject": "YP_005226137.1"
+    },
+    "WP_004147969.1": {
+     "covered": "1-488",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 488,
+     "slen": 488,
+     "status": "hit",
+     "subject": "YP_005226312.1"
+    },
+    "WP_004149058.1": {
+     "covered": "1-492",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 492,
+     "slen": 492,
+     "status": "hit",
+     "subject": "YP_005227890.1"
+    },
+    "WP_004150807.1": {
+     "covered": "1-223",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 223,
+     "slen": 223,
+     "status": "hit",
+     "subject": "YP_005226313.1"
+    },
+    "WP_004176968.1": {
+     "covered": "1-193",
+     "identical": false,
+     "pident": 100.0,
+     "qlen": 193,
+     "slen": 194,
+     "status": "hit",
+     "subject": "YP_005225687.1"
+    },
+    "WP_004179093.1": {
+     "covered": "24-365",
+     "identical": false,
+     "pident": 99.123,
+     "qlen": 365,
+     "slen": 342,
+     "status": "hit",
+     "subject": "YP_005225933.1"
+    },
+    "WP_004184324.1": {
+     "covered": "1-353",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 353,
+     "slen": 353,
+     "status": "hit",
+     "subject": "YP_005227347.1"
+    },
+    "WP_014906821.1": {
+     "covered": "1-327",
+     "identical": false,
+     "pident": 99.694,
+     "qlen": 327,
+     "slen": 327,
+     "status": "hit",
+     "subject": "YP_005229301.1"
+    },
+    "WP_016532398.1": {
+     "covered": "1-588",
+     "identical": false,
+     "pident": 99.83,
+     "qlen": 588,
+     "slen": 588,
+     "status": "hit",
+     "subject": "YP_005225104.1"
+    },
+    "WP_101982161.1": {
+     "covered": "1-681",
+     "identical": false,
+     "pident": 99.413,
+     "qlen": 689,
+     "slen": 752,
+     "status": "hit",
+     "subject": "YP_005228864.1"
+    },
+    "WP_117036963.1": {
+     "covered": "1-877",
+     "identical": false,
+     "pident": 99.772,
+     "qlen": 877,
+     "slen": 877,
+     "status": "hit",
+     "subject": "YP_005228006.1"
+    },
+    "WP_317867775.1": {
+     "covered": "1-451",
+     "identical": false,
+     "pident": 99.557,
+     "qlen": 451,
+     "slen": 451,
+     "status": "hit",
+     "subject": "YP_005229226.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 25,
+   "findings": [
+    {
+     "db_residue": "Y",
+     "panel_residue": "F",
+     "position": 114,
+     "reference": "WP_002892080.1",
+     "symbol": "acrR_Y114F",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "V",
+     "panel_residue": "I",
+     "position": 165,
+     "reference": "WP_002892080.1",
+     "symbol": "acrR_V165I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "T",
+     "panel_residue": "G",
+     "position": 192,
+     "reference": "WP_002913005.1",
+     "symbol": "ompK36_T192del",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "Q",
+     "panel_residue": null,
+     "position": 10,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_Q10L",
+     "verdict": "NOT_COMPARED"
+    },
+    {
+     "db_residue": "Y",
+     "panel_residue": null,
+     "position": 31,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_Y31H",
+     "verdict": "NOT_COMPARED"
+    },
+    {
+     "db_residue": "F",
+     "panel_residue": "L",
+     "position": 84,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_F84S",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "L",
+     "panel_residue": "T",
+     "position": 94,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_L94M",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "W",
+     "panel_residue": "L",
+     "position": 140,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_W140R",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "N",
+     "panel_residue": "M",
+     "position": 141,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_N141I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "N",
+     "panel_residue": "M",
+     "position": 141,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_N141Y",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "T",
+     "position": 183,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_G183V",
+     "verdict": "DIFFERS"
+    }
+   ],
+   "identical_proteins": 2,
+   "mutations": 124,
+   "no_hit": 0,
+   "organism": "Klebsiella_pneumoniae",
+   "pack": "klebsiella_quasipneumoniae",
+   "panel_genome": "GCF_020099175.1",
+   "proteins": {
+    "WP_000888203.1": {
+     "covered": "1-159",
+     "identical": false,
+     "pident": 98.742,
+     "qlen": 159,
+     "slen": 159,
+     "status": "hit",
+     "subject": "WP_044524419.1"
+    },
+    "WP_001181005.1": {
+     "covered": "1-103",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 103,
+     "slen": 103,
+     "status": "hit",
+     "subject": "WP_001181005.1"
+    },
+    "WP_002884747.1": {
+     "covered": "1-429",
+     "identical": false,
+     "pident": 99.767,
+     "qlen": 429,
+     "slen": 429,
+     "status": "hit",
+     "subject": "WP_044525126.1"
+    },
+    "WP_002892080.1": {
+     "covered": "1-216",
+     "identical": false,
+     "pident": 98.611,
+     "qlen": 216,
+     "slen": 216,
+     "status": "hit",
+     "subject": "WP_023288646.1"
+    },
+    "WP_002893020.1": {
+     "covered": "1-217",
+     "identical": false,
+     "pident": 99.078,
+     "qlen": 217,
+     "slen": 217,
+     "status": "hit",
+     "subject": "WP_023288731.1"
+    },
+    "WP_002894617.1": {
+     "covered": "1-633",
+     "identical": false,
+     "pident": 99.526,
+     "qlen": 633,
+     "slen": 633,
+     "status": "hit",
+     "subject": "WP_023288833.1"
+    },
+    "WP_002895659.1": {
+     "covered": "1-223",
+     "identical": false,
+     "pident": 96.861,
+     "qlen": 223,
+     "slen": 223,
+     "status": "hit",
+     "subject": "WP_023288918.1"
+    },
+    "WP_002911375.1": {
+     "covered": "1-47",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 47,
+     "slen": 47,
+     "status": "hit",
+     "subject": "WP_002911375.1"
+    },
+    "WP_002911442.1": {
+     "covered": "1-323",
+     "identical": false,
+     "pident": 98.142,
+     "qlen": 324,
+     "slen": 323,
+     "status": "hit",
+     "subject": "WP_044523984.1"
+    },
+    "WP_002912926.1": {
+     "covered": "1-657",
+     "identical": false,
+     "pident": 98.326,
+     "qlen": 657,
+     "slen": 657,
+     "status": "hit",
+     "subject": "WP_023290446.1"
+    },
+    "WP_002913005.1": {
+     "covered": "1-367",
+     "identical": false,
+     "pident": 95.368,
+     "qlen": 367,
+     "slen": 363,
+     "status": "hit",
+     "subject": "WP_044524243.1"
+    },
+    "WP_002914072.1": {
+     "covered": "1-216",
+     "identical": false,
+     "pident": 99.074,
+     "qlen": 216,
+     "slen": 216,
+     "status": "hit",
+     "subject": "WP_032453736.1"
+    },
+    "WP_004140292.1": {
+     "covered": "1-389",
+     "identical": false,
+     "pident": 99.486,
+     "qlen": 389,
+     "slen": 389,
+     "status": "hit",
+     "subject": "WP_004203879.1"
+    },
+    "WP_004141771.1": {
+     "covered": "1-359",
+     "identical": false,
+     "pident": 95.556,
+     "qlen": 359,
+     "slen": 360,
+     "status": "hit",
+     "subject": "WP_004201406.1"
+    },
+    "WP_004147969.1": {
+     "covered": "1-488",
+     "identical": false,
+     "pident": 97.746,
+     "qlen": 488,
+     "slen": 488,
+     "status": "hit",
+     "subject": "WP_004206635.1"
+    },
+    "WP_004149058.1": {
+     "covered": "1-492",
+     "identical": false,
+     "pident": 97.59,
+     "qlen": 492,
+     "slen": 498,
+     "status": "hit",
+     "subject": "WP_044524172.1"
+    },
+    "WP_004150807.1": {
+     "covered": "1-223",
+     "identical": false,
+     "pident": 99.552,
+     "qlen": 223,
+     "slen": 223,
+     "status": "hit",
+     "subject": "WP_004206636.1"
+    },
+    "WP_004176968.1": {
+     "covered": "1-193",
+     "identical": false,
+     "pident": 98.446,
+     "qlen": 193,
+     "slen": 194,
+     "status": "hit",
+     "subject": "WP_023288732.1"
+    },
+    "WP_004179093.1": {
+     "covered": "1-365",
+     "identical": false,
+     "pident": 97.26,
+     "qlen": 365,
+     "slen": 365,
+     "status": "hit",
+     "subject": "WP_023288917.1"
+    },
+    "WP_004184324.1": {
+     "covered": "79-353",
+     "identical": false,
+     "pident": 28.52,
+     "qlen": 353,
+     "slen": 498,
+     "status": "hit",
+     "subject": "WP_044524172.1"
+    },
+    "WP_014906821.1": {
+     "covered": "1-327",
+     "identical": false,
+     "pident": 98.471,
+     "qlen": 327,
+     "slen": 327,
+     "status": "hit",
+     "subject": "WP_044524988.1"
+    },
+    "WP_016532398.1": {
+     "covered": "1-588",
+     "identical": false,
+     "pident": 99.49,
+     "qlen": 588,
+     "slen": 588,
+     "status": "hit",
+     "subject": "WP_023291977.1"
+    },
+    "WP_101982161.1": {
+     "covered": "1-681",
+     "identical": false,
+     "pident": 98.972,
+     "qlen": 689,
+     "slen": 752,
+     "status": "hit",
+     "subject": "WP_004205224.1"
+    },
+    "WP_117036963.1": {
+     "covered": "1-877",
+     "identical": false,
+     "pident": 99.658,
+     "qlen": 877,
+     "slen": 877,
+     "status": "hit",
+     "subject": "WP_004201688.1"
+    },
+    "WP_317867775.1": {
+     "covered": "1-451",
+     "identical": false,
+     "pident": 98.67,
+     "qlen": 451,
+     "slen": 451,
+     "status": "hit",
+     "subject": "WP_044524966.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 25,
+   "findings": [
+    {
+     "db_residue": "D",
+     "panel_residue": "E",
+     "position": 95,
+     "reference": "WP_000888203.1",
+     "symbol": "oqxR_D95E",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "V",
+     "panel_residue": "I",
+     "position": 113,
+     "reference": "WP_000888203.1",
+     "symbol": "oqxR_V113I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "T",
+     "panel_residue": "G",
+     "position": 192,
+     "reference": "WP_002913005.1",
+     "symbol": "ompK36_T192del",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "Q",
+     "panel_residue": null,
+     "position": 10,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_Q10L",
+     "verdict": "NOT_COMPARED"
+    },
+    {
+     "db_residue": "Y",
+     "panel_residue": null,
+     "position": 31,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_Y31H",
+     "verdict": "NOT_COMPARED"
+    },
+    {
+     "db_residue": "F",
+     "panel_residue": "A",
+     "position": 84,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_F84S",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "L",
+     "panel_residue": "A",
+     "position": 94,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_L94M",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "W",
+     "panel_residue": "S",
+     "position": 140,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_W140R",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "N",
+     "panel_residue": "H",
+     "position": 141,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_N141I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "N",
+     "panel_residue": "H",
+     "position": 141,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_N141Y",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "H",
+     "position": 183,
+     "reference": "WP_004184324.1",
+     "symbol": "crrB_G183V",
+     "verdict": "DIFFERS"
+    }
+   ],
+   "identical_proteins": 3,
+   "mutations": 124,
+   "no_hit": 0,
+   "organism": "Klebsiella_pneumoniae",
+   "pack": "klebsiella_variicola",
+   "panel_genome": "GCF_020525545.1",
+   "proteins": {
+    "WP_000888203.1": {
+     "covered": "1-159",
+     "identical": false,
+     "pident": 97.484,
+     "qlen": 159,
+     "slen": 159,
+     "status": "hit",
+     "subject": "WP_008806108.1"
+    },
+    "WP_001181005.1": {
+     "covered": "1-103",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 103,
+     "slen": 103,
+     "status": "hit",
+     "subject": "WP_001181005.1"
+    },
+    "WP_002884747.1": {
+     "covered": "1-429",
+     "identical": false,
+     "pident": 99.301,
+     "qlen": 429,
+     "slen": 429,
+     "status": "hit",
+     "subject": "WP_008807311.1"
+    },
+    "WP_002892080.1": {
+     "covered": "1-216",
+     "identical": false,
+     "pident": 99.537,
+     "qlen": 216,
+     "slen": 216,
+     "status": "hit",
+     "subject": "WP_008805439.1"
+    },
+    "WP_002893020.1": {
+     "covered": "1-217",
+     "identical": false,
+     "pident": 98.157,
+     "qlen": 217,
+     "slen": 217,
+     "status": "hit",
+     "subject": "WP_032729541.1"
+    },
+    "WP_002894617.1": {
+     "covered": "1-633",
+     "identical": false,
+     "pident": 99.052,
+     "qlen": 633,
+     "slen": 633,
+     "status": "hit",
+     "subject": "WP_008805636.1"
+    },
+    "WP_002895659.1": {
+     "covered": "1-223",
+     "identical": false,
+     "pident": 98.206,
+     "qlen": 223,
+     "slen": 223,
+     "status": "hit",
+     "subject": "WP_008805743.1"
+    },
+    "WP_002911375.1": {
+     "covered": "1-47",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 47,
+     "slen": 47,
+     "status": "hit",
+     "subject": "WP_002911375.1"
+    },
+    "WP_002911442.1": {
+     "covered": "1-323",
+     "identical": false,
+     "pident": 98.142,
+     "qlen": 324,
+     "slen": 323,
+     "status": "hit",
+     "subject": "WP_008804253.1"
+    },
+    "WP_002912926.1": {
+     "covered": "1-657",
+     "identical": false,
+     "pident": 98.326,
+     "qlen": 657,
+     "slen": 657,
+     "status": "hit",
+     "subject": "WP_016161549.1"
+    },
+    "WP_002913005.1": {
+     "covered": "1-367",
+     "identical": false,
+     "pident": 95.368,
+     "qlen": 367,
+     "slen": 363,
+     "status": "hit",
+     "subject": "WP_008803977.1"
+    },
+    "WP_002914072.1": {
+     "covered": "1-216",
+     "identical": false,
+     "pident": 98.148,
+     "qlen": 216,
+     "slen": 216,
+     "status": "hit",
+     "subject": "WP_008803762.1"
+    },
+    "WP_004140292.1": {
+     "covered": "1-389",
+     "identical": false,
+     "pident": 98.201,
+     "qlen": 389,
+     "slen": 389,
+     "status": "hit",
+     "subject": "WP_008807790.1"
+    },
+    "WP_004141771.1": {
+     "covered": "1-359",
+     "identical": false,
+     "pident": 98.607,
+     "qlen": 359,
+     "slen": 359,
+     "status": "hit",
+     "subject": "WP_008805872.1"
+    },
+    "WP_004147969.1": {
+     "covered": "1-487",
+     "identical": false,
+     "pident": 98.973,
+     "qlen": 488,
+     "slen": 488,
+     "status": "hit",
+     "subject": "WP_022065903.1"
+    },
+    "WP_004149058.1": {
+     "covered": "1-492",
+     "identical": false,
+     "pident": 97.2,
+     "qlen": 492,
+     "slen": 500,
+     "status": "hit",
+     "subject": "WP_008804077.1"
+    },
+    "WP_004150807.1": {
+     "covered": "1-223",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 223,
+     "slen": 223,
+     "status": "hit",
+     "subject": "WP_004150807.1"
+    },
+    "WP_004176968.1": {
+     "covered": "1-193",
+     "identical": false,
+     "pident": 98.964,
+     "qlen": 193,
+     "slen": 193,
+     "status": "hit",
+     "subject": "WP_012968754.1"
+    },
+    "WP_004179093.1": {
+     "covered": "1-365",
+     "identical": false,
+     "pident": 97.26,
+     "qlen": 365,
+     "slen": 365,
+     "status": "hit",
+     "subject": "WP_012542394.1"
+    },
+    "WP_004184324.1": {
+     "covered": "60-346",
+     "identical": false,
+     "pident": 30.272,
+     "qlen": 353,
+     "slen": 398,
+     "status": "hit",
+     "subject": "WP_040968508.1"
+    },
+    "WP_014906821.1": {
+     "covered": "1-327",
+     "identical": false,
+     "pident": 98.471,
+     "qlen": 327,
+     "slen": 327,
+     "status": "hit",
+     "subject": "WP_008806952.1"
+    },
+    "WP_016532398.1": {
+     "covered": "1-588",
+     "identical": false,
+     "pident": 99.32,
+     "qlen": 588,
+     "slen": 588,
+     "status": "hit",
+     "subject": "WP_008807437.1"
+    },
+    "WP_101982161.1": {
+     "covered": "1-681",
+     "identical": false,
+     "pident": 98.972,
+     "qlen": 689,
+     "slen": 752,
+     "status": "hit",
+     "subject": "WP_008806506.1"
+    },
+    "WP_117036963.1": {
+     "covered": "1-877",
+     "identical": false,
+     "pident": 99.772,
+     "qlen": 877,
+     "slen": 877,
+     "status": "hit",
+     "subject": "WP_008803974.1"
+    },
+    "WP_317867775.1": {
+     "covered": "1-451",
+     "identical": false,
+     "pident": 99.113,
+     "qlen": 451,
+     "slen": 451,
+     "status": "hit",
+     "subject": "WP_008807005.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 16,
+   "findings": [
+    {
+     "db_residue": "V",
+     "panel_residue": "M",
+     "position": 57,
+     "reference": "WP_002215394.1",
+     "symbol": "rpsJ_V57L",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "V",
+     "panel_residue": "M",
+     "position": 57,
+     "reference": "WP_002215394.1",
+     "symbol": "rpsJ_V57M",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "V",
+     "panel_residue": "M",
+     "position": 57,
+     "reference": "WP_002215394.1",
+     "symbol": "rpsJ_V57Q",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "L",
+     "panel_residue": "P",
+     "position": 421,
+     "reference": "WP_003687357.1",
+     "symbol": "ponA_L421P",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "F",
+     "position": 91,
+     "reference": "WP_003688895.1",
+     "symbol": "gyrA_S91F",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "F",
+     "position": 91,
+     "reference": "WP_003688895.1",
+     "symbol": "gyrA_S91I",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "S",
+     "panel_residue": "F",
+     "position": 91,
+     "reference": "WP_003688895.1",
+     "symbol": "gyrA_S91Y",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "V",
+     "position": 311,
+     "reference": "WP_003693546.1",
+     "symbol": "penA_A311V",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "I",
+     "panel_residue": "M",
+     "position": 312,
+     "reference": "WP_003693546.1",
+     "symbol": "penA_I312M",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "V",
+     "panel_residue": "T",
+     "position": 316,
+     "reference": "WP_003693546.1",
+     "symbol": "penA_V316P",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "V",
+     "panel_residue": "T",
+     "position": 316,
+     "reference": "WP_003693546.1",
+     "symbol": "penA_V316T",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "T",
+     "panel_residue": "S",
+     "position": 483,
+     "reference": "WP_003693546.1",
+     "symbol": "penA_T483S",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "F",
+     "panel_residue": "L",
+     "position": 504,
+     "reference": "WP_003693546.1",
+     "symbol": "penA_F504L",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "V",
+     "position": 510,
+     "reference": "WP_003693546.1",
+     "symbol": "penA_A510V",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "N",
+     "panel_residue": "Y",
+     "position": 512,
+     "reference": "WP_003693546.1",
+     "symbol": "penA_N512Y",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "S",
+     "position": 545,
+     "reference": "WP_003693546.1",
+     "symbol": "penA_G545S",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "R",
+     "panel_residue": "S",
+     "position": 228,
+     "reference": "WP_003702942.1",
+     "symbol": "folP_R228S",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "D",
+     "position": 45,
+     "reference": "WP_047924300.1",
+     "symbol": "mtrR_G45D",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "D",
+     "position": 45,
+     "reference": "WP_047924300.1",
+     "symbol": "mtrR_G45S",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "K",
+     "position": 120,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_G120D",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "K",
+     "position": 120,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_G120K",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "K",
+     "position": 120,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_G120P",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "K",
+     "position": 120,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_G120R",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "G",
+     "panel_residue": "K",
+     "position": 120,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_GA120del",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "N",
+     "position": 121,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_GA120del",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "N",
+     "position": 121,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_A121D",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "N",
+     "position": 121,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_A121G",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "N",
+     "position": 121,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_A121H",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "N",
+     "position": 121,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_A121N",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "N",
+     "position": 121,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_A121P",
+     "verdict": "DIFFERS"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": "N",
+     "position": 121,
+     "reference": "WP_106333382.1",
+     "symbol": "porB1b_A121S",
+     "verdict": "DIFFERS"
+    }
+   ],
+   "identical_proteins": 7,
+   "mutations": 79,
+   "no_hit": 0,
+   "organism": "Neisseria_gonorrhoeae",
+   "pack": "neisseria_gonorrhoeae",
+   "panel_genome": "GCF_013030075.1",
+   "proteins": {
+    "WP_002215394.1": {
+     "covered": "1-103",
+     "identical": false,
+     "pident": 99.029,
+     "qlen": 103,
+     "slen": 103,
+     "status": "hit",
+     "subject": "WP_002228872.1"
+    },
+    "WP_002215424.1": {
+     "covered": "1-109",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 109,
+     "slen": 109,
+     "status": "hit",
+     "subject": "WP_002215424.1"
+    },
+    "WP_002215445.1": {
+     "covered": "1-172",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 172,
+     "slen": 172,
+     "status": "hit",
+     "subject": "WP_002215445.1"
+    },
+    "WP_003687357.1": {
+     "covered": "1-798",
+     "identical": false,
+     "pident": 99.875,
+     "qlen": 798,
+     "slen": 798,
+     "status": "hit",
+     "subject": "WP_003690571.1"
+    },
+    "WP_003688264.1": {
+     "covered": "1-642",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 642,
+     "slen": 642,
+     "status": "hit",
+     "subject": "WP_003688264.1"
+    },
+    "WP_003688895.1": {
+     "covered": "1-916",
+     "identical": false,
+     "pident": 99.891,
+     "qlen": 916,
+     "slen": 916,
+     "status": "hit",
+     "subject": "WP_003691306.1"
+    },
+    "WP_003690088.1": {
+     "covered": "1-206",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 206,
+     "slen": 206,
+     "status": "hit",
+     "subject": "WP_003690088.1"
+    },
+    "WP_003690105.1": {
+     "covered": "1-1392",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1392,
+     "slen": 1392,
+     "status": "hit",
+     "subject": "WP_003690105.1"
+    },
+    "WP_003691666.1": {
+     "covered": "1-661",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 661,
+     "slen": 661,
+     "status": "hit",
+     "subject": "WP_003691666.1"
+    },
+    "WP_003693546.1": {
+     "covered": "1-581",
+     "identical": false,
+     "pident": 91.222,
+     "qlen": 581,
+     "slen": 581,
+     "status": "hit",
+     "subject": "WP_172761298.1"
+    },
+    "WP_003695678.1": {
+     "covered": "1-1067",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1067,
+     "slen": 1067,
+     "status": "hit",
+     "subject": "WP_003695678.1"
+    },
+    "WP_003702942.1": {
+     "covered": "1-283",
+     "identical": false,
+     "pident": 99.293,
+     "qlen": 283,
+     "slen": 283,
+     "status": "hit",
+     "subject": "WP_003691682.1"
+    },
+    "WP_010951227.1": {
+     "covered": "1-767",
+     "identical": false,
+     "pident": 99.609,
+     "qlen": 767,
+     "slen": 767,
+     "status": "hit",
+     "subject": "WP_047917667.1"
+    },
+    "WP_047924300.1": {
+     "covered": "1-210",
+     "identical": false,
+     "pident": 98.571,
+     "qlen": 210,
+     "slen": 210,
+     "status": "hit",
+     "subject": "WP_003697360.1"
+    },
+    "WP_050171206.1": {
+     "covered": "1-796",
+     "identical": false,
+     "pident": 99.623,
+     "qlen": 796,
+     "slen": 796,
+     "status": "hit",
+     "subject": "WP_003689984.1"
+    },
+    "WP_106333382.1": {
+     "covered": "1-344",
+     "identical": false,
+     "pident": 91.404,
+     "qlen": 344,
+     "slen": 348,
+     "status": "hit",
+     "subject": "WP_172763947.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 6,
+   "findings": [],
+   "identical_proteins": 0,
+   "mutations": 46,
+   "no_hit": 0,
+   "organism": "Neisseria_meningitidis",
+   "pack": "neisseria_meningitidis",
+   "panel_genome": "GCF_022869645.1",
+   "proteins": {
+    "WP_002218783.1": {
+     "covered": "1-581",
+     "identical": false,
+     "pident": 99.828,
+     "qlen": 581,
+     "slen": 581,
+     "status": "hit",
+     "subject": "WP_002246791.1"
+    },
+    "WP_002224983.1": {
+     "covered": "1-661",
+     "identical": false,
+     "pident": 99.092,
+     "qlen": 661,
+     "slen": 661,
+     "status": "hit",
+     "subject": "WP_002246363.1"
+    },
+    "WP_002225016.1": {
+     "covered": "1-767",
+     "identical": false,
+     "pident": 98.305,
+     "qlen": 767,
+     "slen": 767,
+     "status": "hit",
+     "subject": "WP_033909512.1"
+    },
+    "WP_002225943.1": {
+     "covered": "1-1392",
+     "identical": false,
+     "pident": 99.713,
+     "qlen": 1392,
+     "slen": 1392,
+     "status": "hit",
+     "subject": "WP_105182946.1"
+    },
+    "WP_002240607.1": {
+     "covered": "1-916",
+     "identical": false,
+     "pident": 99.782,
+     "qlen": 916,
+     "slen": 916,
+     "status": "hit",
+     "subject": "WP_002245969.1"
+    },
+    "WP_002250329.1": {
+     "covered": "1-283",
+     "identical": false,
+     "pident": 95.76,
+     "qlen": 283,
+     "slen": 283,
+     "status": "hit",
+     "subject": "WP_002247042.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 39,
+   "findings": [],
+   "identical_proteins": 36,
+   "mutations": 234,
+   "no_hit": 0,
+   "organism": "Pseudomonas_aeruginosa",
+   "pack": "pseudomonas_aeruginosa",
+   "panel_genome": "GCF_000006765.1",
+   "proteins": {
+    "WP_003082436.1": {
+     "covered": "1-225",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 225,
+     "slen": 225,
+     "status": "hit",
+     "subject": "NP_249870.1"
+    },
+    "WP_003082438.1": {
+     "covered": "1-448",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 448,
+     "slen": 448,
+     "status": "hit",
+     "subject": "NP_249871.1"
+    },
+    "WP_003088626.1": {
+     "covered": "1-210",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 210,
+     "slen": 210,
+     "status": "hit",
+     "subject": "NP_250710.1"
+    },
+    "WP_003088639.1": {
+     "covered": "1-279",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 279,
+     "slen": 279,
+     "status": "hit",
+     "subject": "NP_250713.1"
+    },
+    "WP_003088694.1": {
+     "covered": "1-310",
+     "identical": false,
+     "pident": 100.0,
+     "qlen": 310,
+     "slen": 329,
+     "status": "hit",
+     "subject": "NP_250737.1"
+    },
+    "WP_003091272.1": {
+     "covered": "1-476",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 476,
+     "slen": 476,
+     "status": "hit",
+     "subject": "NP_251737.1"
+    },
+    "WP_003091448.1": {
+     "covered": "1-923",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 923,
+     "slen": 923,
+     "status": "hit",
+     "subject": "NP_251858.1"
+    },
+    "WP_003091491.1": {
+     "covered": "1-225",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 225,
+     "slen": 225,
+     "status": "hit",
+     "subject": "NP_251894.1"
+    },
+    "WP_003092152.1": {
+     "covered": "1-212",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 212,
+     "slen": 212,
+     "status": "hit",
+     "subject": "NP_252264.1"
+    },
+    "WP_003093191.1": {
+     "covered": "1-646",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 646,
+     "slen": 646,
+     "status": "hit",
+     "subject": "NP_252692.1"
+    },
+    "WP_003093741.1": {
+     "covered": "1-706",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 706,
+     "slen": 706,
+     "status": "hit",
+     "subject": "NP_252956.1"
+    },
+    "WP_003094037.1": {
+     "covered": "1-426",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 426,
+     "slen": 426,
+     "status": "hit",
+     "subject": "NP_253070.1"
+    },
+    "WP_003094039.1": {
+     "covered": "1-227",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 227,
+     "slen": 227,
+     "status": "hit",
+     "subject": "NP_253071.1"
+    },
+    "WP_003094139.1": {
+     "covered": "1-579",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 579,
+     "slen": 579,
+     "status": "hit",
+     "subject": "NP_253108.1"
+    },
+    "WP_003094842.1": {
+     "covered": "1-187",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 187,
+     "slen": 187,
+     "status": "hit",
+     "subject": "NP_253290.1"
+    },
+    "WP_003095687.1": {
+     "covered": "1-754",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 754,
+     "slen": 754,
+     "status": "hit",
+     "subject": "NP_253651.1"
+    },
+    "WP_003096258.1": {
+     "covered": "1-439",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 439,
+     "slen": 439,
+     "status": "hit",
+     "subject": "NP_253886.1"
+    },
+    "WP_003096330.1": {
+     "covered": "1-448",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 448,
+     "slen": 448,
+     "status": "hit",
+     "subject": "NP_253922.1"
+    },
+    "WP_003097268.1": {
+     "covered": "1-806",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 806,
+     "slen": 806,
+     "status": "hit",
+     "subject": "NP_064724.1"
+    },
+    "WP_003098126.1": {
+     "covered": "1-235",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 235,
+     "slen": 235,
+     "status": "hit",
+     "subject": "NP_250490.1"
+    },
+    "WP_003102062.1": {
+     "covered": "1-629",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 629,
+     "slen": 629,
+     "status": "hit",
+     "subject": "NP_253654.1"
+    },
+    "WP_003102236.1": {
+     "covered": "1-221",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 221,
+     "slen": 221,
+     "status": "hit",
+     "subject": "NP_253464.1"
+    },
+    "WP_003103878.1": {
+     "covered": "1-273",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 273,
+     "slen": 273,
+     "status": "hit",
+     "subject": "NP_252950.1"
+    },
+    "WP_003104896.1": {
+     "covered": "1-766",
+     "identical": false,
+     "pident": 59.923,
+     "qlen": 766,
+     "slen": 753,
+     "status": "hit",
+     "subject": "NP_253204.1"
+    },
+    "WP_003105000.1": {
+     "covered": "1-431",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 431,
+     "slen": 431,
+     "status": "hit",
+     "subject": "NP_251768.1"
+    },
+    "WP_003107312.1": {
+     "covered": "1-1046",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1046,
+     "slen": 1046,
+     "status": "hit",
+     "subject": "NP_249117.1"
+    },
+    "WP_003112576.1": {
+     "covered": "1-443",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 443,
+     "slen": 443,
+     "status": "hit",
+     "subject": "NP_249649.1"
+    },
+    "WP_003112801.1": {
+     "covered": "1-1043",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1043,
+     "slen": 1043,
+     "status": "hit",
+     "subject": "NP_253288.1"
+    },
+    "WP_003112844.1": {
+     "covered": "1-188",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 188,
+     "slen": 188,
+     "status": "hit",
+     "subject": "NP_253212.1"
+    },
+    "WP_003112850.1": {
+     "covered": "1-753",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 753,
+     "slen": 753,
+     "status": "hit",
+     "subject": "NP_253204.1"
+    },
+    "WP_003112923.1": {
+     "covered": "1-477",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 477,
+     "slen": 477,
+     "status": "hit",
+     "subject": "NP_253465.1"
+    },
+    "WP_003113318.1": {
+     "covered": "1-472",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 472,
+     "slen": 472,
+     "status": "hit",
+     "subject": "NP_251214.1"
+    },
+    "WP_003113508.1": {
+     "covered": "1-1045",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1045,
+     "slen": 1045,
+     "status": "hit",
+     "subject": "NP_250708.1"
+    },
+    "WP_003113589.1": {
+     "covered": "1-428",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 428,
+     "slen": 428,
+     "status": "hit",
+     "subject": "NP_250489.1"
+    },
+    "WP_003113837.1": {
+     "covered": "1-213",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 213,
+     "slen": 213,
+     "status": "hit",
+     "subject": "NP_252410.1"
+    },
+    "WP_003114574.1": {
+     "covered": "1-368",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 368,
+     "slen": 368,
+     "status": "hit",
+     "subject": "NP_253725.1"
+    },
+    "WP_003114897.1": {
+     "covered": "1-147",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 147,
+     "slen": 147,
+     "status": "hit",
+     "subject": "NP_249115.1"
+    },
+    "WP_003137572.1": {
+     "covered": "1-296",
+     "identical": false,
+     "pident": 98.986,
+     "qlen": 296,
+     "slen": 296,
+     "status": "hit",
+     "subject": "NP_252798.1"
+    },
+    "WP_010895622.1": {
+     "covered": "1-347",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 347,
+     "slen": 347,
+     "status": "hit",
+     "subject": "NP_251182.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 27,
+   "findings": [
+    {
+     "db_residue": "G",
+     "panel_residue": null,
+     "position": 33,
+     "reference": "WP_015585966.1",
+     "symbol": "fexA_G33A",
+     "verdict": "NOT_COMPARED"
+    },
+    {
+     "db_residue": "A",
+     "panel_residue": null,
+     "position": 37,
+     "reference": "WP_015585966.1",
+     "symbol": "fexA_A37V",
+     "verdict": "NOT_COMPARED"
+    }
+   ],
+   "identical_proteins": 14,
+   "mutations": 247,
+   "no_hit": 0,
+   "organism": "Staphylococcus_aureus",
+   "pack": "staphylococcus_aureus",
+   "panel_genome": "GCF_000013425.1",
+   "proteins": {
+    "WP_000090315.1": {
+     "covered": "1-693",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 693,
+     "slen": 693,
+     "status": "hit",
+     "subject": "YP_499101.1"
+    },
+    "WP_000091975.1": {
+     "covered": "1-178",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 178,
+     "slen": 178,
+     "status": "hit",
+     "subject": "YP_500964.1"
+    },
+    "WP_000138348.1": {
+     "covered": "1-727",
+     "identical": false,
+     "pident": 99.587,
+     "qlen": 727,
+     "slen": 727,
+     "status": "hit",
+     "subject": "YP_499985.1"
+    },
+    "WP_000160212.1": {
+     "covered": "1-220",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 220,
+     "slen": 220,
+     "status": "hit",
+     "subject": "YP_500979.1"
+    },
+    "WP_000167936.1": {
+     "covered": "1-267",
+     "identical": false,
+     "pident": 95.88,
+     "qlen": 267,
+     "slen": 267,
+     "status": "hit",
+     "subject": "YP_499066.1"
+    },
+    "WP_000175752.1": {
+     "covered": "1-159",
+     "identical": false,
+     "pident": 98.742,
+     "qlen": 159,
+     "slen": 159,
+     "status": "hit",
+     "subject": "YP_499959.1"
+    },
+    "WP_000358006.1": {
+     "covered": "1-421",
+     "identical": false,
+     "pident": 99.762,
+     "qlen": 421,
+     "slen": 421,
+     "status": "hit",
+     "subject": "YP_500816.1"
+    },
+    "WP_000384706.1": {
+     "covered": "1-917",
+     "identical": false,
+     "pident": 99.891,
+     "qlen": 917,
+     "slen": 917,
+     "status": "hit",
+     "subject": "YP_499699.1"
+    },
+    "WP_000397416.1": {
+     "covered": "1-139",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 139,
+     "slen": 139,
+     "status": "hit",
+     "subject": "YP_498904.1"
+    },
+    "WP_000567963.1": {
+     "covered": "10-1207",
+     "identical": false,
+     "pident": 99.917,
+     "qlen": 1207,
+     "slen": 1198,
+     "status": "hit",
+     "subject": "YP_499097.1"
+    },
+    "WP_000571549.1": {
+     "covered": "1-494",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 494,
+     "slen": 494,
+     "status": "hit",
+     "subject": "YP_500802.1"
+    },
+    "WP_000592303.1": {
+     "covered": "1-1055",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 1055,
+     "slen": 1055,
+     "status": "hit",
+     "subject": "YP_500990.1"
+    },
+    "WP_000819084.1": {
+     "covered": "1-887",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 887,
+     "slen": 887,
+     "status": "hit",
+     "subject": "YP_498614.1"
+    },
+    "WP_000871610.1": {
+     "covered": "1-608",
+     "identical": false,
+     "pident": 99.836,
+     "qlen": 608,
+     "slen": 608,
+     "status": "hit",
+     "subject": "YP_498627.1"
+    },
+    "WP_000918664.1": {
+     "covered": "1-1183",
+     "identical": false,
+     "pident": 99.915,
+     "qlen": 1183,
+     "slen": 1183,
+     "status": "hit",
+     "subject": "YP_499096.2"
+    },
+    "WP_001008722.1": {
+     "covered": "1-459",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 459,
+     "slen": 459,
+     "status": "hit",
+     "subject": "YP_498780.1"
+    },
+    "WP_001010111.1": {
+     "covered": "1-452",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 452,
+     "slen": 452,
+     "status": "hit",
+     "subject": "YP_498907.1"
+    },
+    "WP_001017131.1": {
+     "covered": "1-347",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 347,
+     "slen": 347,
+     "status": "hit",
+     "subject": "YP_500590.1"
+    },
+    "WP_001025093.1": {
+     "covered": "1-192",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 192,
+     "slen": 192,
+     "status": "hit",
+     "subject": "YP_499793.1"
+    },
+    "WP_001071135.1": {
+     "covered": "1-840",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 840,
+     "slen": 840,
+     "status": "hit",
+     "subject": "YP_499886.1"
+    },
+    "WP_001081634.1": {
+     "covered": "1-655",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 655,
+     "slen": 655,
+     "status": "hit",
+     "subject": "YP_498622.1"
+    },
+    "WP_001118667.1": {
+     "covered": "1-102",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 102,
+     "slen": 102,
+     "status": "hit",
+     "subject": "YP_008530243.1"
+    },
+    "WP_001289586.1": {
+     "covered": "1-800",
+     "identical": false,
+     "pident": 99.625,
+     "qlen": 800,
+     "slen": 800,
+     "status": "hit",
+     "subject": "YP_499880.1"
+    },
+    "WP_001837315.1": {
+     "covered": "1-663",
+     "identical": false,
+     "pident": 99.849,
+     "qlen": 663,
+     "slen": 663,
+     "status": "hit",
+     "subject": "YP_499879.1"
+    },
+    "WP_010956585.1": {
+     "covered": "1-643",
+     "identical": false,
+     "pident": 99.689,
+     "qlen": 643,
+     "slen": 644,
+     "status": "hit",
+     "subject": "YP_498613.1"
+    },
+    "WP_015585966.1": {
+     "covered": "44-382",
+     "identical": false,
+     "pident": 28.28,
+     "qlen": 475,
+     "slen": 452,
+     "status": "hit",
+     "subject": "YP_501162.1"
+    },
+    "WP_123090655.1": {
+     "covered": "1-431",
+     "identical": false,
+     "pident": 99.768,
+     "qlen": 431,
+     "slen": 431,
+     "status": "hit",
+     "subject": "YP_499206.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 1,
+   "findings": [],
+   "identical_proteins": 0,
+   "mutations": 1,
+   "no_hit": 0,
+   "organism": "Streptococcus_agalactiae",
+   "pack": "streptococcus_agalactiae",
+   "panel_genome": "GCF_949788565.1",
+   "proteins": {
+    "WP_017647104.1": {
+     "covered": "1-752",
+     "identical": false,
+     "pident": 99.734,
+     "qlen": 752,
+     "slen": 752,
+     "status": "hit",
+     "subject": "WP_000142542.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 6,
+   "findings": [],
+   "identical_proteins": 1,
+   "mutations": 18,
+   "no_hit": 0,
+   "organism": "Streptococcus_pneumoniae",
+   "pack": "streptococcus_pneumoniae",
+   "panel_genome": "GCF_001457635.1",
+   "proteins": {
+    "WP_000024543.1": {
+     "covered": "1-207",
+     "identical": true,
+     "pident": 100.0,
+     "qlen": 207,
+     "slen": 207,
+     "status": "hit",
+     "subject": "WP_000024543.1"
+    },
+    "WP_000159119.1": {
+     "covered": "1-267",
+     "identical": false,
+     "pident": 82.772,
+     "qlen": 267,
+     "slen": 267,
+     "status": "hit",
+     "subject": "WP_000189857.1"
+    },
+    "WP_001224900.1": {
+     "covered": "1-680",
+     "identical": false,
+     "pident": 99.706,
+     "qlen": 680,
+     "slen": 685,
+     "status": "hit",
+     "subject": "WP_078132150.1"
+    },
+    "WP_001836116.1": {
+     "covered": "1-823",
+     "identical": false,
+     "pident": 99.392,
+     "qlen": 823,
+     "slen": 823,
+     "status": "hit",
+     "subject": "WP_001821666.1"
+    },
+    "WP_050199044.1": {
+     "covered": "1-750",
+     "identical": false,
+     "pident": 97.6,
+     "qlen": 750,
+     "slen": 750,
+     "status": "hit",
+     "subject": "WP_000872269.1"
+    },
+    "WP_050199696.1": {
+     "covered": "1-719",
+     "identical": false,
+     "pident": 99.444,
+     "qlen": 719,
+     "slen": 719,
+     "status": "hit",
+     "subject": "WP_001040015.1"
+    }
+   }
+  },
+  {
+   "db_reference_proteins": 2,
+   "findings": [],
+   "identical_proteins": 0,
+   "mutations": 3,
+   "no_hit": 0,
+   "organism": "Streptococcus_pyogenes",
+   "pack": "streptococcus_pyogenes",
+   "panel_genome": "GCF_900475035.1",
+   "proteins": {
+    "WP_011017740.1": {
+     "covered": "1-263",
+     "identical": false,
+     "pident": 99.24,
+     "qlen": 266,
+     "slen": 263,
+     "status": "hit",
+     "subject": "WP_011528620.1"
+    },
+    "WP_032462817.1": {
+     "covered": "1-751",
+     "identical": false,
+     "pident": 99.201,
+     "qlen": 751,
+     "slen": 751,
+     "status": "hit",
+     "subject": "WP_111679832.1"
+    }
+   }
+  }
+ ],
+ "schema": "onsiteseq-panel-vs-db/1",
+ "totals": {
+  "РАСХОЖДЕНИЕ": 72,
+  "белок без хита": 2,
+  "мутация в белке без хита": 22,
+  "позиция вне выравнивания": 9,
+  "совпало": 1470
+ }
+}

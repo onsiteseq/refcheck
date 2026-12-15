@@ -1,0 +1,39 @@
+{
+  "archived_summary_sha256": {
+    "results/bact_amr_claims/summary.json": "a18b991e53464c41e1a5664c2c65d7eb30d6240f30db2e8d83e171099d65d3ca",
+    "results/panel_vs_db/summary.json": "044145fa700c5086c41b6f5dab20533d0e41312aa757213e7e612d8db1bf8f49"
+  },
+  "consumer": "onsiteseq_bact_amr (engine A)",
+  "limits": "Historical source snapshot, not a guarantee for later capsule versions. Source may require repository access; full panel/database inputs not redistributed. Counts and claim-input hashes link these records, not an independent rerun of the external-data comparison.",
+  "schema": "refcheck-consumer-provenance/1",
+  "source_commit": "7565eaf87c8834044a9769a24d00fee7c8a9779a",
+  "source_file_sha256": {
+    "refcheck/bundles.json": "6ad763cacf8b64cecbbb0b731b114e335a5f6237a2fd3575d9c4fd326fec0c64",
+    "refcheck/claims/Acinetobacter_baumannii_summary.json": "d2680afdde26a15a5937914c2415e3282e1dab57d235116bc7aaef1700cb75e5",
+    "refcheck/claims/Clostridioides_difficile_summary.json": "c5719da8b4cd9d6654052a81d091c8ed653acf2f303a6d7ba197e1c3356de5a5",
+    "refcheck/claims/Enterobacter_cloacae_summary.json": "9ad145ef7efe6dd9d0e531132ae40e2cec2fb3e52d23a9373a1c869dd124a240",
+    "refcheck/claims/Enterococcus_faecalis_summary.json": "cbf0271f2ed0efbdfcc15bab7e4e69164a070a0dee4b360991a418dfeebcc411",
+    "refcheck/claims/Enterococcus_faecium_summary.json": "301ce9797f7c94151df7845c6c692652c572ed78e1fad4278559fc5864573dcd",
+    "refcheck/claims/Escherichia_summary.json": "79fb896ad052bbbd4dc52d8bfa5c75b59999e8c22e055e87f9c3c4655dc0a34f",
+    "refcheck/claims/Haemophilus_influenzae_summary.json": "89f0836ed4f4c81abe98196f6b6c42052116e90beccc143620e8c9eb857c0073",
+    "refcheck/claims/Klebsiella_pneumoniae_summary.json": "14db174b6a2fd6be1d273e2ecaf8fa2d71a44e3f39216bb0f8b9154950627a49",
+    "refcheck/claims/Neisseria_gonorrhoeae_summary.json": "dc6b563a64ddf8d5d6d76d60f4550b13a0e3e6cdf377c995f08a7d81a5485b85",
+    "refcheck/claims/Neisseria_meningitidis_summary.json": "8e02a7b92646d220d3f29b1da4e11809c2aff0856a498b785ac83ceb3a02835d",
+    "refcheck/claims/Pseudomonas_aeruginosa_summary.json": "83cebef86d960f45f687126c7324caca037f80f19d46661549e4a78e10481d72",
+    "refcheck/claims/Staphylococcus_aureus_summary.json": "f8c576a2aa4fd948c42aebcdf0e8778938fb60cbc5ea41892ae9b9c72892985d",
+    "refcheck/claims/Streptococcus_agalactiae_summary.json": "526e4b0f86d2730c671bf526438c6ee76f5dbd1d569cadc6b21c2c31e766401d",
+    "refcheck/claims/Streptococcus_pneumoniae_summary.json": "509e88cdfd8f9de7b3ca4ba6f8639f1f71a2d2753e00ee1ab0ce41f4a317aa7e",
+    "refcheck/claims/Streptococcus_pyogenes_summary.json": "3fec121bc9660000543decdc6425a9e611154bb3e8d039d56c2f0683fcc44f5b",
+    "refcheck/panel_vs_db.json": "15c231b35b9c06ef78476c162f7ae50162007f07acb8f42a7874043f15cb0d2a",
+    "tools/panel_vs_db_proteins.py": "adc4334e749121a9c744bdf2e8e4d294444b5b15358331d4e78e3ad27e491aaf",
+    "tools/refcheck_claims.py": "ecaa435c4888f4c2ee47ceb5adc355c7da59d5d95a33d9b0f6a7ac3e55c1fdc8"
+  },
+  "source_url": "https://gitverse.ru/onsiteseq/onsiteseq_bact_amr",
+  "verified_linkage": {
+    "all_15_organism_claim_input_hashes_match": true,
+    "organism_reports": 15,
+    "panel_differed": 72,
+    "panel_matched": 1470,
+    "reference_residue_assertions": 1315
+  }
+}

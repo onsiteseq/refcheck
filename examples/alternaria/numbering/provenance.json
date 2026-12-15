@@ -1,0 +1,15 @@
+{
+  "source_repository": "https://gitverse.ru/onsiteseq/onsiteseq_agro",
+  "source_commit": "aa03c9a5e234b59a2424a56a34b4d7ee08fd76ed",
+  "source_path": "packs/alternaria_solani/references/source/sdh_proteins.faa",
+  "source_file_sha256": "c1123948b045c841effa15031943b569769fbcb8acab87fb560c4245a7f2a0c6",
+  "included_records": [
+    "AGS56259.1",
+    "XP_018386725.1"
+  ],
+  "attribution": "NCBI protein records. XP_018386725.1 is from Alternaria alternata and was an alignment target; it is not the translated NL03003 genome. Third-party molecular data retain their terms; see zenodo/RIGHTS.md.",
+  "urls": [
+    "https://www.ncbi.nlm.nih.gov/protein/AGS56259.1",
+    "https://www.ncbi.nlm.nih.gov/protein/XP_018386725.1"
+  ]
+}
