@@ -1,0 +1,610 @@
+{
+  "cases": {
+    "beijing_as_2.2.1.1": {
+      "also_match": [],
+      "claim": "2.2.1.1",
+      "command": [
+        "refcheck",
+        "identity",
+        "--fingerprints",
+        "cases/beijing_as_2.2.1.1/fingerprints.tsv",
+        "--counts",
+        "cases/beijing_as_2.2.1.1/SRR33884383.counts.tsv",
+        "--claim",
+        "2.2.1.1",
+        "--sample",
+        "SRR33884383",
+        "--min-depth",
+        "10",
+        "--min-support-pct",
+        "80",
+        "--max-support-pct",
+        "20",
+        "--min-defining",
+        "2",
+        "--max-discordant",
+        "1",
+        "--max-ambiguous",
+        "2",
+        "--out",
+        "reports/beijing_as_2.2.1.1"
+      ],
+      "counts": "SRR33884383",
+      "defining_markers": [
+        "lineage2.2.1.1:1947282:G:concordant",
+        "lineage2.2.1.1:4080525:T:concordant"
+      ],
+      "derived_counts": null,
+      "discordant_markers_first5": [],
+      "exit_code": 0,
+      "inputs_sha256": {
+        "SRR33884383.counts.tsv": "1fd7bdc25e1c2b7272354013faf678f7e7e03d90740a3d7797476b53470654ce",
+        "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62"
+      },
+      "reasons": [],
+      "reports_sha256": {
+        "findings.tsv": "78a0e8ee1f348c553ca6114681a61f160d00f229762130e71ec2459c6714b988",
+        "fingerprints.tsv": "72fc506ad946788ba4f86ac5bd49b0f3c6ed2a9cdb3ab81a1fb73e968640577e",
+        "summary.json": "53e027fc609b899b94c964ddb85296bd49379edbe0e99c197c65f66d02f0fac1"
+      },
+      "tally": {
+        "ambiguous": 0,
+        "concordant": 421,
+        "defining_concordant": 2,
+        "discordant": 0,
+        "n_defining": 2,
+        "n_markers": 421,
+        "uncovered": 0
+      },
+      "verdict": "MATCH"
+    },
+    "h37rv_as_4": {
+      "also_match": [
+        "4.9"
+      ],
+      "claim": "4",
+      "command": [
+        "refcheck",
+        "identity",
+        "--fingerprints",
+        "cases/h37rv_as_4/fingerprints.tsv",
+        "--counts",
+        "cases/h37rv_as_4/SRR33906923.counts.tsv",
+        "--claim",
+        "4",
+        "--sample",
+        "SRR33906923",
+        "--min-depth",
+        "10",
+        "--min-support-pct",
+        "80",
+        "--max-support-pct",
+        "20",
+        "--min-defining",
+        "2",
+        "--max-discordant",
+        "1",
+        "--max-ambiguous",
+        "2",
+        "--out",
+        "reports/h37rv_as_4"
+      ],
+      "counts": "SRR33906923",
+      "defining_markers": [
+        "lineage4:2825466:G:concordant",
+        "lineage4:2994187:T:concordant",
+        "lineage4:3830695:A:concordant"
+      ],
+      "derived_counts": null,
+      "discordant_markers_first5": [],
+      "exit_code": 0,
+      "inputs_sha256": {
+        "SRR33906923.counts.tsv": "1ea3e148b997212d310b0035f2b448328d3d6f0d39117e98eba17004fdf8aae1",
+        "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62"
+      },
+      "reasons": [],
+      "reports_sha256": {
+        "findings.tsv": "a10ae85d5967e7ce7f438c7358097ab8e0c161d1f4f862f822b2573551cc549d",
+        "fingerprints.tsv": "df8c22a2e0793961135f440112dff1ea19e1e75a2983452f6dbd48bcae7c28bb",
+        "summary.json": "caadf0b5a613642f8b8819700a30c5a9dc775b461088c0cf9ba6ade31e5be83f"
+      },
+      "tally": {
+        "ambiguous": 0,
+        "concordant": 278,
+        "defining_concordant": 3,
+        "discordant": 0,
+        "n_defining": 3,
+        "n_markers": 278,
+        "uncovered": 0
+      },
+      "verdict": "MATCH"
+    },
+    "h37rv_as_4.9": {
+      "also_match": [
+        "4"
+      ],
+      "claim": "4.9",
+      "command": [
+        "refcheck",
+        "identity",
+        "--fingerprints",
+        "cases/h37rv_as_4.9/fingerprints.tsv",
+        "--counts",
+        "cases/h37rv_as_4.9/SRR33906923.counts.tsv",
+        "--claim",
+        "4.9",
+        "--sample",
+        "SRR33906923",
+        "--min-depth",
+        "10",
+        "--min-support-pct",
+        "80",
+        "--max-support-pct",
+        "20",
+        "--min-defining",
+        "2",
+        "--max-discordant",
+        "1",
+        "--max-ambiguous",
+        "2",
+        "--out",
+        "reports/h37rv_as_4.9"
+      ],
+      "counts": "SRR33906923",
+      "defining_markers": [
+        "lineage4.9:420008:A:concordant",
+        "lineage4.9:903913:T:concordant",
+        "lineage4.9:3367765:G:concordant"
+      ],
+      "derived_counts": null,
+      "discordant_markers_first5": [],
+      "exit_code": 0,
+      "inputs_sha256": {
+        "SRR33906923.counts.tsv": "1ea3e148b997212d310b0035f2b448328d3d6f0d39117e98eba17004fdf8aae1",
+        "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62"
+      },
+      "reasons": [],
+      "reports_sha256": {
+        "findings.tsv": "7bce4138276a24dd61278ce9f0fed0f44861172e10db813463a965823f82f962",
+        "fingerprints.tsv": "df8c22a2e0793961135f440112dff1ea19e1e75a2983452f6dbd48bcae7c28bb",
+        "summary.json": "9608623cc312bf0a0c18f2bf934236a982aab5315085c091986d01d126545283"
+      },
+      "tally": {
+        "ambiguous": 0,
+        "concordant": 418,
+        "defining_concordant": 3,
+        "discordant": 0,
+        "n_defining": 3,
+        "n_markers": 418,
+        "uncovered": 0
+      },
+      "verdict": "MATCH"
+    },
+    "mixture_as_4.9": {
+      "also_match": [],
+      "claim": "4.9",
+      "command": [
+        "refcheck",
+        "identity",
+        "--fingerprints",
+        "cases/mixture_as_4.9/fingerprints.tsv",
+        "--counts",
+        "cases/mixture_as_4.9/mixture.counts.tsv",
+        "--claim",
+        "4.9",
+        "--sample",
+        "mixture",
+        "--min-depth",
+        "10",
+        "--min-support-pct",
+        "80",
+        "--max-support-pct",
+        "20",
+        "--min-defining",
+        "2",
+        "--max-discordant",
+        "1",
+        "--max-ambiguous",
+        "2",
+        "--out",
+        "reports/mixture_as_4.9"
+      ],
+      "counts": "mixture",
+      "defining_markers": [
+        "lineage4.9:420008:A:ambiguous",
+        "lineage4.9:903913:T:ambiguous",
+        "lineage4.9:3367765:G:ambiguous"
+      ],
+      "derived_counts": "both runs added position by position (about 1:2 H37Rv to Beijing)",
+      "discordant_markers_first5": [],
+      "exit_code": 3,
+      "inputs_sha256": {
+        "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62",
+        "mixture.counts.tsv": "7d8208dddb0ac755d952cb515159e8e52a59d59aaefcac3e399ace02f6c3080f"
+      },
+      "reasons": [
+        "mixed_signal",
+        "too_few_defining_concordant"
+      ],
+      "reports_sha256": {
+        "findings.tsv": "588d263aa57f8c4b6a459024fc49eb688712b5f4f2a3d55e41172c1711366990",
+        "fingerprints.tsv": "d67a471a8707d68645dca0ae2f4f02641c9811f476e04b18e05fcd20e8da43ef",
+        "summary.json": "0bb766955ae081ce6938cc05b238bf06566065f74a37523f6bf737f5fdcb81ed"
+      },
+      "tally": {
+        "ambiguous": 31,
+        "concordant": 387,
+        "defining_concordant": 0,
+        "discordant": 0,
+        "n_defining": 3,
+        "n_markers": 418,
+        "uncovered": 0
+      },
+      "verdict": "INCOMPLETE"
+    },
+    "renamed_contig_as_4.9": {
+      "also_match": [],
+      "claim": "4.9",
+      "command": [
+        "refcheck",
+        "identity",
+        "--fingerprints",
+        "cases/renamed_contig_as_4.9/fingerprints.tsv",
+        "--counts",
+        "cases/renamed_contig_as_4.9/renamed.counts.tsv",
+        "--claim",
+        "4.9",
+        "--sample",
+        "renamed",
+        "--min-depth",
+        "10",
+        "--min-support-pct",
+        "80",
+        "--max-support-pct",
+        "20",
+        "--min-defining",
+        "2",
+        "--max-discordant",
+        "1",
+        "--max-ambiguous",
+        "2",
+        "--out",
+        "reports/renamed_contig_as_4.9"
+      ],
+      "counts": "renamed",
+      "defining_markers": [
+        "lineage4.9:420008:A:uncovered",
+        "lineage4.9:903913:T:uncovered",
+        "lineage4.9:3367765:G:uncovered"
+      ],
+      "derived_counts": "H37Rv counts with the contig named chr instead of NC_000962.3",
+      "discordant_markers_first5": [],
+      "exit_code": 3,
+      "inputs_sha256": {
+        "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62",
+        "renamed.counts.tsv": "b4bb8e08404cca8ba2e0ed542e6fb9aa3f44d20f625ab9bc4cd58ad5282af8be"
+      },
+      "reasons": [
+        "too_few_defining_concordant"
+      ],
+      "reports_sha256": {
+        "findings.tsv": "9e2bd871db24f4430efa2e97250a28a4ecc826c4e6f1641f6568abbc8533e6ae",
+        "fingerprints.tsv": "f50aa48b977a9043dad89fc926c486d045abd0a67d58a56061fcdadd6e5c5f8e",
+        "summary.json": "a1b1f9b319b2e15acaad2420acb6b390366fecee35aa026766d7f21253a1c3a8"
+      },
+      "tally": {
+        "ambiguous": 0,
+        "concordant": 0,
+        "defining_concordant": 0,
+        "discordant": 0,
+        "n_defining": 3,
+        "n_markers": 418,
+        "uncovered": 418
+      },
+      "verdict": "INCOMPLETE"
+    },
+    "shallow_as_4.9": {
+      "also_match": [],
+      "claim": "4.9",
+      "command": [
+        "refcheck",
+        "identity",
+        "--fingerprints",
+        "cases/shallow_as_4.9/fingerprints.tsv",
+        "--counts",
+        "cases/shallow_as_4.9/shallow.counts.tsv",
+        "--claim",
+        "4.9",
+        "--sample",
+        "shallow",
+        "--min-depth",
+        "10",
+        "--min-support-pct",
+        "80",
+        "--max-support-pct",
+        "20",
+        "--min-defining",
+        "2",
+        "--max-discordant",
+        "1",
+        "--max-ambiguous",
+        "2",
+        "--out",
+        "reports/shallow_as_4.9"
+      ],
+      "counts": "shallow",
+      "defining_markers": [
+        "lineage4.9:420008:A:uncovered",
+        "lineage4.9:903913:T:uncovered",
+        "lineage4.9:3367765:G:uncovered"
+      ],
+      "derived_counts": "H37Rv counts divided by 10 and rounded down (about 4x instead of 39x)",
+      "discordant_markers_first5": [],
+      "exit_code": 3,
+      "inputs_sha256": {
+        "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62",
+        "shallow.counts.tsv": "a62620f5dcbea031b46cd0fc35470c16ea281ab95a31226095da9fa7de1cf273"
+      },
+      "reasons": [
+        "too_few_defining_concordant"
+      ],
+      "reports_sha256": {
+        "findings.tsv": "18a93135e5e03e1feaaa05557587ad0abb0cf4455a2a42a313d777b203f98c44",
+        "fingerprints.tsv": "f50aa48b977a9043dad89fc926c486d045abd0a67d58a56061fcdadd6e5c5f8e",
+        "summary.json": "6320a88ca713088101632f669ebf0e82d89e0bd185824978fffb90d89bc79d65"
+      },
+      "tally": {
+        "ambiguous": 0,
+        "concordant": 0,
+        "defining_concordant": 0,
+        "discordant": 0,
+        "n_defining": 3,
+        "n_markers": 418,
+        "uncovered": 418
+      },
+      "verdict": "INCOMPLETE"
+    },
+    "sister_h37rv_as_4.9.1": {
+      "also_match": [
+        "4",
+        "4.9"
+      ],
+      "claim": "4.9.1",
+      "command": [
+        "refcheck",
+        "identity",
+        "--fingerprints",
+        "cases/sister_h37rv_as_4.9.1/fingerprints.tsv",
+        "--counts",
+        "cases/sister_h37rv_as_4.9.1/SRR33906923.counts.tsv",
+        "--claim",
+        "4.9.1",
+        "--sample",
+        "SRR33906923",
+        "--min-depth",
+        "10",
+        "--min-support-pct",
+        "80",
+        "--max-support-pct",
+        "20",
+        "--min-defining",
+        "2",
+        "--max-discordant",
+        "1",
+        "--max-ambiguous",
+        "2",
+        "--out",
+        "reports/sister_h37rv_as_4.9.1"
+      ],
+      "counts": "SRR33906923",
+      "defining_markers": [
+        "lineage4.9.1:119600:G:discordant",
+        "lineage4.9.1:1940611:C:discordant",
+        "lineage4.9.1:4165205:T:discordant"
+      ],
+      "derived_counts": null,
+      "discordant_markers_first5": [
+        "lineage4.9.1:119600:G",
+        "lineage4.9.1:1940611:C",
+        "lineage4.9.1:4165205:T"
+      ],
+      "exit_code": 1,
+      "inputs_sha256": {
+        "SRR33906923.counts.tsv": "1ea3e148b997212d310b0035f2b448328d3d6f0d39117e98eba17004fdf8aae1",
+        "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62"
+      },
+      "reasons": [],
+      "reports_sha256": {
+        "findings.tsv": "58c5a7fa88e968df3ed64f1b3d7d11c7935dd02a59702fa1f47ef69c8360b8f3",
+        "fingerprints.tsv": "df8c22a2e0793961135f440112dff1ea19e1e75a2983452f6dbd48bcae7c28bb",
+        "summary.json": "e2b1fd81c2e1ec64679c746e240bbc785c619393b1423867f73c4b46eeefd2ad"
+      },
+      "tally": {
+        "ambiguous": 0,
+        "concordant": 418,
+        "defining_concordant": 0,
+        "discordant": 3,
+        "n_defining": 3,
+        "n_markers": 421,
+        "uncovered": 0
+      },
+      "verdict": "MISMATCH"
+    },
+    "swap_beijing_as_4.9": {
+      "also_match": [
+        "2.2.1.1"
+      ],
+      "claim": "4.9",
+      "command": [
+        "refcheck",
+        "identity",
+        "--fingerprints",
+        "cases/swap_beijing_as_4.9/fingerprints.tsv",
+        "--counts",
+        "cases/swap_beijing_as_4.9/SRR33884383.counts.tsv",
+        "--claim",
+        "4.9",
+        "--sample",
+        "SRR33884383",
+        "--min-depth",
+        "10",
+        "--min-support-pct",
+        "80",
+        "--max-support-pct",
+        "20",
+        "--min-defining",
+        "2",
+        "--max-discordant",
+        "1",
+        "--max-ambiguous",
+        "2",
+        "--out",
+        "reports/swap_beijing_as_4.9"
+      ],
+      "counts": "SRR33884383",
+      "defining_markers": [
+        "lineage4.9:420008:A:discordant",
+        "lineage4.9:903913:T:discordant",
+        "lineage4.9:3367765:G:discordant"
+      ],
+      "derived_counts": null,
+      "discordant_markers_first5": [
+        "lineage2:282892:C",
+        "lineage2:811753:C",
+        "lineage2:4254431:G",
+        "lineage2:4308395:G",
+        "lineage2.2:195682:C"
+      ],
+      "exit_code": 1,
+      "inputs_sha256": {
+        "SRR33884383.counts.tsv": "1fd7bdc25e1c2b7272354013faf678f7e7e03d90740a3d7797476b53470654ce",
+        "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62"
+      },
+      "reasons": [],
+      "reports_sha256": {
+        "findings.tsv": "26ab9f9885821bc376cff4b015f72f8f42285a1730766bfd7a5c7ae8a20666ea",
+        "fingerprints.tsv": "72fc506ad946788ba4f86ac5bd49b0f3c6ed2a9cdb3ab81a1fb73e968640577e",
+        "summary.json": "178728abb7990734e6b7f9c0f6d10a4cdf2d2d259f9d671d2748d4c6e570cde2"
+      },
+      "tally": {
+        "ambiguous": 0,
+        "concordant": 387,
+        "defining_concordant": 0,
+        "discordant": 31,
+        "n_defining": 3,
+        "n_markers": 418,
+        "uncovered": 0
+      },
+      "verdict": "MISMATCH"
+    },
+    "swap_h37rv_as_2.2.1.1": {
+      "also_match": [
+        "4",
+        "4.9"
+      ],
+      "claim": "2.2.1.1",
+      "command": [
+        "refcheck",
+        "identity",
+        "--fingerprints",
+        "cases/swap_h37rv_as_2.2.1.1/fingerprints.tsv",
+        "--counts",
+        "cases/swap_h37rv_as_2.2.1.1/SRR33906923.counts.tsv",
+        "--claim",
+        "2.2.1.1",
+        "--sample",
+        "SRR33906923",
+        "--min-depth",
+        "10",
+        "--min-support-pct",
+        "80",
+        "--max-support-pct",
+        "20",
+        "--min-defining",
+        "2",
+        "--max-discordant",
+        "1",
+        "--max-ambiguous",
+        "2",
+        "--out",
+        "reports/swap_h37rv_as_2.2.1.1"
+      ],
+      "counts": "SRR33906923",
+      "defining_markers": [
+        "lineage2.2.1.1:1947282:G:discordant",
+        "lineage2.2.1.1:4080525:T:discordant"
+      ],
+      "derived_counts": null,
+      "discordant_markers_first5": [
+        "lineage2:282892:T",
+        "lineage2:811753:T",
+        "lineage2:4254431:A",
+        "lineage2:4308395:A",
+        "lineage2.2:195682:G"
+      ],
+      "exit_code": 1,
+      "inputs_sha256": {
+        "SRR33906923.counts.tsv": "1ea3e148b997212d310b0035f2b448328d3d6f0d39117e98eba17004fdf8aae1",
+        "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62"
+      },
+      "reasons": [],
+      "reports_sha256": {
+        "findings.tsv": "e068848b643ed956dac612cb9ece1a7751b5530601714eef8061654b89f30c69",
+        "fingerprints.tsv": "df8c22a2e0793961135f440112dff1ea19e1e75a2983452f6dbd48bcae7c28bb",
+        "summary.json": "458094b35c803bb04c78426cc6c15853b38c4d19421c8773e6f2697827382472"
+      },
+      "tally": {
+        "ambiguous": 0,
+        "concordant": 390,
+        "defining_concordant": 0,
+        "discordant": 31,
+        "n_defining": 2,
+        "n_markers": 421,
+        "uncovered": 0
+      },
+      "verdict": "MISMATCH"
+    }
+  },
+  "checker_binary_sha256": "f70948e4f05b7bdfff3f8f46605d0e34ebbf9bee5e07d8fcf690020615d12b55",
+  "checker_sources_sha256": {
+    "Main.lean": "005166f130859ab91dfe0db88f04841312de49d4fdc1f5ff956b12404df8e15c",
+    "RefCheck/Allele.lean": "d6fe55814d39f8738fd14c8a1c787e6cad0cacca434b06fab662acfabd42365c",
+    "RefCheck/Check.lean": "db74609f8ad34649faa86b5b316d0f829f9e545b95e6fd4261322fa236023437",
+    "RefCheck/Code.lean": "0e881795e6c036fdaef9a078fa1a7f204c4cf3dd82d659ef988ab762bfca741a",
+    "RefCheck/Identity.lean": "6cfe75d76d75737493e04f6ee5dc0d2dfbabadad4bb5afabe105c43295a3e34d",
+    "RefCheck/Locus.lean": "a1ae430db728576f3826e116d112630b9fee7e22336077974138427b78e42252",
+    "RefCheck/Nuc.lean": "d65c92b7b0686f330f69846df10b8fe382477e4677d7ae6f25ac1e1216f83360",
+    "RefCheck/Parse.lean": "2f5c30a40a2869c8a53abbcf5f1f552c00db001ddf98ec20a0a7fb0c48ea3b95",
+    "RefCheck/Protein.lean": "713e4ea158a82656c7337287274490fba962f6d09d216a535c38cb97b3ade303",
+    "RefCheck/Report.lean": "ba5c57b0bd5622dd919935a86cb0ec1b6a54a6ad2ff9f1ff3911885de9687bc5",
+    "RefCheck/Run.lean": "2ecbe091c9e0a258d5ede9e939a55b74439e4c0314f66e271d80757b4d68519f",
+    "RefCheck/Tests.lean": "fb69615c88d60c1879eead16e75776eebdcc07987b19d0ebe8ccd8f14a5ab1af"
+  },
+  "checker_version": "0.4.0-dev0",
+  "coverage_caveat": "Two public ONT runs of one species and four lineage fingerprints. This example shows the decision rule and its controls on real counts; it is not a benchmark of lineage typing.",
+  "finding": "With one declared rule, H37Rv (SRR33906923) agrees with lineage 4.9 and the Beijing isolate (SRR33884383) with 2.2.1.1 on every covered marker. Swapping the two claims gives MISMATCH with 31 discordant markers each way, and the closest sister lineage 4.9.1 is rejected on its three defining markers. A mixture of the two runs, a tenfold shallower run and counts on a differently named contig give INCOMPLETE, never MATCH or MISMATCH.",
+  "fixture_sha256": {
+    "SRR33884383.counts.tsv": "1fd7bdc25e1c2b7272354013faf678f7e7e03d90740a3d7797476b53470654ce",
+    "SRR33906923.counts.tsv": "1ea3e148b997212d310b0035f2b448328d3d6f0d39117e98eba17004fdf8aae1",
+    "fingerprints.tsv": "8ac8fea037552fe658b9b4b96a10614d7350d96136a7cdfe4fa8c82392ff7f62"
+  },
+  "not_checked": [
+    "Base counting: alignment and pileup are done by an external adapter (trusted base)",
+    "Whether the Napier 2020 barcode itself is correct or complete for these lineages",
+    "The lineage of SRR33884383 independently of the same barcode: it was named 2.2.1.1 by the TB capsule, which uses that barcode",
+    "Lineages outside the four fingerprints of the fixture: also_match lists only those",
+    "Provenance of a sample: MATCH means agreement with the declared fingerprint under the declared rule, not proof of where the sample came from",
+    "Drug resistance, phenotype or any clinical meaning"
+  ],
+  "rule": {
+    "max-ambiguous": 2,
+    "max-discordant": 1,
+    "max-support-pct": 20,
+    "min-defining": 2,
+    "min-depth": 10,
+    "min-support-pct": 80
+  },
+  "runner_sha256": "1a1098e54d6ca572c15c8773ec97c88a4294204bf707d2a455f1711d1906eb2b",
+  "schema": "refcheck-identity-example/1",
+  "toolchain": "leanprover/lean4:v4.36.0"
+}

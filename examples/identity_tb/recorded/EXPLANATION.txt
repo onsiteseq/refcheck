@@ -1,0 +1,17 @@
+Sample identity: is sample S lineage L?
+
+Rule (declared, no defaults): min depth 10; concordant from 80 % support; discordant up to 20 %;
+at least 2 defining markers concordant; at most 1 discordant and 2 ambiguous markers.
+
+H37Rv (SRR33906923) as 4.9: MATCH, exit 0; 3 of 3 defining markers, 418 of 418 concordant.
+Beijing isolate (SRR33884383) as 2.2.1.1: MATCH, exit 0; 2 of 2 defining markers.
+H37Rv as 4 (the parent lineage): MATCH, exit 0. A broader lineage is also true; also_match shows 4.9.
+H37Rv as 2.2.1.1 and the Beijing isolate as 4.9: MISMATCH, exit 1, 31 discordant markers each.
+H37Rv as the sister lineage 4.9.1: MISMATCH, exit 1, on its 3 defining markers.
+Both runs mixed: INCOMPLETE, exit 3, mixed_signal; 31 markers ambiguous, no fingerprint matches.
+H37Rv at a tenth of the depth: INCOMPLETE, exit 3: too few covered defining markers.
+Counts on a contig named chr: INCOMPLETE, exit 3: nothing observed, nothing decided.
+
+MATCH means agreement with the declared fingerprint under the declared rule, not proof of origin.
+Base counts and the fingerprint are the trusted base; only the decision rule is proved.
+See evidence.json and reports/*/findings.tsv for exact scope and hashes.

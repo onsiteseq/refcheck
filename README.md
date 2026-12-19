@@ -74,7 +74,9 @@ Unreleased; on `main` as 0.4.0-dev0. Each change comes with negative controls th
   is `INCOMPLETE`, never a match, and `MATCH` requires agreeing *defining* markers.
   Applied to public ONT reads of *M. tuberculosis* against the Napier 2020 barcode
   (`results/identity_tb/`): H37Rv is lineage 4.9 and the Beijing isolate is 2.2.1.1, and
-  swapping the claim gives `MISMATCH` with 31 discordant markers.
+  swapping the claim gives `MISMATCH` with 31 discordant markers. Worked example with nine
+  cases (sister lineage, mixture, shallow coverage, wrong contig name) and how to read the
+  output: [`examples/identity_tb/`](examples/identity_tb/README.md).
 - **Partial CDS and declared frames**: `/codon_start`, the GFF phase of the first CDS, and
   open `<`/`>` ends. Three cases are reported with an explicit reason instead of being
   guessed: `partial_cds_numbering` (residues are counted from the first complete codon),
@@ -84,6 +86,11 @@ Unreleased; on `main` as 0.4.0-dev0. Each change comes with negative controls th
   in the `genome` and `who` paths. Now each claim names its contig, and a multi-contig FASTA
   without a `contig` column is an input error. A GenBank record is bound to its contig by
   name.
+- **Genes across the origin of a circular chromosome**: `v0.3.1` sorted the segments of a
+  GenBank location by coordinate, so `join(4411000..4411532,1..100)` was assembled in the
+  wrong order. Segments now keep the order of the record. Without `--circular` such a gene is
+  `unsupported` (`origin_spanning_on_linear`), and a GFF3 CDS ending beyond the contig is
+  `unsupported` (`cds_beyond_contig_end`) rather than read as `N`.
 
 See `docs/input-contract.md` for the exact contract.
 

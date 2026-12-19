@@ -1,0 +1,5 @@
+fingerprint	n_markers	n_defining	defining_concordant	concordant	discordant	ambiguous	uncovered	verdict
+2.2.1.1	421	2	0	390	0	31	0	INCOMPLETE
+4	278	3	0	250	0	28	0	INCOMPLETE
+4.9	418	3	0	387	0	31	0	INCOMPLETE
+4.9.1	421	3	0	387	3	31	0	MISMATCH

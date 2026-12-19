@@ -95,6 +95,23 @@ along the plus strand; `join(complement(b),complement(a))` is reversed to the sa
 Negative controls 40–46 build a 30-bp circular chromosome with a gene on each strand across the
 origin, and check both INSDC spellings of the minus-strand location.
 
+## Sample identity (since 0.4.0-dev0)
+
+`refcheck identity` checks "sample *S* is lineage *L*" against a fingerprint of *L* with read counts at
+its positions. All six thresholds are mandatory; a missing one, or `--max-support-pct` not below
+`--min-support-pct`, is an input error. Exit codes: 0 MATCH, 1 MISMATCH, 3 INCOMPLETE, 2 input error.
+
+| Situation | Result | `reason` |
+|---|---|---|
+| Fingerprint position absent from the counts | marker uncovered, note `no_observation`; never discordant | — |
+| Too many ambiguous markers | INCOMPLETE | `mixed_signal` |
+| Fewer concordant defining markers than max(1, `--min-defining`) | INCOMPLETE | `too_few_defining_concordant` |
+| Claimed name not in the fingerprints file | INCOMPLETE (CLI); input error in the capsule | `fingerprint_not_found` |
+| Same position twice in one fingerprint, or twice in the counts | input error | — |
+
+Formats, the rule, how to read `also_match` and the worked example on two public *M. tuberculosis*
+runs: [`examples/identity_tb/README.md`](../examples/identity_tb/README.md).
+
 ## Interpretation is scoped
 
 - A mismatch is an inconsistency among the supplied statements/files, not automatically an error
