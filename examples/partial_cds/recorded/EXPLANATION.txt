@@ -1,11 +1,15 @@
-Partial CDS: what this checker can and cannot assert
+Partial CDS: residues in the frame the record declares
 
-QB299683.1 (codon_start=1): base and first annotated residue agree -> PASS, 2 checks.
+QB299683.1 (codon_start=1, <1..>469): base, Gly1 and the full 156-residue /translation agree -> PASS, 3 checks.
 KJ654046.1 (codon_start=2), base only: PASS, 1 check.
-KJ654046.1 (codon_start=2), residue from the annotated translation: MISMATCH,
-  expected Asn1, observed Lys1 - the offset is not applied by this path.
+KJ654046.1 (codon_start=2), Asn1 and the full 220-residue /translation agree -> PASS, 3 checks.
+  RefCheck 0.3.1 did not apply the offset here and reported Lys1.
+KJ654046.1, Lys1 asserted (codon_start ignored): MISMATCH, exit 1.
+KJ654046.1 copy with /codon_start rewritten to 1: MISMATCH on the residue and on /translation, exit 1.
 QB299683.1 with the expected base changed G->A: MISMATCH, exit 1.
 
-The third case is a limitation of this checking path, not an error in the NCBI record.
+Residues of a partial CDS are numbered from its first complete codon (reason partial_cds_numbering),
+not from the start of the full-length protein. c./n. coordinates on a 5'-partial CDS have no c.1 and
+are reported unsupported (partial_cds_coordinate_origin), not guessed.
 No phenotype, species identity or annotation correctness is established here.
 See evidence.json and reports/*/findings.tsv for exact scope and hashes.

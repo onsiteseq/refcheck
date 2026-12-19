@@ -14,9 +14,13 @@ namespace RefCheck
 
 /-! ### 1. Эталонный остаток белка (p.Ser450…) -/
 
-/-- Спецификация: в референсе остаток белка номер `k` (1-базный) равен `aa`. -/
+/-- Спецификация: в референсе остаток белка номер `k` (1-базный) равен `aa`.
+Белок — `Locus.protein`: трансляция от первого полного кодона (рамка `frame`).
+Для полной CDS это трансляция всего гена (`Locus.protein_complete`); для
+5'-частичной нумерация идёт от первого полного кодона записи — так же, как в
+её `/translation` и в белке, на который ссылается аннотация. -/
 def RefResidue (g : Genome) (l : Locus) (k : Nat) (aa : AA) : Prop :=
-  1 ≤ k ∧ (translate l.table (l.seq g))[k - 1]? = some aa
+  1 ≤ k ∧ (l.protein g)[k - 1]? = some aa
 
 def checkRefResidue (g : Genome) (l : Locus) (k : Nat) (aa : AA) : Bool :=
   decide (1 ≤ k ∧ l.residueAt g (k - 1) = some aa)
@@ -89,7 +93,7 @@ def changedPositions (pos : Nat) (vref valt : List Nuc) : List Nat :=
 
 /-- Все изменённые позиции лежат в кодоне `k` (1-базный). -/
 def editConfinedToCodon (l : Locus) (k : Nat) (pos : Nat) (vref valt : List Nuc) : Bool :=
-  let codon := [3 * (k - 1), 3 * (k - 1) + 1, 3 * (k - 1) + 2].filterMap l.toGenomic
+  let codon := [l.codonIdx (k - 1) 0, l.codonIdx (k - 1) 1, l.codonIdx (k - 1) 2].filterMap l.toGenomic
   (changedPositions pos vref valt).all (codon.contains ·)
 
 /-- Правка, названная как вариант одного кодона `k`, не должна менять другие
@@ -105,7 +109,9 @@ def otherResiduesUnchanged (g : Genome) (l : Locus) (k : Nat) (alt : AA) (ext : 
     match l.ofGenomicFast p with
     | none => tailFree
     | some i =>
-      let j := i / 3
+      -- основания до первого полного кодона (рамка частичной CDS) ни в один остаток не входят
+      if i < l.frame then true else
+      let j := (i - l.frame) / 3
       j == k - 1 || (tailFree && j > k - 1) || decide (l.residueAt g' j = l.residueAt g j)
 
 /-! ### 4. Целостность аннотации гена -/
@@ -118,15 +124,18 @@ structure CdsIntegrity where
   hasN : Bool
   deriving Repr
 
-/-- Спецификация считается прямо по полной трансляции (гены короткие). -/
+/-- Спецификация считается прямо по полной трансляции (гены короткие).
+Для частичной CDS то, чего в записи нет по объявлению, не проверяется: у
+5'-частичной нет старт-кодона, у 3'-частичной — стопа и кратности трём. Это
+отмечается в `loci.tsv` (столбцы `frame`, `partial`), а не выдаётся за проверку. -/
 def cdsIntegrity (g : Genome) (l : Locus) : CdsIntegrity :=
-  let s := l.seq g
-  let p := translate l.table s
-  { lengthMod3 := s.length % 3 == 0
-    startOk := match s with
+  let s := l.cds g
+  let p := l.protein g
+  { lengthMod3 := l.partial3 || s.length % 3 == 0
+    startOk := !l.init || match s with
       | a :: b :: c :: _ => l.table.isStart a b c
       | _ => false
-    stopOk := p.getLast? == some .Ter
+    stopOk := l.partial3 || p.getLast? == some .Ter
     internalStops :=
       ((List.range (p.length - 1)).filter (fun i => p.getD i .Xaa == .Ter)).map (· + 1)
     hasN := s.contains .N }
@@ -159,6 +168,19 @@ theorem expectedPhases_spec : ∀ (acc : Nat) (lens : List Nat) (i : Nat) (φ : 
       simp only [List.take_succ_cons, List.sum_cons]
       omega
 
+/-- Ожидаемые фазы, когда фаза первого экзона объявлена (`φ0`): у 5'-частичной
+CDS первый экзон начинается внутри кодона. При `φ0 = 0` — то же, что `expectedPhases`. -/
+def expectedPhasesFrom (φ0 : Nat) (lens : List Nat) : List Nat :=
+  expectedPhases.go ((3 - φ0 % 3) % 3) lens
+
+theorem expectedPhasesFrom_zero (lens : List Nat) : expectedPhasesFrom 0 lens = expectedPhases lens := rfl
+
+/-- Первая ожидаемая фаза — объявленная; проверяются остальные (`expectedPhases_spec`). -/
+theorem expectedPhasesFrom_head (φ0 n : Nat) (rest : List Nat) (h : φ0 < 3) :
+    (expectedPhasesFrom φ0 (n :: rest)).head? = some φ0 := by
+  simp only [expectedPhasesFrom, expectedPhases.go, List.head?_cons, Option.some.injEq]
+  omega
+
 /-! ### 5. Эталонные основания по координате генома
 
 Для каталогов, которые называют позицию в геноме напрямую, без координат гена:
@@ -175,5 +197,67 @@ def checkGenomeBases (g : Genome) (pos : Nat) (bs : List Nuc) : Bool :=
 theorem checkGenomeBases_iff (g : Genome) (pos : Nat) (bs : List Nuc) :
     checkGenomeBases g pos bs = true ↔ GenomeBases g pos bs := by
   simp [checkGenomeBases, GenomeBases, VcfRefMatches]
+
+/-! ### 6. Трансляция, объявленная аннотацией (`/translation=`)
+
+Независимая сверка рамки: если `codon_start`, цепь, экзоны или таблица кода
+разобраны неверно, белок не совпадёт с тем, что записал сам источник. -/
+
+/-- Белок без завершающего стопа — так NCBI записывает `/translation`. -/
+def dropTerminalStop (p : List AA) : List AA :=
+  if p.getLast? = some .Ter then p.dropLast else p
+
+/-- Остаток по неполному последнему кодону 3'-частичной CDS. NCBI транслирует его,
+когда двух оснований хватает: все четыре достройки кодона дают один остаток
+(`CC?` — всегда Pro). Одно основание или неоднозначная пара — остатка нет. -/
+def tailResidue (g : Genome) (l : Locus) : Option AA :=
+  let s := l.cds g
+  if l.partial3 ∧ s.length % 3 = 2 then
+    match s.drop (s.length - 2) with
+    | [a, b] =>
+      let r := l.table.trans a b .A
+      if [Nuc.C, .G, .T].all (fun c => l.table.trans a b c == r) then some r else none
+    | _ => none
+  else none
+
+/-- Спецификация: белок локуса (без завершающего стопа) равен объявленному `aas`,
+либо — у 3'-частичной CDS — равен ему вместе с однозначным остатком неполного
+последнего кодона (`tailResidue`). -/
+def AnnotatedTranslation (g : Genome) (l : Locus) (aas : List AA) : Prop :=
+  dropTerminalStop (l.protein g) = aas ∨ (∃ x, tailResidue g l = some x ∧ l.protein g ++ [x] = aas)
+
+def checkAnnotatedTranslation (g : Genome) (l : Locus) (aas : List AA) : Bool :=
+  decide (dropTerminalStop (l.protein g) = aas) ||
+    match tailResidue g l with
+    | some x => decide (l.protein g ++ [x] = aas)
+    | none => false
+
+theorem checkAnnotatedTranslation_iff (g : Genome) (l : Locus) (aas : List AA) :
+    checkAnnotatedTranslation g l aas = true ↔ AnnotatedTranslation g l aas := by
+  unfold checkAnnotatedTranslation AnnotatedTranslation
+  cases ht : tailResidue g l with
+  | none => simp
+  | some x => simp
+
+/-- Совпадение с объявленной трансляцией переносится на каждый остаток из полных
+кодонов: ok по `/translation` значит, что любой такой остаток (кроме завершающего
+стопа) совпадает с белком, который записал источник. -/
+theorem annotated_residue (g : Genome) (l : Locus) (aas : List AA) (k : Nat)
+    (h : AnnotatedTranslation g l aas) (hk : k < (dropTerminalStop (l.protein g)).length) :
+    l.residueAt g k = aas[k]? := by
+  rw [Locus.residueAt_eq]
+  rcases h with h | ⟨x, _, h⟩
+  · rw [← h]
+    unfold dropTerminalStop at hk ⊢
+    split
+    · rename_i hs
+      rw [if_pos hs] at hk
+      rw [List.getElem?_dropLast, if_pos (by simpa using hk)]
+    · rfl
+  · rw [← h, List.getElem?_append_left]
+    unfold dropTerminalStop at hk
+    split at hk
+    · simp at hk; omega
+    · exact hk
 
 end RefCheck

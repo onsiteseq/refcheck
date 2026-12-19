@@ -1,10 +1,11 @@
 import RefCheck.Run
+import RefCheck.Identity
 
 set_option linter.deprecated false
 
 open RefCheck
 
-def version : String := "0.3.1"
+def version : String := "0.4.0-dev0"
 
 def usage : String :=
 "refcheck " ++ version ++ " — проверка каталогов мутаций против референса (ядро доказано в Lean 4)
@@ -19,6 +20,14 @@ def usage : String :=
                --match-product: если имени нет в /gene= и /locus_tag, искать его среди
                /product=. Имя продукта — не имя гена, поэтому по умолчанию выключено,
                а при совпадении находка помечается reason=matched_by_product.
+
+  refcheck identity --fingerprints fp.tsv --counts counts.tsv --claim LINEAGE [--sample NAME]
+               --min-depth N --min-support-pct P --max-support-pct Q --min-defining K
+               --max-discordant D --max-ambiguous M --out DIR
+               fp.tsv: fingerprint, marker, contig, position, base, role (defining|background)
+               counts.tsv: contig, position, A, C, G, T — прочтения по основаниям
+               Порогов по умолчанию нет. Выход: findings.tsv, fingerprints.tsv, summary.json;
+               код 0 — MATCH, 1 — MISMATCH, 3 — INCOMPLETE.
 
 Выход: DIR/findings.tsv, DIR/loci.tsv, DIR/summary.json.
 Колонка reason отличает «гена нет в аннотации» от «в аннотации нет /gene=»
@@ -71,6 +80,36 @@ def writeOutputs (out : String) (mode : String) (inputs : List (String × String
   for (k, s, n) in countBy findings do IO.println s!"  {k}\t{s}\t{n}"
   return if verdict == "PASS" then 0 else if verdict == "MISMATCH" then 1 else 3
 
+/-! ### Контиги: позиция имеет смысл только вместе с именем последовательности -/
+
+/-- Контиги FASTA по имени; повтор имени — ошибка входа (иначе неясно, с чем сверять). -/
+def contigIndex (contigs : List Contig) : IO (Std.HashMap String Contig) := do
+  let mut m : Std.HashMap String Contig := {}
+  for c in contigs do
+    if m.contains c.name then throw (IO.userError s!"FASTA: имя контига {c.name} повторяется")
+    m := m.insert c.name c
+  return m
+
+def someNames (contigs : List Contig) : String :=
+  ", ".intercalate ((contigs.take 3).map (·.name)) ++ (if contigs.length > 3 then ", …" else "")
+
+/-- Контиг, к которому относится запись GenBank. Один контиг — он (длина сверяется
+отдельно, как в 0.3.1); несколько — только по совпадению имени с `LOCUS` или `VERSION`,
+иначе ошибка входа: первый контиг молча не берётся. Файл из нескольких записей GenBank
+не поддерживается — читалась бы только первая. -/
+def contigForGenBank (contigs : List Contig) (gbText gbPath : String) : IO Contig := do
+  let (nRec, names) := genBankNames gbText
+  if nRec > 1 then
+    throw (IO.userError s!"{gbPath}: записей GenBank в файле — {nRec}; поддерживается одна запись на файл")
+  match contigs with
+  | [] => throw (IO.userError "пустой FASTA")
+  | [c] => return c
+  | cs =>
+    match cs.filter (fun c => names.contains c.name) with
+    | [c] => return c
+    | [] => throw (IO.userError s!"в FASTA несколько контигов ({cs.length}: {someNames cs}), и ни один не назван как запись GenBank ({", ".intercalate names}): с каким сверять аннотацию, не определено")
+    | _ => throw (IO.userError s!"запись GenBank ({", ".intercalate names}) совпадает по имени с несколькими контигами FASTA")
+
 /-! ### Режим who: каталог ВОЗ 2023 против H37Rv -/
 
 def runWho (args : List String) : IO UInt32 := do
@@ -81,9 +120,11 @@ def runWho (args : List String) : IO UInt32 := do
   let tableId := ((getArg args "--table").bind String.toNat?).getD 11
   let some table := tableById? tableId | throw (IO.userError s!"нет таблицы кода {tableId}")
   let contigs := parseFasta (← readMaybeGz fastaP)
-  let some contig := contigs.head? | throw (IO.userError "пустой FASTA")
+  let _ ← contigIndex contigs
+  let gbText ← IO.FS.readFile gbkP
+  let contig ← contigForGenBank contigs gbText gbkP
   let g := contig.genome
-  let (gbLen, feats) := parseGenBank (← IO.FS.readFile gbkP)
+  let (gbLen, feats) := parseGenBank gbText
   if gbLen != contig.len then
     throw (IO.userError s!"длина GenBank {gbLen} ≠ длине FASTA {contig.len}")
   -- имя гена/локус-тег → (Locus, кодирующий?)
@@ -91,7 +132,10 @@ def runWho (args : List String) : IO UInt32 := do
   for f in feats.reverse do   -- первый в файле побеждает
     let tbl := (f.translTable.bind tableById?).getD table
     let circ := if args.contains "--circular" then some contig.len else none
-    let mkL (n : String) : Locus := { name := n, segs := f.segs, strand := f.strand, table := tbl, circLen := circ }
+    let mkL (n : String) : Locus :=
+      { name := n, segs := f.segs, strand := f.strand, table := tbl, circLen := circ,
+        frame := f.frame, partial5 := f.partial5, partial3 := f.partial3,
+        annotated := if f.translExcept then none else f.translation }
     let isCds := f.kind == "CDS"
     for n in [f.gene, f.locusTag] do
       if n != "" then
@@ -130,6 +174,9 @@ def runWho (args : List String) : IO UInt32 := do
       let (f, row) := integrityFinding "locus" g l
       findings := findings.push f
       lociRows := lociRows.push row
+      -- рамку частичной CDS сверяем с трансляцией, которую объявил сам источник
+      if l.isPartial then
+        if let some tf := translationFinding "locus" g l then findings := findings.push tf
   -- VCF
   let mut vcfFindings : Array Finding := #[]
   let mut nVcf := 0
@@ -182,15 +229,22 @@ def runMarkers (args : List String) : IO UInt32 := do
     let tid := ((lt.find? (fun (k, _) => k == name || k == first.seqid)).map (·.2)).getD defTable
     let some tbl := tableById? tid | throw (IO.userError s!"нет таблицы кода {tid}")
     let sorted := parts.toArray.qsort (fun a b => a.start < b.start) |>.toList
+    -- рамка частичной CDS — фаза первого CDS в порядке кодирования; концы — start_range/end_range
+    let codingOrder := if first.strand == .plus then sorted else sorted.reverse
+    let frame := (codingOrder.head?.map (·.phase)).getD 0
+    let lowOpen := (sorted.head?.map (·.lowOpen)).getD false
+    let highOpen := (sorted.getLast?.map (·.highOpen)).getD false
+    let (p5, p3) := if first.strand == .plus then (lowOpen, highOpen) else (highOpen, lowOpen)
     let l : Locus := { name, segs := sorted.map (fun c => ⟨c.start, c.stop - c.start + 1⟩),
-                       strand := first.strand, table := tbl }
+                       strand := first.strand, table := tbl,
+                       frame, partial5 := p5 || frame != 0, partial3 := p3 }
     let g := contig.genome
     let (f, row) := integrityFinding "locus" g l
     findings := findings.push f
     lociRows := lociRows.push row
     -- фазы GFF в порядке кодирования
     let coding := if l.strand == .plus then sorted else sorted.reverse
-    let want := expectedPhases (coding.map (fun c => c.stop - c.start + 1))
+    let want := expectedPhasesFrom l.frame (coding.map (fun c => c.stop - c.start + 1))
     let got := coding.map (·.phase)
     findings := findings.push { source := "locus", item := name, gene := name, kind := "gff_phase", status := if want == got then .ok else .mismatch, expected := toString want, observed := toString got }
     loci := loci.push (first.seqid, l, g)
@@ -223,8 +277,14 @@ def runGenome (args : List String) : IO UInt32 := do
   let tableId := ((getArg args "--table").bind String.toNat?).getD 11
   let some table := tableById? tableId | throw (IO.userError s!"нет таблицы кода {tableId}")
   let contigs := parseFasta (← readMaybeGz fastaP)
+  let byName ← contigIndex contigs
   let some contig := contigs.head? | throw (IO.userError "пустой FASTA")
-  let g := contig.genome
+  let (hdr, rows) := readTsv (← readMaybeGz claimsP)
+  -- Позиция без имени контига однозначна только при одном контиге. При нескольких
+  -- (хромосома + плазмиды) утверждение обязано назвать свой контиг.
+  let hasContigCol := hdr.contains "contig"
+  if contigs.length > 1 && !hasContigCol then
+    throw (IO.userError s!"в FASTA несколько контигов ({contigs.length}: {someNames contigs}); в утверждениях нужен столбец contig — иначе позиция одного контига сверялась бы с другим")
   -- аннотация нужна только для утверждений об остатке белка
   let gbkP := getArg args "--genbank"
   let mut idx : Std.HashMap String Locus := {}
@@ -234,29 +294,57 @@ def runGenome (args : List String) : IO UInt32 := do
   let mut nFeats := 0
   let mut nNamed := 0
   let matchProduct := args.contains "--match-product"
+  -- контиг, к которому относится аннотация (при одном контиге — он)
+  let mut annContig := contig
   if let some gp := gbkP then
-    let (gbLen, feats) := parseGenBank (← IO.FS.readFile gp)
-    if gbLen != contig.len then
-      throw (IO.userError s!"длина GenBank {gbLen} ≠ длине FASTA {contig.len}")
+    let gbText ← IO.FS.readFile gp
+    annContig ← contigForGenBank contigs gbText gp
+    let (gbLen, feats) := parseGenBank gbText
+    if gbLen != annContig.len then
+      throw (IO.userError s!"длина GenBank {gbLen} ≠ длине FASTA {annContig.len} ({annContig.name})")
     nFeats := feats.length
-    let circ := if args.contains "--circular" then some contig.len else none
+    let circ := if args.contains "--circular" then some annContig.len else none
     for f in feats.reverse do
       if f.kind == "CDS" then
         let tbl := (f.translTable.bind tableById?).getD table
         let mkL (n : String) : Locus :=
-          { name := n, segs := f.segs, strand := f.strand, table := tbl, circLen := circ }
+          { name := n, segs := f.segs, strand := f.strand, table := tbl, circLen := circ,
+            frame := f.frame, partial5 := f.partial5, partial3 := f.partial3,
+            annotated := if f.translExcept then none else f.translation }
         for n in [f.gene, f.locusTag] do
           if n != "" then
             idx := idx.insert n (mkL n)
         if f.gene != "" || f.locusTag != "" then nNamed := nNamed + 1
         if f.product != "" then
           productIdx := productIdx.insert f.product (mkL f.product)
-  let (hdr, rows) := readTsv (← readMaybeGz claimsP)
+  let genomes : Std.HashMap String Genome := contigs.foldl (fun m c => m.insert c.name c.genome) {}
   let mut findings : Array Finding := #[]
+  -- частичные CDS, по которым есть утверждения об остатках: их рамку сверяем с /translation
+  let mut partialLoci : Array Locus := #[]
   for r in rows do
     let gene := column hdr r "gene"
     let itemCol := column hdr r "item"
     let item := if itemCol == "" then column hdr r "position" else itemCol
+    -- какой контиг: названный в строке, либо единственный
+    let named := (column hdr r "contig").trimAscii.toString
+    let target : Option String :=
+      if named != "" then some named else if contigs.length == 1 then some contig.name else none
+    match target with
+    | none =>
+      let f : Finding :=
+        { source := "claim", item, gene, kind := "contig", status := .unsupported,
+          note := "контиг не назван, а в FASTA их несколько", reason := "contig_not_declared" }
+      findings := findings.push f
+    | some cname =>
+    match genomes.get? cname with
+    | none =>
+      let f : Finding :=
+        { source := "claim", item, gene, kind := "contig", status := .notFound,
+          expected := cname, note := s!"контига {cname} нет в FASTA ({someNames contigs})",
+          reason := "contig_absent_from_fasta" }
+      findings := findings.push f
+    | some g =>
+    let onAnnotated := cname == annContig.name
     match (column hdr r "position").toNat? with
     | none => findings := findings.push { source := "claim", item, gene, kind := "position", status := .unsupported, observed := column hdr r "position", note := "позиция не разобрана" }
     | some pos =>
@@ -265,6 +353,7 @@ def runGenome (args : List String) : IO UInt32 := do
       -- различимы машинно, а не только по тексту заметки.
       let lookup : GeneMatch :=
         if gene == "" then {}
+        else if gbkP.isSome && !onAnnotated then { reason := "annotation_not_for_contig" }
         else match idx.get? gene with
         | some l => { locus? := some l }
         | none =>
@@ -279,12 +368,174 @@ def runGenome (args : List String) : IO UInt32 := do
           (nucsOfString (column hdr r "alt")) codon (column hdr r "residue")
           (column hdr r "note") do
         findings := findings.push f
+      if let some l := lookup.locus? then
+        if codon != 0 && column hdr r "residue" != "" && l.isPartial &&
+            !(partialLoci.any (·.name == l.name)) then
+          partialLoci := partialLoci.push l
+  for l in partialLoci do
+    if let some tf := translationFinding "locus" annContig.genome l then findings := findings.push tf
   writeOutputs out "genome" [("fasta", fastaP), ("genbank", gbkP.getD ""), ("claims", claimsP),
       ("circular", toString (args.contains "--circular")),
       ("match_product", toString matchProduct)]
     findings.toList findings.toList []
     [("n_claims", toString rows.length), ("n_genbank_features", toString nFeats),
-     ("n_named_cds", toString nNamed), ("genome_length", toString contig.len)]
+     ("n_named_cds", toString nNamed), ("genome_length", toString contig.len),
+     ("n_contigs", toString contigs.length)]
+
+/-! ### Режим identity: «образец S — это линия L» по отпечатку линии -/
+
+def identityVerified : List (String × String) :=
+  [("RefCheck.Identity.classify_concordant_iff",
+      "маркер совпал ⇔ покрыт и доля ожидаемого основания не ниже объявленной"),
+   ("RefCheck.Identity.classify_discordant_iff",
+      "маркер расходится ⇔ покрыт и доля ожидаемого основания не выше объявленной"),
+   ("RefCheck.Identity.classify_ambiguous_iff", "маркер смешан ⇔ покрыт и доля между порогами"),
+   ("RefCheck.Identity.classify_uncovered_iff", "маркер не покрыт ⇔ нет прочтений или глубина ниже объявленной"),
+   ("RefCheck.Identity.tally_partition", "каждый маркер попадает ровно в один класс"),
+   ("RefCheck.Identity.verdict_mismatch_iff", "MISMATCH ⇔ расхождений больше объявленного допуска"),
+   ("RefCheck.Identity.verdict_match_iff",
+      "MATCH ⇔ расхождения и смеси в допуске и совпало не меньше max(1, min_defining) определяющих маркеров"),
+   ("RefCheck.Identity.verdict_match_has_defining_evidence",
+      "MATCH всегда опирается хотя бы на один покрытый и совпавший определяющий маркер"),
+   ("RefCheck.Identity.verdict_empty", "пустой отпечаток — INCOMPLETE"),
+   ("RefCheck.Identity.uncovered_never_discordant", "непокрытый маркер не бывает расхождением: «не видно» ≠ «нет»")]
+
+def identityTrustedBase : String :=
+  "Доказано: классификация маркера и вердикт по счётчикам (RefCheck.Identity). Не доказано " ++
+  "(доверенная база): счётчики оснований (выравнивание и pileup делает внешний адаптер), " ++
+  "правильность и происхождение отпечатка линии, разбор TSV, ядро и компилятор Lean. " ++
+  "MATCH означает согласие данных с объявленным отпечатком при объявленном правиле, " ++
+  "а не доказательство происхождения образца."
+
+def strictNuc (s : String) : Option Nuc :=
+  match s.trimAscii.toString with
+  | "A" => some .A | "C" => some .C | "G" => some .G | "T" => some .T | _ => none
+
+structure FpMarker where
+  marker : String
+  contig : String
+  position : Nat
+  base : Nuc
+  defining : Bool
+
+def runIdentity (args : List String) : IO UInt32 := do
+  let fpP ← require args "--fingerprints"
+  let cntP ← require args "--counts"
+  let claim ← require args "--claim"
+  let out ← require args "--out"
+  let sample := (getArg args "--sample").getD ""
+  let num (k : String) : IO Nat := do
+    match (← require args k).toNat? with
+    | some n => pure n
+    | none => throw (IO.userError s!"{k}: нужно целое неотрицательное число")
+  -- Порог не подставляется по умолчанию: каждое значение объявляет тот, кто проверяет.
+  let rule : Identity.Rule :=
+    { minDepth := ← num "--min-depth", minSupportPct := ← num "--min-support-pct",
+      maxSupportPct := ← num "--max-support-pct", minDefining := ← num "--min-defining",
+      maxDiscordant := ← num "--max-discordant", maxAmbiguous := ← num "--max-ambiguous" }
+  unless rule.valid do
+    throw (IO.userError "нужно --max-support-pct < --min-support-pct ≤ 100")
+  -- счётчики оснований
+  let (ch, crows) := readTsv (← readMaybeGz cntP)
+  for col in ["contig", "position", "A", "C", "G", "T"] do
+    unless ch.contains col do throw (IO.userError s!"{cntP}: нет столбца {col}")
+  let mut counts : Std.HashMap (String × Nat) Identity.Counts := {}
+  for r in crows do
+    let cell (k : String) : IO Nat := do
+      match (column ch r k).trimAscii.toString.toNat? with
+      | some n => pure n
+      | none => throw (IO.userError s!"{cntP}: {k}={column ch r k} не число")
+    let key := ((column ch r "contig").trimAscii.toString, ← cell "position")
+    if counts.contains key then
+      throw (IO.userError s!"{cntP}: позиция {key.1}:{key.2} повторяется")
+    counts := counts.insert key { a := ← cell "A", c := ← cell "C", g := ← cell "G", t := ← cell "T" }
+  -- отпечатки
+  let (fh, frows) := readTsv (← readMaybeGz fpP)
+  for col in ["fingerprint", "marker", "contig", "position", "base", "role"] do
+    unless fh.contains col do throw (IO.userError s!"{fpP}: нет столбца {col}")
+  let mut order : Array String := #[]
+  let mut byFp : Std.HashMap String (Array FpMarker) := {}
+  let mut seen : Std.HashSet (String × String × Nat) := {}
+  for r in frows do
+    let fp := (column fh r "fingerprint").trimAscii.toString
+    let contig := (column fh r "contig").trimAscii.toString
+    let some pos := (column fh r "position").trimAscii.toString.toNat?
+      | throw (IO.userError s!"{fpP}: позиция {column fh r "position"} не число")
+    let some base := strictNuc (column fh r "base")
+      | throw (IO.userError s!"{fpP}: основание {column fh r "base"} не A/C/G/T")
+    let defining ← match (column fh r "role").trimAscii.toString with
+      | "defining" => pure true
+      | "background" => pure false
+      | other => throw (IO.userError s!"{fpP}: роль {other} — нужно defining или background")
+    if seen.contains (fp, contig, pos) then
+      throw (IO.userError s!"{fpP}: в отпечатке {fp} позиция {contig}:{pos} повторяется")
+    seen := seen.insert (fp, contig, pos)
+    unless byFp.contains fp do order := order.push fp
+    byFp := byFp.insert fp ((byFp.getD fp #[]).push
+      { marker := (column fh r "marker").trimAscii.toString, contig, position := pos, base, defining })
+  let zero : Identity.Counts := { a := 0, c := 0, g := 0, t := 0 }
+  let obsOf (m : FpMarker) : Identity.Obs :=
+    { counts := counts.getD (m.contig, m.position) zero, base := m.base, defining := m.defining }
+  -- каждый отпечаток считается тем же доказанным правилом
+  let mut altRows : Array String := #[]
+  let mut alsoMatch : Array String := #[]
+  for fp in order do
+    let ms := (byFp.getD fp #[]).toList
+    let t := Identity.tally rule (ms.map obsOf)
+    let v := Identity.verdict rule (ms.map obsOf)
+    if v == .match_ && fp != claim then alsoMatch := alsoMatch.push fp
+    altRows := altRows.push ("\t".intercalate [fp, toString ms.length,
+      toString (ms.filter (·.defining)).length, toString t.definingConcordant, toString t.concordant,
+      toString t.discordant, toString t.ambiguous, toString t.uncovered, v.label])
+  IO.FS.createDirAll out
+  IO.FS.writeFile (out ++ "/fingerprints.tsv")
+    ("fingerprint\tn_markers\tn_defining\tdefining_concordant\tconcordant\tdiscordant\tambiguous\tuncovered\tverdict\n"
+      ++ String.join (altRows.toList.map (· ++ "\n")))
+  let claimed := (byFp.getD claim #[]).toList
+  let t := Identity.tally rule (claimed.map obsOf)
+  let v := Identity.verdict rule (claimed.map obsOf)
+  let mut reasons : Array String := #[]
+  if claimed.isEmpty then reasons := reasons.push "fingerprint_not_found"
+  if v == .incomplete then
+    if rule.maxAmbiguous < t.ambiguous then reasons := reasons.push "mixed_signal"
+    if t.definingConcordant < max 1 rule.minDefining then
+      reasons := reasons.push "too_few_defining_concordant"
+  let rows := claimed.map fun m =>
+    let o := obsOf m
+    let note := if counts.contains (m.contig, m.position) then "" else "no_observation"
+    "\t".intercalate [m.marker, m.contig, toString m.position, if m.defining then "defining" else "background",
+      toString m.base.toChar, toString o.counts.a, toString o.counts.c, toString o.counts.g,
+      toString o.counts.t, toString o.counts.depth, (o.call rule).label, note]
+  IO.FS.writeFile (out ++ "/findings.tsv")
+    ("marker\tcontig\tposition\trole\texpected_base\tA\tC\tG\tT\tdepth\tcall\tnote\n" ++
+      String.join (rows.map (· ++ "\n")))
+  let ruleJson := jsonObj [("min_depth", toString rule.minDepth),
+    ("min_support_pct", toString rule.minSupportPct), ("max_support_pct", toString rule.maxSupportPct),
+    ("min_defining", toString rule.minDefining), ("max_discordant", toString rule.maxDiscordant),
+    ("max_ambiguous", toString rule.maxAmbiguous)]
+  let summary := jsonObj [
+    ("tool", jsonStr "refcheck"), ("version", jsonStr version), ("mode", jsonStr "identity"),
+    ("lean", jsonStr Lean.versionString),
+    ("claim", jsonObj [("sample", jsonStr sample), ("fingerprint", jsonStr claim)]),
+    ("verdict", jsonStr v.label),
+    ("reasons", jsonArr (reasons.toList.map jsonStr)),
+    ("inputs", jsonObj [("fingerprints", jsonStr fpP), ("counts", jsonStr cntP)]),
+    ("rule", ruleJson),
+    ("tally", jsonObj [("n_markers", toString claimed.length),
+      ("n_defining", toString (claimed.filter (·.defining)).length),
+      ("defining_concordant", toString t.definingConcordant), ("concordant", toString t.concordant),
+      ("discordant", toString t.discordant), ("ambiguous", toString t.ambiguous),
+      ("uncovered", toString t.uncovered)]),
+    ("n_fingerprints", toString order.size),
+    ("also_match", jsonArr (alsoMatch.toList.map jsonStr)),
+    ("verified_properties", jsonArr (identityVerified.map fun (n, d) =>
+        jsonObj [("theorem", jsonStr n), ("meaning", jsonStr d)])),
+    ("trusted_base", jsonStr identityTrustedBase)]
+  IO.FS.writeFile (out ++ "/summary.json") (summary ++ "\n")
+  IO.println s!"identity {sample} = {claim}: {v.label}, defining_concordant {t.definingConcordant}, concordant {t.concordant}, discordant {t.discordant}, ambiguous {t.ambiguous}, uncovered {t.uncovered}"
+  unless reasons.isEmpty do IO.println s!"  reasons: {", ".intercalate reasons.toList}"
+  unless alsoMatch.isEmpty do IO.println s!"  also_match: {", ".intercalate alsoMatch.toList}"
+  return match v with | .match_ => 0 | .mismatch => 1 | .incomplete => 3
 
 def main (args : List String) : IO UInt32 := do
   try
@@ -292,6 +543,7 @@ def main (args : List String) : IO UInt32 := do
     | "who" :: rest => runWho rest
     | "markers" :: rest => runMarkers rest
     | "genome" :: rest => runGenome rest
+    | "identity" :: rest => runIdentity rest
     | _ => IO.println usage; return 2
   catch e =>
     IO.eprintln s!"ошибка: {e}"

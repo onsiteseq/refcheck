@@ -167,16 +167,38 @@ structure Feature where
   segs : List Segment := []
   strand : Strand := .plus
   isPartial : Bool := false
+  /-- 5'-конец CDS не определён: `<` у начала на «+», `>` у конца на «−». -/
+  partial5 : Bool := false
+  /-- 3'-конец CDS не определён: `>` на «+», `<` на «−». -/
+  partial3 : Bool := false
+  /-- `/codon_start=` как записано (1, 2 или 3; иначе — неверная запись). -/
+  codonStart : Option Nat := none
+  /-- `/translation=`, склеенная из всех строк. -/
+  translation : Option String := none
+  /-- аннотация объявляет исключение трансляции (`/transl_except`, `/exception`,
+  `/ribosomal_slippage`): объявленный белок не выводится из рамки и таблицы. -/
+  translExcept : Bool := false
   pseudo : Bool := false
   translTable : Option Nat := none
   rawLoc : String := ""
   deriving Inhabited
 
+/-- Рамка по `/codon_start`: 1 → 0, 2 → 1, 3 → 2. Нет квалификатора — 0. Любое
+другое значение — 3: такая рамка недопустима, и проверки остатков по ней
+выдаются как unsupported, а не угадываются. -/
+def Feature.frame (f : Feature) : Nat :=
+  match f.codonStart with
+  | none => 0 | some 1 => 0 | some 2 => 1 | some 3 => 2 | some _ => 3
+
 def dropChars (bad : Char → Bool) (s : String) : String := String.ofList (s.toList.filter (! bad ·))
 
-def parseLocation (loc : String) : Option (List Segment × Strand × Bool) :=
+/-- Разбор локации GenBank: сегменты по возрастанию, цепь и частичность концов
+(5', 3') в направлении гена. `<` в GenBank ставится только у нижней координаты,
+`>` — только у верхней; у гена на «−» 5'-конец — верхняя координата. -/
+def parseLocation (loc : String) : Option (List Segment × Strand × Bool × Bool) :=
   let minus := (loc.splitOn "complement").length > 1
-  let isPartial := loc.contains '<' || loc.contains '>'
+  let lowOpen := loc.contains '<'
+  let highOpen := loc.contains '>'
   let core := ((loc.replace "complement" "").replace "join" "").replace "order" ""
   let core := dropChars (fun c => c == '(' || c == ')' || c == '<' || c == '>' || c == ' ') core
   let parts := core.splitOn ","
@@ -190,17 +212,34 @@ def parseLocation (loc : String) : Option (List Segment × Strand × Bool) :=
   if segs.length != parts.length || segs.isEmpty then none
   else
     let sorted := segs.toArray.qsort (fun s t => s.start < t.start) |>.toList
-    some (sorted, if minus then .minus else .plus, isPartial)
+    if minus then some (sorted, .minus, highOpen, lowOpen)
+    else some (sorted, .plus, lowOpen, highOpen)
 
 def qualValue (line : String) (key : String) : Option String :=
   let t := line.trimAscii.toString
   let pre := "/" ++ key ++ "="
   if t.startsWith pre then some (dropChars (· == '"') (t.drop pre.length).toString) else none
 
+/-- Число записей GenBank в файле (строк `LOCUS`) и имена первой записи: имя из
+`LOCUS` и `accession.version` из `VERSION`. По ним запись привязывается к контигу
+FASTA, а не берётся «первым попавшимся». -/
+def genBankNames (text : String) : Nat × List String := Id.run do
+  let mut n := 0
+  let mut names : Array String := #[]
+  for line in text.splitOn "\n" do
+    let ws := ((line.replace "\r" "").splitOn " ").filter (· != "")
+    if line.startsWith "LOCUS" then
+      n := n + 1
+      if n == 1 then names := names.push (ws.getD 1 "")
+    else if line.startsWith "VERSION" && n == 1 then
+      names := names.push (ws.getD 1 "")
+  return (n, names.toList.filter (· != ""))
+
 def parseGenBank (text : String) : Nat × List Feature := Id.run do
   let mut feats : Array Feature := #[]
   let mut cur : Option Feature := none
   let mut inLoc := false
+  let mut inTrans := false
   let mut locusLen := 0
   for line in text.splitOn "\n" do
     if line.startsWith "LOCUS" then
@@ -219,7 +258,12 @@ def parseGenBank (text : String) : Nat × List Feature := Id.run do
         cur := none; inLoc := false
     else if let some f := cur then
       let t := String.ofList (cs.drop 21)
-      if inLoc && !t.startsWith "/" && startsWithL cs (List.replicate 21 ' ') then
+      if inTrans then
+        -- продолжение /translation="…": до закрывающей кавычки
+        let piece := dropChars (fun c => c == '"' || c == ' ' || c == '\r') t
+        cur := some { f with translation := some ((f.translation.getD "") ++ piece) }
+        if t.contains '"' then inTrans := false
+      else if inLoc && !t.startsWith "/" && startsWithL cs (List.replicate 21 ' ') then
         cur := some { f with rawLoc := f.rawLoc ++ t }
       else
         inLoc := false
@@ -231,12 +275,24 @@ def parseGenBank (text : String) : Nat × List Feature := Id.run do
           | some v => if f.product == "" then { f with product := v } else f | none => f
         let f := match qualValue line "transl_table" with
           | some v => { f with translTable := v.toNat? } | none => f
+        let f := match qualValue line "codon_start" with
+          | some v => { f with codonStart := some (v.trimAscii.toString.toNat?.getD 0) } | none => f
+        let q := line.trimAscii.toString
+        let f := if q.startsWith "/transl_except=" || q.startsWith "/exception=" ||
+            q == "/ribosomal_slippage" then { f with translExcept := true } else f
+        let tpre := "/translation=\""
+        let trest := (q.drop tpre.length).toString
+        let f := if q.startsWith tpre then
+            { f with translation := some (dropChars (fun c => c == '"' || c == ' ' || c == '\r') trest) }
+          else f
+        if q.startsWith tpre then inTrans := !trest.contains '"'
         let f := if line.trimAscii.toString == "/pseudo" then { f with pseudo := true } else f
         cur := some f
   if let some f := cur then feats := feats.push f
   let parsed := feats.toList.filterMap fun f =>
     match parseLocation f.rawLoc with
-    | some (segs, strand, p) => some { f with segs, strand, isPartial := p }
+    | some (segs, strand, p5, p3) =>
+      some { f with segs, strand, isPartial := p5 || p3, partial5 := p5, partial3 := p3 }
     | none => none
   return (locusLen, parsed)
 
@@ -262,6 +318,10 @@ structure GffCds where
   stop : Nat
   strand : Strand
   phase : Nat
+  /-- NCBI GFF3: `start_range=.,N` — нижняя координата не определена (частичная). -/
+  lowOpen : Bool := false
+  /-- `end_range=N,.` — верхняя координата не определена. -/
+  highOpen : Bool := false
 
 structure GffGene where
   seqid : String
@@ -292,7 +352,9 @@ def parseGff (text : String) : List GffGene × List GffCds := Id.run do
       cds := cds.push
         { seqid := f.getD 0 "", parent := (gffAttr attrs "Parent").getD "",
           start := (f.getD 3 "0").toNat?.getD 0, stop := (f.getD 4 "0").toNat?.getD 0,
-          strand, phase := (f.getD 7 "0").toNat?.getD 0 }
+          strand, phase := (f.getD 7 "0").toNat?.getD 0,
+          lowOpen := (gffAttr attrs "start_range").isSome,
+          highOpen := (gffAttr attrs "end_range").isSome }
     | _ => pure ()
   return (genes.toList, cds.toList)
 

@@ -1,0 +1,2 @@
+item	position	ref	alt	gene	codon	residue	note
+KJ654046.1	1	A		cox1	1	N	First residue of the annotated translation AIL86827.1; codon_start=2 places the first complete codon at bases 2-4

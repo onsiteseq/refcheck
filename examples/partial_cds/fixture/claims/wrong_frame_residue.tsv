@@ -1,0 +1,2 @@
+item	position	ref	alt	gene	codon	residue	note
+KJ654046.1	1	A		cox1	1	K	Negative control: Lys is what bases 1-3 encode when codon_start=2 is ignored

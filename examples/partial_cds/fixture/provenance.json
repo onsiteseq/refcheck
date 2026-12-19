@@ -14,9 +14,10 @@
     "QB299683.1.fasta": "8604ec8e9ff65edfbdbb3af4362a39434cd4e8b0b91cf0ec98959d9e34725f14",
     "QB299683.1.gb": "5f6037ee934f48963a18e1cbba23bf8d2e97482710322ca978b040ab5c0bbb3b",
     "claims/partial_base_only.tsv": "2d578bede38bc95ba04ab8180123c2e662524b113a47786097726564ebb68a45",
-    "claims/partial_protein_diagnostic.tsv": "b2fd01d9447d843d36b21febd8370642690459f241deda497dff3b736e822c8d",
+    "claims/partial_residue.tsv": "7f28eeaf37ab81ec7684d17b08261395c9b8a17bfba2aacd2ea64e4380f8e77a",
     "claims/supported.tsv": "3abc551efa7e49445c6167e9bbe0a3590828d4d839769d4eb0ebf1e79b58be94",
-    "claims/wrong_base.tsv": "d46e9963d106b56c5932693c49e6722a319a8260993c10e5dcfd9e1e062d07a2"
+    "claims/wrong_base.tsv": "d46e9963d106b56c5932693c49e6722a319a8260993c10e5dcfd9e1e062d07a2",
+    "claims/wrong_frame_residue.tsv": "9edf809848390bb8500d60fab31ce307028bb9c2fc95cb21525e5da13c8ffd89"
   },
   "not_established": [
     "Correctness of the NCBI annotation or of either annotated translation",
@@ -34,7 +35,7 @@
       "length_bases": 469,
       "molecule": "mitochondrial",
       "organism": "Plasmopara halstedii",
-      "role": "Supported case: the first annotated residue can be checked.",
+      "role": "Supported case: codon_start=1 with an open 5' end; first residue and full annotated translation.",
       "url": "https://www.ncbi.nlm.nih.gov/nuccore/QB299683.1"
     },
     {
@@ -46,7 +47,7 @@
       "length_bases": 660,
       "molecule": "mitochondrial",
       "organism": "Peronospora destructor",
-      "role": "Limitation case: the annotated translation starts at base 2, which this genome path does not apply.",
+      "role": "Partial case: codon_start=2 places the first complete codon at bases 2-4; since 0.4 the residue and the full annotated translation are checked in that frame (0.3.1 did not apply the offset).",
       "url": "https://www.ncbi.nlm.nih.gov/nuccore/KJ654046.1"
     }
   ],
@@ -57,7 +58,7 @@
   },
   "schema": "refcheck-example-provenance/1",
   "translation_table": {
-    "caveat": "Table 1 is supplied explicitly. Both residue assertions here concern the first annotated codon (GGT -> Gly; AAT -> Asn), where tables 1 and 4 agree. A complete translation of a mitochondrial CDS requires the appropriate table, which RefCheck does not infer from the organism name.",
+    "caveat": "Table 1 is supplied explicitly; neither record carries /transl_table, which in GenBank means table 1. Under table 1 both full translations agree with the records' own /translation (156 and 220 residues). That is internal consistency of each record, not a determination of the biologically correct mitochondrial code: RefCheck does not infer a code from an organism name.",
     "used": 1
   }
 }

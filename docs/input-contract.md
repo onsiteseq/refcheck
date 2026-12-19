@@ -1,4 +1,4 @@
-# RefCheck 0.3.1: input contract across organisms
+# RefCheck 0.4.0-dev0: input contract across organisms
 
 RefCheck is a **reference–catalogue consistency checker**, not an organism-specific caller.
 There is no organism switch in the core marker checks. Supply the sequence, annotation,
@@ -9,7 +9,7 @@ coordinate conventions, genetic code and explicit assertions; do not infer them 
 | Input | Command | Suitable assertions | Current boundary |
 |---|---|---|---|
 | FASTA + GFF3 + marker TSV | `refcheck markers` | Gene/codon numbering, reference and alternative codons/residues, changed-base coordinate, CDS structure/phases | The marker-position check expects one changed nucleotide; arbitrary multi-base edits/indels are not fully validated. |
-| FASTA + genome-coordinate TSV, optionally GenBank | `refcheck genome` | Expected reference bases at genomic positions; optionally named residues in annotated CDS | Single reference contig in the current CLI; no automatic assembly liftover, orthologue discovery or reference selection. A gene name is matched against `/gene=` and `/locus_tag`, and against `/product=` only with `--match-product`. |
+| FASTA + genome-coordinate TSV, optionally GenBank | `refcheck genome` | Expected reference bases at genomic positions; optionally named residues in annotated CDS | Several contigs (chromosome, plasmids) need a `contig` column naming each claim's sequence; without it a multi-contig FASTA is an input error (exit 2). A GenBank file holds one record and is bound to the FASTA contig named by its LOCUS or VERSION. No automatic assembly liftover, orthologue discovery or reference selection. A gene name is matched against `/gene=` and `/locus_tag`, and against `/product=` only with `--match-product`. |
 | Versioned protein sequences + `reference_claims.json` | `cloud/release_audit.py` with `refcheck_claims` | Expected residue at an explicit sequence-1-based position | Does not validate the alternative allele, phenotype or origin of the supplied sequence. |
 
 `refcheck who` is an adapter-oriented path for WHO-style HGVS/VCF input, not a different biology core.
@@ -41,6 +41,42 @@ uses CDS-relative amino-acid numbering for **that reference**, not an unconverte
 For a mitochondrial locus using table 4, add an explicit override such as `--locus-table cytb=4`.
 Use only tables the checker supports. RefCheck does not discover which code is biologically
 appropriate. The [Alternaria example](../examples/alternaria/README.md) runs this very command path.
+
+## Several contigs (since 0.4.0-dev0)
+
+A position is meaningful only together with the sequence it belongs to. Before 0.4 the `genome` and
+`who` paths silently used the first FASTA record, so a plasmid position could be checked against the
+chromosome.
+
+| Situation | Result | `reason` |
+|---|---|---|
+| One contig, no `contig` column | as in 0.3.1 | — |
+| Several contigs, no `contig` column | input error, exit 2 | — |
+| `contig` names a sequence absent from the FASTA | `not_found` (INCOMPLETE), not a comparison with another contig | `contig_absent_from_fasta` |
+| Several contigs, empty `contig` in a row | `unsupported` | `contig_not_declared` |
+| Duplicate contig names in the FASTA | input error | — |
+| GenBank with several records | input error: only one record per file | — |
+| Several contigs and GenBank | the record is bound to the contig named by LOCUS or VERSION; if none or several match, input error | — |
+| Residue claim on a contig the GenBank record does not describe | `not_found` | `annotation_not_for_contig` |
+
+## Partial CDS and declared frames (since 0.4.0-dev0)
+
+The frame of a CDS is read, not inferred: GenBank `/codon_start=1|2|3`, or in GFF3 the phase of the
+first CDS in coding order. Open ends come from `<`/`>` in a GenBank location (in gene orientation: on
+the minus strand `>` opens the 5′ end) and from NCBI `start_range`/`end_range` attributes in GFF3.
+
+| Situation | What RefCheck does | `reason` |
+|---|---|---|
+| Residue claim on a CDS with `codon_start` 2 or 3, or a 5′-open end | checks it in the record's frame; residues are numbered from the first complete codon, as in `/translation`, not from the full-length protein | `partial_cds_numbering` |
+| `c.`/`n.` claim on a 5′-partial CDS | **unsupported**: HGVS `c.1` is the first base of the initiation codon, which such a record does not have | `partial_cds_coordinate_origin` |
+| `/codon_start` outside 1–3, GFF phase outside 0–2 | residue and marker checks **unsupported** | `invalid_codon_start` |
+| Partial CDS with a residue claim and a `/translation` | the whole protein in that frame is compared with `/translation` (`annotated_translation`); a 3′ tail of two bases counts only if all four completions give one residue, as NCBI translates it | — |
+| `/transl_except`, `/exception`, `/ribosomal_slippage` | `/translation` is not compared: that protein does not follow from frame and table | — |
+| 5′-partial CDS integrity | start codon not checked; 3′-partial: stop and length modulo 3 not checked. `loci.tsv` carries `frame` and `partial` so this is visible | — |
+
+For a complete CDS (frame 0, both ends closed) the protein is unchanged from 0.3.1; this is proved
+(`Locus.protein_complete`). The generic CLI still reports PASS when some findings are unsupported
+(see below); the packaged wrapper's scoped verdict does not.
 
 ## Interpretation is scoped
 

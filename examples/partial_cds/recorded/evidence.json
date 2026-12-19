@@ -1,5 +1,55 @@
 {
   "cases": {
+    "altered_codon_start_control": {
+      "accession": "KJ654046.1",
+      "checks_mismatch": 2,
+      "checks_not_found": 0,
+      "checks_ok": 1,
+      "checks_unsupported": 0,
+      "claims_file": "partial_residue.tsv",
+      "command": [
+        "refcheck",
+        "genome",
+        "--fasta",
+        "cases/altered_codon_start_control/KJ654046.1.fasta",
+        "--genbank",
+        "cases/altered_codon_start_control/KJ654046.1.gb",
+        "--claims",
+        "cases/altered_codon_start_control/partial_residue.tsv",
+        "--table",
+        "1",
+        "--out",
+        "reports/altered_codon_start_control"
+      ],
+      "exit_code": 1,
+      "injected_edit": [
+        "/codon_start=2",
+        "/codon_start=1"
+      ],
+      "inputs_sha256": {
+        "KJ654046.1.fasta": "463d0ba4d127c2a65851b9956f819166fe51ba9448eaeaac7f1e55bba1ffb7c3",
+        "KJ654046.1.gb": "45d257fefc4efed3f9af520a8bbab12d21d0533f387f230d358e22415cabbb8f",
+        "partial_residue.tsv": "7f28eeaf37ab81ec7684d17b08261395c9b8a17bfba2aacd2ea64e4380f8e77a"
+      },
+      "mismatch_causes": [
+        [
+          "ref_residue",
+          "Asn1",
+          "Lys1"
+        ],
+        [
+          "annotated_translation",
+          "220 aa",
+          "220 aa; остаток 1: в /translation Asn, в трансляции Lys"
+        ]
+      ],
+      "reports_sha256": {
+        "findings.tsv": "02dbde259fe69a2ccc239983aaf5ff3db4bcf16364f7394e471a3f82270095ba",
+        "loci.tsv": "51edb8b857014750f6380acd99071df1b2ed6c3b44e12c14bddb9c88d82ec42c",
+        "summary.json": "88fd9c080576da3b2e45c5609ba374137e24388f5ede3c55f3669a8d3a68e9b6"
+      },
+      "verdict": "MISMATCH"
+    },
     "partial_base_only": {
       "accession": "KJ654046.1",
       "checks_mismatch": 0,
@@ -22,63 +72,61 @@
         "reports/partial_base_only"
       ],
       "exit_code": 0,
+      "injected_edit": null,
       "inputs_sha256": {
         "KJ654046.1.fasta": "463d0ba4d127c2a65851b9956f819166fe51ba9448eaeaac7f1e55bba1ffb7c3",
         "KJ654046.1.gb": "d8a1188ed1b549c058728b0612a3a72dd6153bb1ca637d91f2e235a8d2c92b1a",
         "partial_base_only.tsv": "2d578bede38bc95ba04ab8180123c2e662524b113a47786097726564ebb68a45"
       },
-      "mismatch_cause": null,
+      "mismatch_causes": [],
       "reports_sha256": {
         "findings.tsv": "7381e9641794eb7a553b633ba23c09399556919be19849f20dacbcb96ef4c2be",
-        "loci.tsv": "e76c730f9490bdc8f09fe2aeed0df55f0668747ebb7d104757c18dc05de87b64",
-        "summary.json": "e8432f49ca2a5351d496b12cc997177a8c1044547980a0814155ca8c2a07154b"
+        "loci.tsv": "51edb8b857014750f6380acd99071df1b2ed6c3b44e12c14bddb9c88d82ec42c",
+        "summary.json": "bbb018a166a16564554672745770eacd9275d34d00751f78b01f3bf52a8fa139"
       },
       "verdict": "PASS"
     },
-    "partial_protein_diagnostic": {
+    "partial_residue_in_frame": {
       "accession": "KJ654046.1",
-      "checks_mismatch": 1,
+      "checks_mismatch": 0,
       "checks_not_found": 0,
-      "checks_ok": 1,
+      "checks_ok": 3,
       "checks_unsupported": 0,
-      "claims_file": "partial_protein_diagnostic.tsv",
+      "claims_file": "partial_residue.tsv",
       "command": [
         "refcheck",
         "genome",
         "--fasta",
-        "cases/partial_protein_diagnostic/KJ654046.1.fasta",
+        "cases/partial_residue_in_frame/KJ654046.1.fasta",
         "--genbank",
-        "cases/partial_protein_diagnostic/KJ654046.1.gb",
+        "cases/partial_residue_in_frame/KJ654046.1.gb",
         "--claims",
-        "cases/partial_protein_diagnostic/partial_protein_diagnostic.tsv",
+        "cases/partial_residue_in_frame/partial_residue.tsv",
         "--table",
         "1",
         "--out",
-        "reports/partial_protein_diagnostic"
+        "reports/partial_residue_in_frame"
       ],
-      "exit_code": 1,
+      "exit_code": 0,
+      "injected_edit": null,
       "inputs_sha256": {
         "KJ654046.1.fasta": "463d0ba4d127c2a65851b9956f819166fe51ba9448eaeaac7f1e55bba1ffb7c3",
         "KJ654046.1.gb": "d8a1188ed1b549c058728b0612a3a72dd6153bb1ca637d91f2e235a8d2c92b1a",
-        "partial_protein_diagnostic.tsv": "b2fd01d9447d843d36b21febd8370642690459f241deda497dff3b736e822c8d"
+        "partial_residue.tsv": "7f28eeaf37ab81ec7684d17b08261395c9b8a17bfba2aacd2ea64e4380f8e77a"
       },
-      "mismatch_cause": [
-        "ref_residue",
-        "Asn1",
-        "Lys1"
-      ],
+      "mismatch_causes": [],
       "reports_sha256": {
-        "findings.tsv": "c6b50562e7d425c37e8692f9f86ba5eebc94c57120f50ac7ea36d3116947f279",
-        "loci.tsv": "e76c730f9490bdc8f09fe2aeed0df55f0668747ebb7d104757c18dc05de87b64",
-        "summary.json": "b1a57330338978aa3e1758bcaa471a716862d87a5c56a19a33103497876960cf"
+        "findings.tsv": "e8899547df1ca5cab40b0d20533782ac3c0805e5ac4a4910b8687fb29389d704",
+        "loci.tsv": "51edb8b857014750f6380acd99071df1b2ed6c3b44e12c14bddb9c88d82ec42c",
+        "summary.json": "5fa8cfc6250a8496cc22c657eae5cf154117e7681269a65baf377fde0c516df5"
       },
-      "verdict": "MISMATCH"
+      "verdict": "PASS"
     },
     "supported_residue": {
       "accession": "QB299683.1",
       "checks_mismatch": 0,
       "checks_not_found": 0,
-      "checks_ok": 2,
+      "checks_ok": 3,
       "checks_unsupported": 0,
       "claims_file": "supported.tsv",
       "command": [
@@ -96,16 +144,17 @@
         "reports/supported_residue"
       ],
       "exit_code": 0,
+      "injected_edit": null,
       "inputs_sha256": {
         "QB299683.1.fasta": "8604ec8e9ff65edfbdbb3af4362a39434cd4e8b0b91cf0ec98959d9e34725f14",
         "QB299683.1.gb": "5f6037ee934f48963a18e1cbba23bf8d2e97482710322ca978b040ab5c0bbb3b",
         "supported.tsv": "3abc551efa7e49445c6167e9bbe0a3590828d4d839769d4eb0ebf1e79b58be94"
       },
-      "mismatch_cause": null,
+      "mismatch_causes": [],
       "reports_sha256": {
-        "findings.tsv": "1b6f9d75bd399144e11cdc806e3e02bf6bf89e439ccd93fc4ea5fba20a7e0511",
-        "loci.tsv": "e76c730f9490bdc8f09fe2aeed0df55f0668747ebb7d104757c18dc05de87b64",
-        "summary.json": "cef1d499c2fcf9b846d237a2e96e56293b7268adf5316e58493983de4f44caa5"
+        "findings.tsv": "97d07141465fef1f4fd8021f69f31f8753208e07ab524475cb2ff87d740a6408",
+        "loci.tsv": "51edb8b857014750f6380acd99071df1b2ed6c3b44e12c14bddb9c88d82ec42c",
+        "summary.json": "1c8b673aa5e46527789357c579a2cd5acde0a8876d714155cf8f0def672ef21b"
       },
       "verdict": "PASS"
     },
@@ -131,47 +180,95 @@
         "reports/wrong_base_control"
       ],
       "exit_code": 1,
+      "injected_edit": null,
       "inputs_sha256": {
         "QB299683.1.fasta": "8604ec8e9ff65edfbdbb3af4362a39434cd4e8b0b91cf0ec98959d9e34725f14",
         "QB299683.1.gb": "5f6037ee934f48963a18e1cbba23bf8d2e97482710322ca978b040ab5c0bbb3b",
         "wrong_base.tsv": "d46e9963d106b56c5932693c49e6722a319a8260993c10e5dcfd9e1e062d07a2"
       },
-      "mismatch_cause": [
-        "genome_base",
-        "A",
-        "G"
+      "mismatch_causes": [
+        [
+          "genome_base",
+          "A",
+          "G"
+        ]
       ],
       "reports_sha256": {
         "findings.tsv": "04acfaf831b8bd3c22b859fb6bffa1943e9c093a9385cc56db2e86715793ee91",
-        "loci.tsv": "e76c730f9490bdc8f09fe2aeed0df55f0668747ebb7d104757c18dc05de87b64",
-        "summary.json": "205570c4a2a036685e8092791d6386e05d9c1a52594025bbc6280f864551f0cb"
+        "loci.tsv": "51edb8b857014750f6380acd99071df1b2ed6c3b44e12c14bddb9c88d82ec42c",
+        "summary.json": "689847a46dda5471d6f7c987d0eb88640490b37359023663d8741980617c854a"
+      },
+      "verdict": "MISMATCH"
+    },
+    "wrong_frame_control": {
+      "accession": "KJ654046.1",
+      "checks_mismatch": 1,
+      "checks_not_found": 0,
+      "checks_ok": 2,
+      "checks_unsupported": 0,
+      "claims_file": "wrong_frame_residue.tsv",
+      "command": [
+        "refcheck",
+        "genome",
+        "--fasta",
+        "cases/wrong_frame_control/KJ654046.1.fasta",
+        "--genbank",
+        "cases/wrong_frame_control/KJ654046.1.gb",
+        "--claims",
+        "cases/wrong_frame_control/wrong_frame_residue.tsv",
+        "--table",
+        "1",
+        "--out",
+        "reports/wrong_frame_control"
+      ],
+      "exit_code": 1,
+      "injected_edit": null,
+      "inputs_sha256": {
+        "KJ654046.1.fasta": "463d0ba4d127c2a65851b9956f819166fe51ba9448eaeaac7f1e55bba1ffb7c3",
+        "KJ654046.1.gb": "d8a1188ed1b549c058728b0612a3a72dd6153bb1ca637d91f2e235a8d2c92b1a",
+        "wrong_frame_residue.tsv": "9edf809848390bb8500d60fab31ce307028bb9c2fc95cb21525e5da13c8ffd89"
+      },
+      "mismatch_causes": [
+        [
+          "ref_residue",
+          "Lys1",
+          "Asn1"
+        ]
+      ],
+      "reports_sha256": {
+        "findings.tsv": "21b03f5a51782e0c2212e63d9903172cdbfcd44a389d17eb79d7870f22a9c5a6",
+        "loci.tsv": "51edb8b857014750f6380acd99071df1b2ed6c3b44e12c14bddb9c88d82ec42c",
+        "summary.json": "138515eb0c889d4ea4a761179dd0fc7e450f31ad3053fa8e1ad5144bf250e262"
       },
       "verdict": "MISMATCH"
     }
   },
-  "checker_binary_sha256": "1ded7ff58b28bb5502f259cdd9ca627862d6e13e4d65ef1d3d9b14dcccad96e6",
+  "checker_binary_sha256": "d02659a414337ca2bd60f76548045a5175e23acf275739e068c9468fe3366a6c",
   "checker_sources_sha256": {
-    "Main.lean": "049fe5d3dbb3cc9d3f57c9e10c7f3489a29a849ddfb97744924a8edfc66d448a",
+    "Main.lean": "8aa6da63c3842bbc4e8d6adc4da282eb4ede488ba487106f607c65cf919cae82",
     "RefCheck/Allele.lean": "d6fe55814d39f8738fd14c8a1c787e6cad0cacca434b06fab662acfabd42365c",
-    "RefCheck/Check.lean": "802c54008c10b71367bf6a1ff0021488d0879c540c967fa116aafd1f5ab3a1b2",
+    "RefCheck/Check.lean": "db74609f8ad34649faa86b5b316d0f829f9e545b95e6fd4261322fa236023437",
     "RefCheck/Code.lean": "0e881795e6c036fdaef9a078fa1a7f204c4cf3dd82d659ef988ab762bfca741a",
-    "RefCheck/Locus.lean": "64343e64a9079026b8a2b6744d1731d07b56ec85c61f6a5758943224d8008425",
+    "RefCheck/Identity.lean": "6cfe75d76d75737493e04f6ee5dc0d2dfbabadad4bb5afabe105c43295a3e34d",
+    "RefCheck/Locus.lean": "164407cdd092216504480946e9d713a6e920f1795c65f98e342e38bfc110e181",
     "RefCheck/Nuc.lean": "d65c92b7b0686f330f69846df10b8fe382477e4677d7ae6f25ac1e1216f83360",
-    "RefCheck/Parse.lean": "296a16ab3c450a4aca397ca71c5b2d3d5b632f53bad218a4a9217b55983db471",
+    "RefCheck/Parse.lean": "d88399579cbc717bce154f142e6ae60dc1c6f2222fe13a22f54cfafaa08e33bc",
     "RefCheck/Protein.lean": "713e4ea158a82656c7337287274490fba962f6d09d216a535c38cb97b3ade303",
     "RefCheck/Report.lean": "ba5c57b0bd5622dd919935a86cb0ec1b6a54a6ad2ff9f1ff3911885de9687bc5",
-    "RefCheck/Run.lean": "9bfb7d3d65bcfe590778d9bc8da92f0515bb4048c46f5705036cd9837efa4348",
-    "RefCheck/Tests.lean": "d16d2d4a12f9da5dc98e44a009d49810a71072d58ca10f71dd208f13dab4ead0"
+    "RefCheck/Run.lean": "170e0efb4cf02f5d8b26d117cb617e061f91afcf1ae1ef0452f386c14558ed13",
+    "RefCheck/Tests.lean": "284fe09657b6aed4cbc3e379a9f58708408c5a0e9208d2848a8890263c00693c"
   },
-  "checker_version": "0.3.1",
-  "coverage_caveat": "Four single-position assertions in two short public records. This example reproduces the limitation and the controls; it is not a benchmark and does not generalise to other catalogues or to complete annotation checking.",
+  "checker_version": "0.4.0-dev0",
+  "coverage_caveat": "Single-position assertions and two full annotated translations in two short public records. This example shows the frame handling and its controls; it is not a benchmark and does not generalise to other catalogues or to complete annotation checking.",
   "evidence_categories": {
-    "partial_base_only": "KJ654046.1 has codon_start=2; only the base is asserted, which is the handling used in the downstream packages.",
-    "partial_protein_diagnostic": "Deliberate diagnostic of a tool limitation, not an error found in NCBI and not a biological result.",
-    "supported_residue": "QB299683.1 has codon_start=1; the base and the first annotated residue both agree.",
-    "wrong_base_control": "Injected error: the expected base alone is changed, so a detected mismatch is the expected outcome."
+    "altered_codon_start_control": "Injected error: a copy of the record with /codon_start rewritten to 1; the record's own translation exposes the wrong frame.",
+    "partial_base_only": "KJ654046.1 has codon_start=2; only the base is asserted, as in the downstream packages prepared with 0.3.1.",
+    "partial_residue_in_frame": "KJ654046.1, codon_start=2 applied: Asn1 and the full 220-residue translation agree. Under 0.3.1 this case was the diagnostic that reported Lys1.",
+    "supported_residue": "QB299683.1 has codon_start=1 and an open 5' end; base, first residue and the full 156-residue translation agree.",
+    "wrong_base_control": "Injected error: the expected base alone is changed, so a detected mismatch is the expected outcome.",
+    "wrong_frame_control": "Injected error: the residue read from base 1 (Lys) is asserted, so a mismatch is the expected outcome."
   },
-  "finding": "A partial CDS with codon_start=2 or 3 shifts the annotated translation. This genome path does not apply that offset, so a residue assertion taken from the annotated translation compares in the wrong frame. The defensible handling is to keep the base assertion and exclude the residue assertion, not to restate the expected residue.",
+  "finding": "Since 0.4 the genome path applies /codon_start: residues of a partial CDS are counted from its first complete codon, as in the record's own /translation, and are marked partial_cds_numbering. For every partial CDS with a residue assertion, the whole protein in that frame is compared with /translation; both records agree over their full length (156 and 220 residues). Ignoring codon_start (Lys1) and a copy with codon_start rewritten to 1 are both rejected. RefCheck 0.3.1 did not apply the offset and reported Lys1 here.",
   "fixture_accessions": [
     {
       "accession": "QB299683.1",
@@ -182,7 +279,7 @@
       "length_bases": 469,
       "molecule": "mitochondrial",
       "organism": "Plasmopara halstedii",
-      "role": "Supported case: the first annotated residue can be checked.",
+      "role": "Supported case: codon_start=1 with an open 5' end; first residue and full annotated translation.",
       "url": "https://www.ncbi.nlm.nih.gov/nuccore/QB299683.1"
     },
     {
@@ -194,19 +291,19 @@
       "length_bases": 660,
       "molecule": "mitochondrial",
       "organism": "Peronospora destructor",
-      "role": "Limitation case: the annotated translation starts at base 2, which this genome path does not apply.",
+      "role": "Partial case: codon_start=2 places the first complete codon at bases 2-4; since 0.4 the residue and the full annotated translation are checked in that frame (0.3.1 did not apply the offset).",
       "url": "https://www.ncbi.nlm.nih.gov/nuccore/KJ654046.1"
     }
   ],
-  "fixture_provenance_sha256": "eb55b7314d4147132e94c47cb64274b1b6e82e8c678f8d8df05a5cbb56529549",
+  "fixture_provenance_sha256": "19296f914a9ce98fb71f8946c308072eb39246cec483de92ad7536bab95cbfb5",
   "not_checked": [
-    "Whether the NCBI annotation or translation is correct",
-    "Complete translation of either CDS",
+    "Whether the NCBI annotation, its codon_start, genetic code or translation is biologically correct: agreement with /translation is internal consistency of the record",
+    "Numbering relative to the full-length protein: residues of a partial CDS are numbered from its first complete codon",
     "Species identity, mapping specificity or cross-mapping between related oomycetes",
     "Race, fungicide response or any phenotype",
     "Assertions and references not supplied to this example"
   ],
-  "runner_sha256": "2c3c7e0a3de1ec291cc52e7316efad54b9e9ef19fb150555ea1b96db05d3f1df",
+  "runner_sha256": "98cbc6ac8bef303b444505d1c4f0af8f446505ee89fb8a8521dea721f90e14d8",
   "schema": "refcheck-partial-cds-example/1",
   "toolchain": "leanprover/lean4:v4.36.0"
 }

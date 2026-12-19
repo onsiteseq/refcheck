@@ -5,4 +5,5 @@ import RefCheck.Check
 import RefCheck.Parse
 import RefCheck.Report
 import RefCheck.Run
+import RefCheck.Identity
 import RefCheck.Tests

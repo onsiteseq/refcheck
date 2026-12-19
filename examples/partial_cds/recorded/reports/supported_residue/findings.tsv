@@ -1,3 +1,4 @@
 source	item	gene	kind	status	expected	observed	note	extra	reason
 claim	QB299683.1	cox1	genome_base	ok	G			1 Annotated partial CDS <1..>469 with codon_start=1; first annotated residue Gly	
-claim	QB299683.1	cox1	ref_residue	ok	Gly1			1 Annotated partial CDS <1..>469 with codon_start=1; first annotated residue Gly	
+claim	QB299683.1	cox1	ref_residue	ok	Gly1		5'-частичная CDS: остаток считается от первого полного кодона записи (рамка 0), как в её /translation, а не от начала полного белка	1 Annotated partial CDS <1..>469 with codon_start=1; first annotated residue Gly	partial_cds_numbering
+locus	cox1	cox1	annotated_translation	ok	156 aa		белок в рамке записи совпал с её /translation	рамка 0	

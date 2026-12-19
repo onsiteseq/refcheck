@@ -1,0 +1,4 @@
+source	item	gene	kind	status	expected	observed	note	extra	reason
+claim	KJ654046.1	cox1	genome_base	ok	A			1 First residue of the annotated translation AIL86827.1; codon_start=2 places the first complete codon at bases 2-4	
+claim	KJ654046.1	cox1	ref_residue	mismatch	Asn1	Lys1	5'-частичная CDS: остаток считается от первого полного кодона записи (рамка 0), как в её /translation, а не от начала полного белка	1 First residue of the annotated translation AIL86827.1; codon_start=2 places the first complete codon at bases 2-4	partial_cds_numbering
+locus	cox1	cox1	annotated_translation	mismatch	220 aa	220 aa; остаток 1: в /translation Asn, в трансляции Lys		рамка 0	

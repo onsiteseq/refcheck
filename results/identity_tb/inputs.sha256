@@ -1,0 +1,13 @@
+# Входы results/identity_tb (19.12.2026). Чтения скачаны с ENA, MD5 сверены с filereport.
+3234b52ac290e6c6b2a75b32cdfc572dc26ef16ce2a74c0fd6c3e997b205eee1  onsiteseq_pipelines/onsiteseq_tub/references/napier2020_barcode.tsv
+a7ac0ccec9a03ceaca06f6b2ee06126f02e991e703800134f20811418c765809  onsiteseq_pipelines/onsiteseq_tub/references/NC_000962.3.fasta
+6ef3a9c566ebe140e5858b68c17cc37429912fbcfa79d38a4dbf87c4717e548d  data/identity/SRR33906923/SRR33906923_1.fastq.gz
+705f829ce5e904b392b7aa73e8fa291d97479244488b8ed51a684cbc237b44ca  onsiteseq_pipelines/onsiteseq_tub/data/SRR33884383.fastq.gz
+288e28b06036aa6a503b3b37df6d1e5df692b12e167e75916c339ec49ae2b92e  data/identity/SRR33884383/SRR33884383.H37Rv.bam
+811d0a6b8fca5e027498ad3a7c8b319c695c12b19264f3b5f6b1a7f3ac55db0f  data/identity/SRR33906923/SRR33906923.H37Rv.bam
+b9ec693b11fa61bd9f198863ef1b4bb74588c6c5895d8964969d144f4e10bbde  fingerprints_napier2020.tsv
+1fd7bdc25e1c2b7272354013faf678f7e7e03d90740a3d7797476b53470654ce  SRR33884383.counts.tsv
+1ea3e148b997212d310b0035f2b448328d3d6f0d39117e98eba17004fdf8aae1  SRR33906923.counts.tsv
+# Выравнивание: minimap2 2.31-r1302 -ax map-ont на NC_000962.3, samtools 1.25 sort/index.
+# Счётчики: tools/pileup_counts.py --min-mapq 20 --min-baseq 10 (samtools mpileup -a -B -d 0).
+# Отпечатки: tools/tb_barcode_to_fingerprints.py napier2020_barcode.tsv NC_000962.3.

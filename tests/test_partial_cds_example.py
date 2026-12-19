@@ -40,14 +40,15 @@ class PartialCdsExampleTests(unittest.TestCase):
         self.assertEqual(starts, {'QB299683.1': 1, 'KJ654046.1': 2})
 
     def test_claims_assert_one_position_each(self):
-        for name in ('supported', 'partial_base_only', 'partial_protein_diagnostic', 'wrong_base'):
+        for name in ('supported', 'partial_base_only', 'partial_residue', 'wrong_frame_residue', 'wrong_base'):
             rows = (EXAMPLE / 'fixture/claims' / f'{name}.tsv').read_text().strip().splitlines()
             self.assertEqual(len(rows), 2, name)
-        # The limitation case must differ from the supported one only by a shifted frame, not by sequence.
-        diagnostic = (EXAMPLE / 'fixture/claims/partial_protein_diagnostic.tsv').read_text()
-        base_only = (EXAMPLE / 'fixture/claims/partial_base_only.tsv').read_text()
-        self.assertIn('\tA\t', diagnostic)
-        self.assertIn('\tA\t', base_only)
+        # The in-frame claim and its control differ only in the asserted residue (Asn vs Lys), not in the base.
+        def fields(name):
+            return (EXAMPLE / 'fixture/claims' / f'{name}.tsv').read_text().splitlines()[1].split('\t')
+        good, bad = fields('partial_residue'), fields('wrong_frame_residue')
+        self.assertEqual(good[:6], bad[:6])
+        self.assertEqual((good[6], bad[6]), ('N', 'K'))
 
     @unittest.skipUnless(BINARY.is_file(), 'built checker required')
     def test_example_reproduces_recorded_evidence(self):
@@ -63,19 +64,26 @@ class PartialCdsExampleTests(unittest.TestCase):
         self.assertEqual({k: v for k, v in fresh.items() if k not in VOLATILE},
                          {k: v for k, v in recorded.items() if k not in VOLATILE})
         cases = fresh['cases']
-        self.assertEqual(cases['supported_residue']['checks_ok'], 2)
+        self.assertEqual(fresh['checker_version'], '0.4.0-dev0')
+        self.assertEqual(cases['supported_residue']['checks_ok'], 3)
         self.assertEqual(cases['partial_base_only']['checks_ok'], 1)
-        self.assertEqual(cases['partial_protein_diagnostic']['mismatch_cause'],
-                         ['ref_residue', 'Asn1', 'Lys1'])
+        # codon_start=2 applied: Asn1 and the full annotated translation agree.
+        self.assertEqual((cases['partial_residue_in_frame']['exit_code'],
+                          cases['partial_residue_in_frame']['checks_ok']), (0, 3))
+        # Ignoring the offset is caught, in both directions.
+        self.assertEqual(cases['wrong_frame_control']['mismatch_causes'], [['ref_residue', 'Lys1', 'Asn1']])
+        altered = cases['altered_codon_start_control']
+        self.assertEqual(altered['injected_edit'], ['/codon_start=2', '/codon_start=1'])
+        self.assertEqual([c[0] for c in altered['mismatch_causes']], ['ref_residue', 'annotated_translation'])
         self.assertEqual(cases['wrong_base_control']['exit_code'], 1)
-        # The diagnostic must fail on the residue only: the supplied base still agrees.
-        self.assertEqual(cases['partial_protein_diagnostic']['checks_ok'], 1)
 
     def test_limitation_is_not_presented_as_a_source_error(self):
         for name in ('README.md', 'README.ru.md'):
             text = (EXAMPLE / name).read_text()
             self.assertIn('codon_start=2', text)
             self.assertRegex(text, r'(not an error in the NCBI record|не ошибка в записи NCBI)')
+            self.assertIn('partial_cds_numbering', text)
+            self.assertIn('partial_cds_coordinate_origin', text)
 
 
 if __name__ == '__main__':

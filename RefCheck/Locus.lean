@@ -36,6 +36,18 @@ structure Locus where
   table : CodonTable
   /-- длина кольцевой хромосомы (для координат выше старта гена у позиции 1) -/
   circLen : Option Nat := none
+  /-- рамка: сколько оснований кодирующей последовательности стоит ДО первого
+  полного кодона. GenBank `/codon_start=N` даёт `N - 1`, GFF — фаза первого
+  CDS в порядке кодирования. У полной CDS это 0. -/
+  frame : Nat := 0
+  /-- 5'-конец CDS не определён (`<` на «+», `>` на «−», `start_range` в GFF):
+  первый полный кодон — не инициирующий, а сама CDS — фрагмент. -/
+  partial5 : Bool := false
+  /-- 3'-конец CDS не определён: стоп-кодона в записи нет. -/
+  partial3 : Bool := false
+  /-- трансляция, объявленная аннотацией (`/translation=`), если есть. Это
+  утверждение источника, а не вычисление: его сверяет `checkAnnotatedTranslation`. -/
+  annotated : Option String := none
 
 /-- Геном как тотальная функция 1-базной позиции. -/
 abbrev Genome := Nat → Nuc
@@ -75,6 +87,31 @@ theorem length_positions (l : Locus) : l.positions.length = l.length := by
 
 theorem length_seq (g : Genome) (l : Locus) : (l.seq g).length = l.length := by
   simp [seq, length_positions]
+
+/-- Первый полный кодон — инициирующий: CDS не частичная с 5'-конца и рамка
+нулевая. Только тогда стартовый кодон транслируется как Met (fMet). -/
+def init (l : Locus) : Bool := !l.partial5 && l.frame == 0
+
+/-- Номер, под которым первый полный кодон идёт в `CodonTable.residue`: 0, если
+он инициирующий, иначе 1 — тогда правило «старт → Met» не применяется ни к
+одному кодону, как в `/translation` NCBI для 5'-частичных CDS. -/
+def codonBase (l : Locus) : Nat := if l.init then 0 else 1
+
+/-- Спецификация: кодирующая последовательность от первого полного кодона. -/
+def cds (g : Genome) (l : Locus) : List Nuc := (l.seq g).drop l.frame
+
+/-- Спецификация: белок локуса — трансляция `cds` в его рамке. -/
+def protein (g : Genome) (l : Locus) : List AA := translateFrom l.table l.codonBase (l.cds g)
+
+/-- **Для полной CDS спецификация белка не изменилась**: при нулевой рамке и
+определённом 5'-конце белок — это трансляция всей кодирующей последовательности,
+ровно как в RefCheck 0.3.1. Учёт `codon_start` ничего не меняет для полных генов. -/
+theorem protein_complete (g : Genome) (l : Locus) (h5 : l.partial5 = false) (hf : l.frame = 0) :
+    l.protein g = translate l.table (l.seq g) := by
+  -- без simp: он втягивает Classical.choice, а раскрытие аксиом в статье это запрещает
+  have hi : l.init = true := by unfold init; rw [h5, hf]; rfl
+  unfold protein codonBase cds translate
+  rw [if_pos hi, hf, List.drop_zero]
 
 end Locus
 
@@ -147,24 +184,35 @@ def baseAt (g : Genome) (l : Locus) (i : Nat) : Option Nuc :=
 theorem baseAt_eq (g : Genome) (l : Locus) (i : Nat) : l.baseAt g i = (l.seq g)[i]? := by
   simp [baseAt, seq, toGenomic_eq, List.getElem?_map]
 
+/-- Индекс в кодирующей последовательности основания `j` кодона `k` (с нуля):
+кодоны отсчитываются от первого полного, то есть после `frame` оснований. -/
+def codonIdx (l : Locus) (k j : Nat) : Nat := l.frame + 3 * k + j
+
 /-- Остаток белка номер `k` (с нуля), вычисленный по трём основаниям без
 трансляции гена целиком. -/
 def residueAt (g : Genome) (l : Locus) (k : Nat) : Option AA :=
-  match l.baseAt g (3 * k), l.baseAt g (3 * k + 1), l.baseAt g (3 * k + 2) with
-  | some a, some b, some c => some (l.table.residue k a b c)
+  match l.baseAt g (l.codonIdx k 0), l.baseAt g (l.codonIdx k 1), l.baseAt g (l.codonIdx k 2) with
+  | some a, some b, some c => some (l.table.residue (l.codonBase + k) a b c)
   | _, _, _ => none
 
+/-- Основание `j` кодона `k` — это элемент `3k + j` последовательности от первого
+полного кодона (`cds`). -/
+theorem baseAt_codonIdx (g : Genome) (l : Locus) (k j : Nat) :
+    l.baseAt g (l.codonIdx k j) = (l.cds g)[3 * k + j]? := by
+  rw [baseAt_eq, codonIdx, cds, List.getElem?_drop, Nat.add_assoc]
+
 /-- **Корректность быстрой проверки остатка**: `residueAt` равен `k`-му
-остатку трансляции полной кодирующей последовательности гена. -/
+остатку белка локуса — трансляции кодирующей последовательности в рамке
+`frame` (`protein`). Для полной CDS это трансляция всего гена (`protein_complete`). -/
 theorem residueAt_eq (g : Genome) (l : Locus) (k : Nat) :
-    l.residueAt g k = (translate l.table (l.seq g))[k]? := by
-  rw [getElem?_translate]
-  simp only [residueAt, baseAt_eq]
-  by_cases h : 3 * k + 2 < (l.seq g).length
+    l.residueAt g k = (l.protein g)[k]? := by
+  rw [protein, getElem?_translateFrom]
+  simp only [residueAt, baseAt_codonIdx, Nat.add_zero]
+  by_cases h : 3 * k + 2 < (l.cds g).length
   · rw [dif_pos h, List.getElem?_eq_getElem (by omega), List.getElem?_eq_getElem (by omega),
       List.getElem?_eq_getElem h]
   · rw [dif_neg h]
-    have : (l.seq g)[3 * k + 2]? = none := by simp; omega
+    have : (l.cds g)[3 * k + 2]? = none := by simp; omega
     rw [this]
     split <;> simp_all
 
@@ -273,17 +321,16 @@ theorem applyEdit_outside (g : Genome) (pos : Nat) (alt : List Nuc) (i : Nat)
 /-- Если правка не задевает три позиции кодона `k`, остаток не меняется:
 вариант «про кодон k» не может испортить соседний вызов. -/
 theorem residueAt_applyEdit_outside (g : Genome) (l : Locus) (k pos : Nat) (alt : List Nuc)
-    (hout : ∀ j, j < 3 → ∀ p, l.toGenomic (3 * k + j) = some p →
+    (hout : ∀ j, j < 3 → ∀ p, l.toGenomic (l.codonIdx k j) = some p →
       p < pos ∨ pos + alt.length ≤ p) :
     l.residueAt (applyEdit g pos alt) k = l.residueAt g k := by
-  have hb : ∀ j, j < 3 → l.baseAt (applyEdit g pos alt) (3 * k + j) = l.baseAt g (3 * k + j) := by
+  have hb : ∀ j, j < 3 → l.baseAt (applyEdit g pos alt) (l.codonIdx k j) = l.baseAt g (l.codonIdx k j) := by
     intro j hj
     simp only [Locus.baseAt]
-    cases hp : l.toGenomic (3 * k + j) with
+    cases hp : l.toGenomic (l.codonIdx k j) with
     | none => rfl
     | some p => simp [applyEdit_outside g pos alt p (hout j hj p hp)]
   have h0 := hb 0 (by omega); have h1 := hb 1 (by omega); have h2 := hb 2 (by omega)
-  simp only [Nat.add_zero] at h0
   simp only [Locus.residueAt, h0, h1, h2]
 
 end RefCheck

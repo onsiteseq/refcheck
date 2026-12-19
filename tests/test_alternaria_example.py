@@ -46,6 +46,22 @@ class AlternariaExample(unittest.TestCase):
                          {"correct": "PASS", "wrong_number": "MISMATCH", "missing_annotation": "INCOMPLETE"})
         self.assertTrue(all(x["checks_unsupported"] == 0 for x in result["cases"].values()))
 
+    def test_recorded_reports_match_a_fresh_run(self):
+        # recorded/ is evidence: it must be what the current checker produces, byte for byte,
+        # apart from the binary hash, which depends on the build.
+        demo.run_example(self.root / "run", BINARY)
+        fresh, recorded = self.root / "run", EXAMPLE / "recorded"
+        names = sorted(p.relative_to(recorded) for p in recorded.rglob("*") if p.is_file())
+        self.assertEqual(names, sorted(p.relative_to(fresh) for p in fresh.rglob("*") if p.is_file()))
+        for name in names:
+            if name.name == "evidence.json":
+                continue
+            self.assertEqual((fresh / name).read_bytes(), (recorded / name).read_bytes(), str(name))
+        drop = {"checker_binary_sha256"}
+        a = json.loads((fresh / "evidence.json").read_text())
+        b = json.loads((recorded / "evidence.json").read_text())
+        self.assertEqual({k: v for k, v in a.items() if k not in drop}, {k: v for k, v in b.items() if k not in drop})
+
     def test_only_one_marker_field_changes(self):
         out = self.root / "case"
         demo.prepare(out)
