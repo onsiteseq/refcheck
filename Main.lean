@@ -219,6 +219,7 @@ def runMarkers (args : List String) : IO UInt32 := do
   let mut findings : Array Finding := #[]
   let mut lociRows : Array String := #[]
   let mut loci : Array (String × Locus × Genome) := #[]   -- (seqid, locus, genome)
+  let mut beyondEnd : Array String := #[]   -- локусы, которые сверять нельзя (CDS за концом контига)
   let parents := (cds.map (·.parent)).eraseDups
   for p in parents do
     let parts := cds.filter (·.parent == p)
@@ -226,6 +227,15 @@ def runMarkers (args : List String) : IO UInt32 := do
     let some contig := contigs.find? (·.name == first.seqid)
       | findings := findings.push { source := "locus", item := p, gene := p, kind := "annotation", status := .notFound, note := s!"контига {first.seqid} нет в FASTA" }
     let name := ((genes.find? (·.id == p)).map (·.name)).getD p
+    -- GFF3 записывает ген через начало кольца концом больше длины контига; читать это как N нельзя
+    if parts.any (·.stop > contig.len) then
+      let f : Finding :=
+        { source := "locus", item := name, gene := name, kind := "annotation", status := .unsupported,
+          note := s!"CDS выходит за конец контига {contig.name} ({contig.len} п.н.): ген через начало кольца в GFF3 не поддерживается",
+          reason := "cds_beyond_contig_end" }
+      findings := findings.push f
+      beyondEnd := beyondEnd.push name |>.push p
+      continue
     let tid := ((lt.find? (fun (k, _) => k == name || k == first.seqid)).map (·.2)).getD defTable
     let some tbl := tableById? tid | throw (IO.userError s!"нет таблицы кода {tid}")
     let sorted := parts.toArray.qsort (fun a b => a.start < b.start) |>.toList
@@ -256,7 +266,15 @@ def runMarkers (args : List String) : IO UInt32 := do
     let loc := column hdr r "locus"
     let mk := column hdr r "marker"
     match loci.find? (fun (s, l, _) => s == loc || l.name == loc) with
-    | none => findings := findings.push { source := "marker", item := loc ++ ":" ++ mk, gene := loc, kind := "marker_locus", status := .notFound, note := "локус маркера не найден в GFF" }
+    | none =>
+      if beyondEnd.contains loc then
+        let f : Finding :=
+          { source := "marker", item := loc ++ ":" ++ mk, gene := loc, kind := "marker_locus", status := .unsupported,
+            note := "CDS локуса выходит за конец контига: ген через начало кольца в GFF3 не поддерживается",
+            reason := "cds_beyond_contig_end" }
+        findings := findings.push f
+      else
+        findings := findings.push { source := "marker", item := loc ++ ":" ++ mk, gene := loc, kind := "marker_locus", status := .notFound, note := "локус маркера не найден в GFF" }
     | some (_, l, g) =>
       let cs := (column hdr r "codon_start_nt").toNat?.getD 0
       let ps := (column hdr r "position_nt").toNat?.getD 0

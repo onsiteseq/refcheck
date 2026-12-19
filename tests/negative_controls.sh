@@ -282,5 +282,50 @@ mkcat "$(row rpoB "p.Ser450Leu")"
 set +e; "$bin" who --fasta "$w/tb2.fa" --genbank "$R/NC_000962.3.gbk" --catalogue "$w/cat.tsv" --circular --out "$w/c6" > /dev/null; rc=$?; set -e
 expect "who: GenBank picks its contig by name, not the first one" 0 'ref_residue\tok\tSer450' "$w/c6" "$rc"
 
+# 40–46. ген через начало кольцевой хромосомы (CAPS-348). Раньше сегменты сортировались по
+#        координате: join(25..30,1..6) собирался как 1..6 + 25..30, и белок начинался не с Met.
+printf '>circ1\nCCCTAAGGGGGGTTTTTTGGGGGGATGAAA\n' > "$w/circ.fa"
+cat > "$w/circ.gb" <<'GB'
+LOCUS       circ1                     30 bp    DNA     circular BCT 19-DEC-2026
+ACCESSION   circ1
+VERSION     circ1
+FEATURES             Location/Qualifiers
+     source          1..30
+     CDS             join(25..30,1..6)
+                     /gene="wrapA"
+                     /transl_table=11
+ORIGIN
+        1 ccctaagggg ggttttttgg ggggatgaaa
+//
+GB
+printf 'item\tposition\tref\tgene\tcodon\tresidue\nw1\t25\tA\twrapA\t1\tM\nw3\t1\tC\twrapA\t3\tP\n' > "$w/circ_ok.tsv"
+set +e; "$bin" genome --fasta "$w/circ.fa" --genbank "$w/circ.gb" --claims "$w/circ_ok.tsv" --circular --out "$w/o1" > /dev/null; rc=$?; set -e
+expect "origin-spanning gene, --circular: codon 1 is Met (end of record first)" 0 'w1\twrapA\tref_residue\tok\tMet1' "$w/o1" "$rc"
+expect "origin-spanning gene, --circular: codon 3 read from the start of the record" 0 'w3\twrapA\tref_residue\tok\tPro3' "$w/o1" "$rc"
+
+# 42. тот же ген без --circular: остаток не сверяется, причина названа
+set +e; "$bin" genome --fasta "$w/circ.fa" --genbank "$w/circ.gb" --claims "$w/circ_ok.tsv" --out "$w/o2" > /dev/null; rc=$?; set -e
+expect "origin-spanning gene on a linear molecule -> unsupported" 0 'ref_residue\tunsupported.*origin_spanning_on_linear' "$w/o2" "$rc"
+
+# 43. порядок по координатам дал бы Lys в первом кодоне — такое утверждение теперь MISMATCH
+printf 'item\tposition\tref\tgene\tcodon\tresidue\nw1\t25\tA\twrapA\t1\tK\n' > "$w/circ_bad.tsv"
+set +e; "$bin" genome --fasta "$w/circ.fa" --genbank "$w/circ.gb" --claims "$w/circ_bad.tsv" --circular --out "$w/o3" > /dev/null; rc=$?; set -e
+expect "residue of the coordinate-sorted gene is a mismatch" 1 'ref_residue\tmismatch\tLys1\tMet1' "$w/o3" "$rc"
+
+# 44–45. «−»-ген через начало: обе формы записи INSDC дают ATG GAA TAA
+for form in 'complement(join(28..30,1..6))' 'join(complement(1..6),complement(28..30))'; do
+  printf '>circ2\nTTCCATGGGGGGGGGGGGGGGGGGGGGTTA\n' > "$w/circm.fa"
+  printf 'LOCUS       circ2                     30 bp    DNA     circular BCT 19-DEC-2026\nACCESSION   circ2\nVERSION     circ2\nFEATURES             Location/Qualifiers\n     source          1..30\n     CDS             %s\n                     /gene="wrapB"\nORIGIN\n        1 ttccatgggg gggggggggg gggggggtta\n//\n' "$form" > "$w/circm.gb"
+  printf 'item\tposition\tref\tgene\tcodon\tresidue\nb2\t4\tC\twrapB\t2\tE\n' > "$w/circm.tsv"
+  set +e; "$bin" genome --fasta "$w/circm.fa" --genbank "$w/circm.gb" --claims "$w/circm.tsv" --circular --out "$w/o4" > /dev/null; rc=$?; set -e
+  expect "minus-strand origin-spanning gene, $form" 0 'b2\twrapB\tref_residue\tok\tGlu2' "$w/o4" "$rc"
+done
+
+# 46. GFF3 пишет такой ген концом за длиной контига: unsupported, а не сверка с N
+printf '##gff-version 3\ncirc1\tt\tgene\t25\t36\t.\t+\t.\tID=g1;Name=wrapA\ncirc1\tt\tCDS\t25\t36\t.\t+\t0\tID=c1;Parent=g1\n' > "$w/circ.gff"
+printf 'locus\tmarker\tcodon_start_nt\tposition_nt\tref_codon\talt_codon\tref_aa\talt_aa\nwrapA\tP3L\t7\t8\tCCC\tCTC\tP\tL\n' > "$w/circ_mk.tsv"
+set +e; "$bin" markers --fasta "$w/circ.fa" --gff "$w/circ.gff" --markers "$w/circ_mk.tsv" --table 11 --out "$w/o5" > /dev/null; rc=$?; set -e
+expect "GFF CDS beyond the contig end -> unsupported, INCOMPLETE" 3 'marker_locus\tunsupported.*cds_beyond_contig_end' "$w/o5" "$rc"
+
 echo "--- $pass ok, $fail FAIL"
 [[ $fail == 0 ]]

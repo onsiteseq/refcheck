@@ -39,6 +39,14 @@ def noteNoC1 : String :=
 
 def reasonPartialNumbering : String := "partial_cds_numbering"
 
+/-- Ген через начало кольца на молекуле, не объявленной кольцевой: запись противоречит
+сама себе (или топологию забыли указать), и проверки по такому гену не выдаются за ответ. -/
+def Locus.wrapsOnLinear (l : Locus) : Bool := wrapsOrigin l.segs && l.circLen.isNone
+
+def reasonWrapLinear : String := "origin_spanning_on_linear"
+def noteWrapLinear : String :=
+  "локация гена переходит через позицию 1, а молекула не объявлена кольцевой (--circular)"
+
 /-- Пометка к остатку 5'-частичной CDS: номер — от первого полного кодона записи. -/
 def markPartial (l : Locus) (f : Finding) : Finding :=
   if (l.partial5 || l.frame != 0) && f.reason == "" then
@@ -63,6 +71,8 @@ def checkClaims (g : Genome) (l : Locus) (isCoding : Bool) (h : Hgvs) (item gene
       note, extra }
   let residue (aa : AA) (k : Nat) : Finding :=
     if !isCoding then mk "ref_residue" .mismatch (aa.code3 ++ toString k) "" "p. на некодирующем гене"
+    else if l.wrapsOnLinear then
+      { mk "ref_residue" .unsupported (aa.code3 ++ toString k) "" noteWrapLinear with reason := reasonWrapLinear }
     else if !l.frameOk then
       { mk "ref_residue" .unsupported (aa.code3 ++ toString k) "" noteInvalidFrame with reason := reasonInvalidFrame }
     else markPartial l <|
@@ -75,13 +85,15 @@ def checkClaims (g : Genome) (l : Locus) (isCoding : Bool) (h : Hgvs) (item gene
       { f with note := (if f.note == "" then kind else f.note ++ "; " ++ kind) }
   | .nSub c ref _ =>
     let exp := toString c ++ String.singleton ref.toChar
-    if !l.init then [{ mk "ref_bases" .unsupported exp "" noteNoC1 with reason := reasonNoC1 }]
+    if l.wrapsOnLinear then [{ mk "ref_bases" .unsupported exp "" noteWrapLinear with reason := reasonWrapLinear }]
+    else if !l.init then [{ mk "ref_bases" .unsupported exp "" noteNoC1 with reason := reasonNoC1 }]
     else if checkRefBases g l [c] [ref] then [mk "ref_bases" .ok exp "" ""]
     else [mk "ref_bases" .mismatch exp (toString c ++ showBases g l [c]) ""]
   | .nRefSeq c1 c2 bases kind =>
     let cs := cRange c1 c2
     let exp := toString c1 ++ "_" ++ toString c2 ++ kind ++ nucsStr bases
-    if !l.init then [{ mk "ref_bases" .unsupported exp "" noteNoC1 with reason := reasonNoC1 }]
+    if l.wrapsOnLinear then [{ mk "ref_bases" .unsupported exp "" noteWrapLinear with reason := reasonWrapLinear }]
+    else if !l.init then [{ mk "ref_bases" .unsupported exp "" noteNoC1 with reason := reasonNoC1 }]
     else if cs.length != bases.length then
       [mk "ref_bases" .mismatch exp ("диапазон " ++ toString cs.length ++ " п.н.")
         ("длина названной последовательности " ++ toString bases.length ++ " ≠ длине диапазона")]
@@ -100,6 +112,7 @@ def checkVcfRecord (g : Genome) (l : Locus) (isCoding : Bool) (h : Hgvs) (r : Vc
   | .pSub ref k alt ext =>
     let exp := ref.code3 ++ toString k ++ alt.code3
     if !isCoding then mk "vcf_protein" .mismatch exp "" "p. на некодирующем гене"
+    else if l.wrapsOnLinear then { mk "vcf_protein" .unsupported exp "" noteWrapLinear with reason := reasonWrapLinear }
     else if !l.frameOk then { mk "vcf_protein" .unsupported exp "" noteInvalidFrame with reason := reasonInvalidFrame }
     else markPartial l <| if checkVcfProtein g l k ref alt r.pos r.ref r.alt then
       if editConfinedToCodon l k r.pos r.ref r.alt then mk "vcf_protein" .ok exp "" ""
@@ -113,7 +126,8 @@ def checkVcfRecord (g : Genome) (l : Locus) (isCoding : Bool) (h : Hgvs) (r : Vc
       mk "vcf_protein" .mismatch exp obs (if refOk then "" else "REF записи не совпадает с геномом")
   | .nSub c ref alt =>
     let exp := toString c ++ String.singleton ref.toChar ++ ">" ++ String.singleton alt.toChar
-    if !l.init then { mk "vcf_base" .unsupported exp "" noteNoC1 with reason := reasonNoC1 }
+    if l.wrapsOnLinear then { mk "vcf_base" .unsupported exp "" noteWrapLinear with reason := reasonWrapLinear }
+    else if !l.init then { mk "vcf_base" .unsupported exp "" noteNoC1 with reason := reasonNoC1 }
     else if checkVcfBase g l c ref alt r.pos r.ref r.alt then mk "vcf_base" .ok exp "" ""
     else mk "vcf_base" .mismatch exp
       (showBases g l [c] ++ ">" ++ showBases (applyEdit g r.pos r.alt) l [c]) ""
@@ -141,9 +155,10 @@ def integrityFinding (source : String) (g : Genome) (l : Locus) : Finding × Str
     toString ci.lengthMod3, toString ci.startOk, toString ci.stopOk,
     toString ci.internalStops.length, toString ci.hasN, toString l.frame, ends]
   ({ source, item := l.name, gene := l.name, kind := "cds_integrity",
-     status := if problems.isEmpty then .ok else .mismatch, note := "; ".intercalate (problems ++ skipped),
+     status := if l.wrapsOnLinear then .unsupported else if problems.isEmpty then .ok else .mismatch,
+     note := "; ".intercalate (problems ++ skipped ++ (if l.wrapsOnLinear then [noteWrapLinear] else [])),
      extra := strand ++ " " ++ segs,
-     reason := if l.frameOk then "" else reasonInvalidFrame }, row)
+     reason := if l.wrapsOnLinear then reasonWrapLinear else if l.frameOk then "" else reasonInvalidFrame }, row)
 
 def lociHeader : String :=
   "locus\tstrand\tsegments\tlength\ttable\tlength_mod3\tstart_ok\tstop_ok\tinternal_stops\thas_N\tframe\tpartial"
@@ -162,7 +177,8 @@ def translationFinding (source : String) (g : Genome) (l : Locus) : Option Findi
         expected := exp, observed := obs, note, reason,
         extra := "рамка " ++ toString l.frame }
     let parsed := txt.toList.map AA.ofCode1?
-    if !l.frameOk then mk .unsupported "" "" noteInvalidFrame reasonInvalidFrame
+    if l.wrapsOnLinear then mk .unsupported "" "" noteWrapLinear reasonWrapLinear
+    else if !l.frameOk then mk .unsupported "" "" noteInvalidFrame reasonInvalidFrame
     else if parsed.any (·.isNone) then
       mk .unsupported (toString txt.length ++ " aa") "" "в /translation буква вне 20 аминокислот (U, O…)" ""
     else
@@ -292,6 +308,9 @@ def checkGenomeClaim (g : Genome) (match? : GeneMatch) (item gene : String) (pos
         let tag (f : Finding) : Finding :=
           if match?.reason == "" then markPartial l f
           else { f with reason := match?.reason, note := match?.note gene }
+        if l.wrapsOnLinear then
+          [{ mk "ref_residue" .unsupported (residue ++ toString codon) "" noteWrapLinear with
+             reason := reasonWrapLinear }] else
         if !l.frameOk then
           [{ mk "ref_residue" .unsupported (residue ++ toString codon) "" noteInvalidFrame with
              reason := reasonInvalidFrame }] else

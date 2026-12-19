@@ -98,6 +98,29 @@ private def lStart : Locus := { name := "s", segs := [⟨1, 9⟩], strand := .pl
 #guard expectedPhasesFrom 0 [10, 8] == expectedPhases [10, 8]
 #guard expectedPhasesFrom 2 [10, 8] == [2, 1]
 
+-- порядок сегментов — из записи, без сортировки: ген через начало кольца (CAPS-348)
+private def segsOf (loc : String) : Option (List (Nat × Nat)) :=
+  (parseLocation loc).map fun (s, _, _, _) => s.map fun x => (x.start, x.len)
+#guard segsOf "join(10..12,1..6)" == some [(10, 3), (1, 6)]
+-- «−»: обе формы INSDC дают один и тот же порядок вдоль «+»-цепи
+#guard segsOf "complement(join(10..12,1..6))" == some [(10, 3), (1, 6)]
+#guard segsOf "join(complement(1..6),complement(10..12))" == some [(10, 3), (1, 6)]
+#guard segsOf "complement(join(1..3,7..9))" == some [(1, 3), (7, 3)]
+#guard segsOf "join(complement(7..9),complement(1..3))" == some [(1, 3), (7, 3)]
+#guard wrapsOrigin [⟨10, 3⟩, ⟨1, 6⟩] == true
+#guard wrapsOrigin [⟨1, 3⟩, ⟨7, 3⟩] == false
+
+-- кольцевой геном из 12 п.н.: ген «+» 10..12 + 1..6 = ATG AAA CCC → Met Lys Pro
+private def gCirc : Genome := fun i => (nucsOfString "AAACCCGGGATG")[i - 1]?.getD .N
+private def lWrap : Locus := { name := "w", segs := [⟨10, 3⟩, ⟨1, 6⟩], strand := .plus, table := table11, circLen := some 12 }
+#guard lWrap.residueAt gCirc 0 == some .Met
+#guard lWrap.residueAt gCirc 1 == some .Lys
+#guard lWrap.residueAt gCirc 2 == some .Pro
+-- сортировка дала бы AAA CCC ATG → Lys Pro Met
+#guard { lWrap with segs := [⟨1, 6⟩, ⟨10, 3⟩] }.residueAt gCirc 0 == some .Lys
+#guard lWrap.wrapsOnLinear == false
+#guard { lWrap with circLen := none }.wrapsOnLinear == true
+
 -- имя маркера
 #guard parseMarkerName "G143A" == some ('G', 143, 'A')
 

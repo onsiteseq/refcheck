@@ -78,6 +78,23 @@ For a complete CDS (frame 0, both ends closed) the protein is unchanged from 0.3
 (`Locus.protein_complete`). The generic CLI still reports PASS when some findings are unsupported
 (see below); the packaged wrapper's scoped verdict does not.
 
+## Genes across the origin of a circular molecule (since 0.4.0-dev0)
+
+Before 0.4 the segments of a GenBank location were sorted by coordinate, so
+`join(4411000..4411532,1..100)` was assembled as `1..100` + `4411000..4411532` and the protein began
+in the wrong place. The segments now keep the order of the record, which INSDC defines as the order
+along the plus strand; `join(complement(b),complement(a))` is reversed to the same order as
+`complement(join(a,b))`.
+
+| Situation | What RefCheck does | `reason` |
+|---|---|---|
+| Location passes position 1 (`join(4411000..4411532,1..100)`), `--circular` given | checked; the end of the record is read first | — |
+| Same location without `--circular` | residue, `c.`/`n.`/`p.` and integrity checks **unsupported**: a linear molecule cannot pass its own start | `origin_spanning_on_linear` |
+| GFF3 CDS with an end beyond the contig length (how GFF3 writes such genes) | locus and its markers **unsupported**, INCOMPLETE; the bases past the end are not read as `N` | `cds_beyond_contig_end` |
+
+Negative controls 40–46 build a 30-bp circular chromosome with a gene on each strand across the
+origin, and check both INSDC spellings of the minus-strand location.
+
 ## Interpretation is scoped
 
 - A mismatch is an inconsistency among the supplied statements/files, not automatically an error

@@ -192,11 +192,21 @@ def Feature.frame (f : Feature) : Nat :=
 
 def dropChars (bad : Char → Bool) (s : String) : String := String.ofList (s.toList.filter (! bad ·))
 
-/-- Разбор локации GenBank: сегменты по возрастанию, цепь и частичность концов
-(5', 3') в направлении гена. `<` в GenBank ставится только у нижней координаты,
+/-- Разбор локации GenBank: сегменты в порядке прохода вдоль «+»-цепи, цепь и
+частичность концов (5', 3') в направлении гена.
+
+Порядок сегментов берётся из записи, а НЕ сортируется по координате: у гена,
+пересекающего начало кольцевой хромосомы, `join(4411000..4411532,1..100)` — это
+сначала хвост записи, потом её начало, и сортировка собрала бы ген задом наперёд.
+У гена на «−» INSDC допускает две формы: в `complement(join(a,b))` сегменты записаны
+по «+»-цепи, а в `join(complement(b),complement(a))` — в порядке транскрипции, то есть
+обратно; вторая форма разворачивается. `<` в GenBank стоит только у нижней координаты,
 `>` — только у верхней; у гена на «−» 5'-конец — верхняя координата. -/
 def parseLocation (loc : String) : Option (List Segment × Strand × Bool × Bool) :=
   let minus := (loc.splitOn "complement").length > 1
+  let compact := dropChars (· == ' ') loc
+  let transcriptionOrder := minus &&
+    (compact.startsWith "join(complement(" || compact.startsWith "order(complement(")
   let lowOpen := loc.contains '<'
   let highOpen := loc.contains '>'
   let core := ((loc.replace "complement" "").replace "join" "").replace "order" ""
@@ -211,9 +221,14 @@ def parseLocation (loc : String) : Option (List Segment × Strand × Bool × Boo
     | _ => none
   if segs.length != parts.length || segs.isEmpty then none
   else
-    let sorted := segs.toArray.qsort (fun s t => s.start < t.start) |>.toList
-    if minus then some (sorted, .minus, highOpen, lowOpen)
-    else some (sorted, .plus, lowOpen, highOpen)
+    let plusOrder := if transcriptionOrder then segs.reverse else segs
+    if minus then some (plusOrder, .minus, highOpen, lowOpen)
+    else some (plusOrder, .plus, lowOpen, highOpen)
+
+/-- Сегменты идут по возрастанию, кроме одного перехода через начало: так выглядит ген,
+пересекающий позицию 1 кольцевой хромосомы. -/
+def wrapsOrigin (segs : List Segment) : Bool :=
+  (segs.zip (segs.drop 1)).any fun (a, b) => b.start < a.start
 
 def qualValue (line : String) (key : String) : Option String :=
   let t := line.trimAscii.toString

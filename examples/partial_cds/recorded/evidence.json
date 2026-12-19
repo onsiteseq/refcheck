@@ -243,20 +243,20 @@
       "verdict": "MISMATCH"
     }
   },
-  "checker_binary_sha256": "d02659a414337ca2bd60f76548045a5175e23acf275739e068c9468fe3366a6c",
+  "checker_binary_sha256": "f70948e4f05b7bdfff3f8f46605d0e34ebbf9bee5e07d8fcf690020615d12b55",
   "checker_sources_sha256": {
-    "Main.lean": "8aa6da63c3842bbc4e8d6adc4da282eb4ede488ba487106f607c65cf919cae82",
+    "Main.lean": "005166f130859ab91dfe0db88f04841312de49d4fdc1f5ff956b12404df8e15c",
     "RefCheck/Allele.lean": "d6fe55814d39f8738fd14c8a1c787e6cad0cacca434b06fab662acfabd42365c",
     "RefCheck/Check.lean": "db74609f8ad34649faa86b5b316d0f829f9e545b95e6fd4261322fa236023437",
     "RefCheck/Code.lean": "0e881795e6c036fdaef9a078fa1a7f204c4cf3dd82d659ef988ab762bfca741a",
     "RefCheck/Identity.lean": "6cfe75d76d75737493e04f6ee5dc0d2dfbabadad4bb5afabe105c43295a3e34d",
-    "RefCheck/Locus.lean": "164407cdd092216504480946e9d713a6e920f1795c65f98e342e38bfc110e181",
+    "RefCheck/Locus.lean": "a1ae430db728576f3826e116d112630b9fee7e22336077974138427b78e42252",
     "RefCheck/Nuc.lean": "d65c92b7b0686f330f69846df10b8fe382477e4677d7ae6f25ac1e1216f83360",
-    "RefCheck/Parse.lean": "d88399579cbc717bce154f142e6ae60dc1c6f2222fe13a22f54cfafaa08e33bc",
+    "RefCheck/Parse.lean": "2f5c30a40a2869c8a53abbcf5f1f552c00db001ddf98ec20a0a7fb0c48ea3b95",
     "RefCheck/Protein.lean": "713e4ea158a82656c7337287274490fba962f6d09d216a535c38cb97b3ade303",
     "RefCheck/Report.lean": "ba5c57b0bd5622dd919935a86cb0ec1b6a54a6ad2ff9f1ff3911885de9687bc5",
-    "RefCheck/Run.lean": "170e0efb4cf02f5d8b26d117cb617e061f91afcf1ae1ef0452f386c14558ed13",
-    "RefCheck/Tests.lean": "284fe09657b6aed4cbc3e379a9f58708408c5a0e9208d2848a8890263c00693c"
+    "RefCheck/Run.lean": "2ecbe091c9e0a258d5ede9e939a55b74439e4c0314f66e271d80757b4d68519f",
+    "RefCheck/Tests.lean": "fb69615c88d60c1879eead16e75776eebdcc07987b19d0ebe8ccd8f14a5ab1af"
   },
   "checker_version": "0.4.0-dev0",
   "coverage_caveat": "Single-position assertions and two full annotated translations in two short public records. This example shows the frame handling and its controls; it is not a benchmark and does not generalise to other catalogues or to complete annotation checking.",
