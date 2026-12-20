@@ -15,6 +15,8 @@ Selected comparison functions are proved in [Lean 4](https://lean-lang.org/).
 > submitted on 19 December 2026 describes release **`v0.3.1`**
 > ([doi:10.5281/zenodo.25251036](https://doi.org/10.5281/zenodo.25251036)); to read the code
 > and examples exactly as described there, use `git checkout v0.3.1`.
+> The manuscript sources and PDFs are not kept in `main`; they are in that tag and in the
+> Zenodo archive.
 > What changed since is listed [below](#changes-since-v031).
 
 ## What it does not do
@@ -125,7 +127,6 @@ are outside the proved comparison core.
 | `experiments/` | historical portability experiments |
 | `tools/` | adapters that turn third-party tables into claim files |
 | `skills/` | optional instruction skill for agent use |
-| `manuscript/` | manuscript sources, figures and the number-consistency check |
 | `docs/` | input contract and field notes |
 
 ## How this compares with existing tools
@@ -159,8 +160,9 @@ python3 -I experiments/tool_comparison/run.py --out out/tool-comparison \
 
 ## Reproducing the reported numbers
 
-`manuscript/check_numbers.py` re-derives the numbers quoted in the manuscript
-from the recorded reports and fails on any disagreement.
+The numbers quoted in the manuscript are re-derived from the recorded reports by
+`manuscript/check_numbers.py`, which ships with the `v0.3.1` tag and the Zenodo archive
+rather than with `main`; it fails on any disagreement.
 `tests/negative_controls.sh` runs 53 checks — positive, incomplete and
 deliberately inconsistent; `v0.3.1` ran 23 scenarios — but needs externally pinned
 tuberculosis and rice inputs, which are not redistributed here. Without them the Alternaria and
